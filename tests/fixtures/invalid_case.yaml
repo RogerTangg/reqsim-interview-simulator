@@ -1,0 +1,29 @@
+# 故意寫錯的個案，用來示範 `reqsim validate` 會擋下哪些錯誤（驗收標準 A1）。
+# Intentionally broken case: too few stakeholders/requirements, duplicate id,
+# vague reveal_when, leaked content in background, no cross-stakeholder item.
+case_id: broken-example
+title: 錯誤示範個案
+background: 這是一家便當店，老闆希望可以線上預訂便當。
+interview_goal: 示範驗證器
+stakeholders:
+  - id: owner
+    name: 老闆
+    role: 便當店老闆
+    persona:
+      personality: 直接
+      tech_literacy: low
+      attitude: 支持
+    public_info: 開店五年。
+    hidden_requirements:
+      - id: R01
+        content: 可以線上預訂便當
+        category: functional
+        reveal_when: 被問到時
+        difficulty: easy
+        reveal_text: 希望客人可以先訂。
+      - id: R01
+        content: 每天中午前截止預訂
+        category: business_rule
+        reveal_when: 被問到預訂截止時間或備餐流程
+        difficulty: easy
+        reveal_text: 十點以後就來不及做了。
