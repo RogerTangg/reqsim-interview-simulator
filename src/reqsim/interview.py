@@ -38,7 +38,7 @@ def git_info() -> dict[str, Any]:
 
     return {
         "git_commit": run("rev-parse", "HEAD") or None,
-        "git_dirty": bool(run("status", "--porcelain")),
+        "git_dirty": bool(run("status", "--porcelain", "--untracked-files=no")),
     }
 
 
