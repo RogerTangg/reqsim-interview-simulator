@@ -50,7 +50,7 @@ stakeholders:
     persona:
       personality: 細心、謹慎，講話有條理
       tech_literacy: medium
-      attitude: 支持，但很在意帳目正確
+      attitude: 支持，但覺得自己已經很忙，不想多學新東西
     public_info: 大二，負責管社團的錢和帳本。
     hidden_requirements:
       - id: R04

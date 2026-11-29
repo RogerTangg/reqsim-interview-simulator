@@ -11,7 +11,7 @@ stakeholders:
     persona:
       personality: 忙碌、回答簡短，常說「這個你們看著辦」
       tech_literacy: low
-      attitude: 支持改版，但擔心員工學不會
+      attitude: 支持改版，但覺得自己沒空研究新東西
     public_info: 店裡平日 4 位員工，假日 6 位；目前有接兩家外送平台。
     hidden_requirements:
       - id: R01
@@ -87,7 +87,7 @@ stakeholders:
     persona:
       personality: 精打細算、說話直接，常把話題拉回錢
       tech_literacy: medium
-      attitude: 想改版，但怕花太多錢
+      attitude: 想改版，但不想自己花太多時間管
     public_info: 開店三年，白天有另一份工作，晚上才會來店裡看看。
     hidden_requirements:
       - id: R08
