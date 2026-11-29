@@ -78,8 +78,13 @@ class LLMClient:
         budget_usd: float | None = None,
         completion_fn: CompletionFn | None = None,
         cost_fn: CostFn | None = None,
+        timeout_s: float = 120.0,
+        max_retries: int = 2,
     ) -> None:
         self.model = model
+        # A stalled request once hung for an hour without these (DECISIONS D22).
+        self.timeout_s = timeout_s
+        self.max_retries = max_retries
         self.budget_usd = budget_usd
         self._completion = completion_fn or _default_completion
         self._cost = cost_fn or _default_cost
@@ -111,7 +116,12 @@ class LLMClient:
         """
         self._check_budget()
         use_model = model or self.model
-        kwargs: dict[str, Any] = {"model": use_model, "messages": messages}
+        kwargs: dict[str, Any] = {
+            "model": use_model,
+            "messages": messages,
+            "timeout": self.timeout_s,
+            "num_retries": self.max_retries,
+        }
         if effort:
             kwargs["reasoning_effort"] = effort
         start = time.perf_counter()
