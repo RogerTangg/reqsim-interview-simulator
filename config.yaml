@@ -4,6 +4,11 @@ model: anthropic/claude-haiku-5-5
 # Judge model; kept identical to `model` unless audit agreement < 85% (see docs/DECISIONS.md).
 judge_model: anthropic/claude-haiku-5-5
 
+# Reasoning effort per component (DECISIONS D9). Omitted = model default (medium).
+effort:
+  reveal_judge: low
+  persona: low
+
 interview:
   max_turns_per_stakeholder: 12
   persona_max_chars: 120
