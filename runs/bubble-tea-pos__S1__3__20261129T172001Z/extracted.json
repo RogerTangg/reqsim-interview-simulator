@@ -1,0 +1,93 @@
+[
+  {
+    "id": "E01",
+    "content": "下單時即時檢查冰量等特殊要求，當熱飲等要求被照打、可能做錯時，在出單前跳出確認，避免做完才發現而重做。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E02",
+    "content": "只在異常訂單（冰量或備註與平常不同）出現時提醒店長，忙碌時不需一直盯著看；提醒方式不可過於頻繁吵鬧。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E03",
+    "content": "製作飲料時，吧台螢幕一次顯示一杯或以卡片排開，大字顯示飲品名稱、冰量與甜度，並以顏色區分（如去冰藍色、半糖黃色），取代潦草的手寫縮寫，讓製作者掃一眼即可確認。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E04",
+    "content": "外送訂單與現場單統一在吧台螢幕以卡片排列顯示，外送備註直接呈現於吧台，不需手抄或來回查看平板。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E05",
+    "content": "過敏相關的備註需特別醒目顯示，避免忙碌時與一般備註混在一起被忽略。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E06",
+    "content": "客人在結帳後或製作中途提出改口味等改單時，需在出現當下立即跳出提醒；若杯子尚未製作則直接改單，若已做到一半或已做好則另出一杯，避免不知道是否有人已在做舊杯。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E07",
+    "content": "追蹤每張單中每一杯的製作狀態，避免忙碌時漏做，並讓工作人員能確認某杯是否已做好、客人詢問時可快速回應。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E08",
+    "content": "老闆打開對帳畫面時，首先直接顯示扣除外送平台抽成與退款後的今日實收金額，不需自行加減計算。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E09",
+    "content": "將兩家外送平台的訂單、退款與收銀機的現金、刷卡資料放在同一畫面，對帳出現差異時直接標示差異原因（例如某筆退款未計入），不需老闆自行翻找。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E10",
+    "content": "對帳差異若金額達數百元或退款未對上，需置頂於第一眼可見處；幾十元至一兩百元的小額差異放在下方供慢慢查看；差異門檻先設定一個數字，之後可依實際狀況調整。",
+    "category": "business_rule",
+    "source_stakeholder": "owner",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E11",
+    "content": "店員送出招待時只需點一下即可登錄，不需填寫原因或經核准，但系統必須記錄是哪位店員送出，以便日後追查異常。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E12",
+    "content": "系統每晚自動產出當天營業與實收摘要，供老闆晚上到店或回家時查看；不需要隨時即時的手機查詢功能。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E13",
+    "content": "系統不得在夜間或白天主動推播通知老闆，對帳異常等資訊於晚上老闆看帳時呈現即可，避免半夜被吵醒。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 9
+  }
+]

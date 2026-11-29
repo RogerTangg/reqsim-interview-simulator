@@ -1,0 +1,135 @@
+[
+  {
+    "id": "E01",
+    "content": "額滿後系統能自動排好候補名單；有人取消時自動遞補候補者並通知對方，不需社長一個一個私訊。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E02",
+    "content": "遞補對象若未回覆，系統應設定回覆期限並自動提醒，逾期後自動換下一位候補，不需社長一直盯著手機。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E03",
+    "content": "系統發出的通知（如遞補通知、提醒）應以對方習慣的管道為主，例如群組或簡訊，因為不少人不常看信箱。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E04",
+    "content": "報名者取消後，系統應自動釋出其名額，避免名額被佔住。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E05",
+    "content": "系統以銀行轉帳帳號後五碼比對網銀進帳明細與報名名單，自動區分已繳與未繳者，減少總務逐筆人工對帳的工作。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 1
+  },
+  {
+    "id": "E06",
+    "content": "現場收現金時，總務能用手機快速登記（手機上滑幾下即可完成），並可依姓名搜尋，收到款項當下即記錄，避免事後回想補記而短少。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E07",
+    "content": "系統應產出電子收據與對帳報表（含姓名、學號、金額、日期，並可附報名名單與轉帳明細），取代手寫收據與總務另外製作的 Excel。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E08",
+    "content": "退費時若保險或遊覽車費用已支付而無法退回，系統須記錄退出者與退費金額，並將已付出的保險、車費支出與之對應，讓由社團吸收的部分清楚呈現。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E09",
+    "content": "核銷用的收支資料必須符合課外組可接受的格式，否則總務需重做，因此上線前需確認課外組的格式要求。",
+    "category": "constraint",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E10",
+    "content": "系統上線後應減少總務在網銀明細、報名表單與 Excel 之間來回比對的工作量，不能讓總務的負擔變得更重。",
+    "category": "non_functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E11",
+    "content": "身分證字號等敏感資料不得經由可被轉傳的開放連結收集，存取須受限制，避免再次外流。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E12",
+    "content": "保險相關資料（姓名、生日、身分證字號）只用於出隊保險，出隊完成後系統應自動處理（刪除），不需人工記得刪除；保留期限需再向學校或保險公司確認。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E13",
+    "content": "系統上線後應統一取代舊的報名表單與群組問答流程，避免舊表單、系統與群組並存、三套都要看。",
+    "category": "constraint",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E14",
+    "content": "社員送出報名後，系統應顯示確認訊息或發送手機通知，讓社員確定報名已成功。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E15",
+    "content": "社員能在手機上打開系統直接查看自己的繳費狀態（如「已收到」或「待確認」），且匯款後希望狀態能盡快更新。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E16",
+    "content": "活動取消或退費進度發生時，系統應以手機推播主動通知社員，避免社員因未看群組或信箱而漏掉。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E17",
+    "content": "身分證字號只能由幹部或保險相關人員看到，一般社員不能點進去看到。",
+    "category": "business_rule",
+    "source_stakeholder": "member",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E18",
+    "content": "只有當活動需要保險時才收集身分證字號與生日，收集前須先告知用途與可看到資料的人，不可突然要求填寫。",
+    "category": "business_rule",
+    "source_stakeholder": "member",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E19",
+    "content": "系統操作要簡單，不應要求下載 App 或多重登入，否則社員會懶得用而又回去找學長詢問。",
+    "category": "non_functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 12
+  }
+]

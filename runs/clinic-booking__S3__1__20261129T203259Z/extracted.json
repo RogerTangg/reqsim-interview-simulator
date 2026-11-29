@@ -1,0 +1,149 @@
+[
+  {
+    "id": "E01",
+    "content": "每個診次最多可看40位病人，名額上限由院長設定。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E02",
+    "content": "系統需能設定一定比例的名額不開放線上或電話預約，保留給現場來的長輩，且比例可隨時調整。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E03",
+    "content": "假日不看診，系統不開放假日預約。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E04",
+    "content": "線上名額滿了時，病人可先登記候補，有空位時通知病人（通知方式待與櫃檯討論）。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E05",
+    "content": "病人預約時間到了沒來，系統不可自動擋下其預約，病人仍可到現場候診，不把長輩擋在門外。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E06",
+    "content": "慢性病患者可一次預約之後多次的固定時段，系統依設定自動排入；若時間需臨時調整，要能很快修改。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E07",
+    "content": "診所臨時停診時，系統需能通知受影響的病人改期（可自動發送，或由櫃檯電話逐一通知）。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E08",
+    "content": "醫師臨時加看的病人不可因系統顯示已達40人上限而被拒絕，系統需保留加看的彈性。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E09",
+    "content": "系統需即時顯示每個時段的剩餘空位及當天是否已滿，病人取消或變更時即時更新，取代紙本與電腦對照，避免誤判滿額或空位。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E10",
+    "content": "同一時段不可重複排入預約，系統以單一紀錄為準，避免病人到場才發現重複排到。",
+    "category": "business_rule",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E11",
+    "content": "病人在線上自行填寫姓名、電話、初診或回診等資料，並能帶入櫃檯與批價作業，減少櫃檯反覆詢問與電話號碼漏記。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E12",
+    "content": "櫃檯調整名額的操作要快速，且不要跳出多餘的確認畫面。",
+    "category": "non_functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E13",
+    "content": "醫師臨時改藥或追加處置時，系統需能快速更正費用，減少依賴口頭或潦草紙條、反覆詢問醫師的延誤。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E14",
+    "content": "批價時系統需依健保規則正確計算部分負擔金額，確保金額無誤。",
+    "category": "business_rule",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E15",
+    "content": "系統在預約前一天傍晚自動發送簡訊提醒；不會使用手機的長輩仍需保留電話提醒的方式。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E16",
+    "content": "病人可在線上自行改期或取消，同時保留電話向櫃檯辦理的管道。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E17",
+    "content": "病人免註冊帳號，以手機號碼收取簡訊驗證即可預約，並可在手機上直接選擇時段。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E18",
+    "content": "同一位病人（或陪同者）可一次為多位家人掛號，不需分開各自操作。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E19",
+    "content": "病人在手機上可看到目前叫號進度及前面還有幾位病人，以減少在候診區等待的焦慮與辛苦。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E20",
+    "content": "系統畫面需支援字體放大，並提供語音朗讀功能，方便長輩閱讀與操作。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E21",
+    "content": "預約畫面以大字文字逐步說明操作步驟，可搭配圖示，並提供可電話求助的管道，避免長輩按錯無法復原。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 12
+  }
+]

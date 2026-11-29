@@ -1,0 +1,121 @@
+[
+  {
+    "id": "E01",
+    "content": "每個診次（早上或晚上）最多容納 40 位病人，線上預約人數不得超過此上限。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E02",
+    "content": "線上預約需保留一部分名額給現場直接掛號的病人，不可讓網路預約全部訂滿，確保直接來的病人仍能看到醫師。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E03",
+    "content": "線上預約只讓病人選擇時段，不要求病人在網路上填寫症狀；病況、身分證等個人資料不得經過網路傳送。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E04",
+    "content": "病人未到診時不能直接將其預約擋掉，應允許其到現場等候看診，避免忘記的長輩因此不再來看病。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E05",
+    "content": "看診前的提醒以電話為主，不依賴簡訊，因為阿公阿嬤不常看簡訊。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E06",
+    "content": "系統需減少櫃台接聽電話的負擔，讓病人能自行在網路上查看時段並直接預約，尤其是早上 8:00 至 9:30 的尖峰時段。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E07",
+    "content": "改善電話來電流失的問題：長輩在櫃台忙碌時等待一兩分鐘即掛斷，櫃台無法掌握流失數量，也難以回撥。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E08",
+    "content": "保留現場掛號管道，供不會使用網路的長輩直接到櫃台掛號，不可只能線上預約。",
+    "category": "constraint",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E09",
+    "content": "已在網路預約的上班族到場時可直接報到，系統需能依病人姓名對應預約，省去櫃台找健保卡與核對身分的時間；家人代帶卡或健保卡找不到時，可用姓名與生日輔助確認。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E10",
+    "content": "系統需自動發送預約提醒通知，取代櫃台人員每天下午逐一打電話提醒明天的病人。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E11",
+    "content": "病人臨時取消或未到時，空出的號碼需能即時釋出給候補的病人，避免號碼浪費。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E12",
+    "content": "系統需讓病人在手機上查詢目前叫到的號碼與前面還有幾位，減少病人在候診區一直詢問的情況。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E13",
+    "content": "介面需簡單易用：字體要大、按鈕要少，降低長輩按錯的機會，只需點一下即可查看進度。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E14",
+    "content": "替家人掛號時，可在同一次操作中為多位家人預約，並將同次掛號的家人號碼列在一起，方便辨識。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E15",
+    "content": "保留櫃台協助的管道，供不會操作手機的病人改期、取消或查詢時能到櫃台請人代為處理。",
+    "category": "constraint",
+    "source_stakeholder": "patient",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E16",
+    "content": "提醒電話最好於看診前一到兩天打來，以便家人安排時間；當天早上打來則太趕。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E17",
+    "content": "提醒電話需可設定打給病人手機或家中電話，並能同時提醒同次就診的其他家人（例如先生與媽媽），因為家中電話有時無人接聽。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 10
+  }
+]

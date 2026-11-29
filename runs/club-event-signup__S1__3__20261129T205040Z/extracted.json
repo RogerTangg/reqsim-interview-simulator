@@ -1,0 +1,100 @@
+[
+  {
+    "id": "E01",
+    "content": "報名表單需必填匯款人本名與轉帳帳號後五碼，作為核對轉帳與報名者的依據，減少幹部在群組中猜測款項來源的情況。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E02",
+    "content": "轉帳入帳後，系統依報名資料自動比對，只列出對不上的少數幾筆供總務處理。比對寧可多提醒、不可漏掉未繳者，因為漏掉要到結案才發現，屆時已來不及。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E03",
+    "content": "報名者未確認收款時，系統需明確標示其未確認狀態，讓幹部掌握哪些人已先報到但尚未收到款，避免事後難以追收。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E04",
+    "content": "僅限社員報名，報名時需以學校帳號等方式驗證身分，非社員不得報名；驗證方式不應增加幹部逐一審核名單的工作負擔。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E05",
+    "content": "系統需自動產出保險公司所需格式的名單，取代目前下載表單回覆後人工抄寫、整理的做法。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E06",
+    "content": "社員的身分證字號與生日等個資需以權限控管方式保存，不得如現行做法放在可被轉傳的表單中，以避免外流。",
+    "category": "non_functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E07",
+    "content": "系統需記錄每位報名者的匯款資料與繳費狀態，取消報名者需可標記退款狀態，讓總務能快速查到退款帳號與金額，不必再翻群組與銀行明細。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E08",
+    "content": "系統需產出每位參加者的繳費對應紀錄，供向學校核銷時證明每位參加者都已確實繳費。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E09",
+    "content": "活動前幾天系統主動通知總務未繳款名單，且總務可隨時登入查看未繳名單，以免忘記追查。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E10",
+    "content": "報名完成後的頁面需顯示應繳金額與轉帳帳號，讓社員不必再回群組翻找公告。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E11",
+    "content": "社員報名後可隨時查詢自己的繳費狀態，至少區分「已確認收到」與「尚未確認」，讓社員不必私下詢問幹部。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E12",
+    "content": "繳費確認或名單有變動時，系統需以 LINE 或手機推播通知社員，而非只用電子郵件。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E13",
+    "content": "每場活動的頁面需固定顯示集合時間與地點，避免群組訊息被洗掉後社員只能再私訊幹部確認。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E14",
+    "content": "未繳費或未確認的提醒僅在繳費截止或出發前等關鍵時機發送，不應每天重複跳出，以免社員感到困擾。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 12
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "run_id": "bubble-tea-pos__S2__3__20261129T173020Z",
+  "case_id": "bubble-tea-pos",
+  "strategy": "S2",
+  "rep": 3,
+  "model": "anthropic/claude-haiku-5-5",
+  "judge_model": "anthropic/claude-haiku-5-5",
+  "temperature": "provider default (not sent; DECISIONS D2)",
+  "effort": {
+    "reveal_judge": "low",
+    "persona": "low"
+  },
+  "max_turns_per_stakeholder": 12,
+  "persona_max_chars": 120,
+  "reqsim_version": "0.1.0",
+  "started_at": "2026-11-29T17:30:20+00:00",
+  "git_commit": "c1a2938fc35100cfbfa36f590a1e4b9a84306eb8",
+  "git_dirty": false
+}

@@ -1,0 +1,100 @@
+{
+  "run_id": "clinic-booking__S2__2__20261129T202601Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何整理出的需求提到線上預約名額上限或保留現場名額，E01 只談分流電話預約，與名額控管無關。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到初診與複診看診時間不同或初診需預留較長時段。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E03 提到資料填寫要簡單，只觸及「少收資料」的一小部分，但目的是方便長輩填寫，沒有提到不得收集病情等醫療資料的隱私限制。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到不可完全拒絕爽約病人，或院長需能手動解除停權、設定例外。E15 只談記錄爽約。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到預約前一天自動發送提醒。E13 是快輪到時才通知，時點與目的都不同。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E15 只提到記錄爽約情況，缺少累計次數後自動暫停線上預約權限的核心需求。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E12",
+      "partial": false,
+      "reason": "E12 明確要求醫師臨時停診時自動通知所有已預約病人或家屬，不需櫃台逐一撥打，涵蓋主要意圖；改約協助的細節未提及但可接受。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E05",
+      "partial": false,
+      "reason": "E05 明確要求線上介面字體大、操作簡單，且不需要記憶帳號密碼，與隱藏需求一致。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E06",
+      "partial": false,
+      "reason": "E06 要求家屬能一次為多位家人安排預約，涵蓋一人替多位家人預約的核心需求；E06 未明確提到後續管理，但主要意圖已涵蓋。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E13 是系統主動通知快輪到的病人或家屬，與病人線上主動查看目前叫號進度的需求方向不同，只有部分相關。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20"
+  ],
+  "recall": 0.3,
+  "precision": 0.15,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

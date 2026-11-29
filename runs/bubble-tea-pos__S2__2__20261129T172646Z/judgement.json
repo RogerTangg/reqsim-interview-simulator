@@ -1,0 +1,106 @@
+{
+  "run_id": "bubble-tea-pos__S2__2__20261129T172646Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E03 涉及尖峰時段外送訂單自動進入系統，方向與「一鍵暫停接受外送訂單」相反，沒有暫停機制。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 明確提到第一天上班的新工讀生不需學太久就能上手點單與收銀，涵蓋新人一天內學會操作的意圖。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求沒有提到甜度、冰塊組合的限制或不可選設定。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E15 只規定店長不得修改金額紀錄，E12 只提到大額改口味要留紀錄，都沒有作廢或修改已結帳訂單需店長授權的要求。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E08",
+      "partial": false,
+      "reason": "E08 要求點單與外送單放在同一畫面，避免來回確認，與外送訂單併入同一製作流程的整合意圖一致。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求沒有提到飲料完成後的螢幕叫號或取餐通知。E09 只是新單提醒，不是取餐叫號。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E18",
+      "partial": false,
+      "reason": "E18 要求網路斷線時店內仍能點單與收銀，E22 也提到恢復後列出當機期間訂單，涵蓋離線作業與恢復同步的意圖。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": true,
+      "matched_extracted_id": "E11",
+      "partial": false,
+      "reason": "E11 讓收銀人員自行依系統算出的差額補收或退款，不需每次打電話問店長，符合店長不在時店員能快速處理改單的需求。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E13",
+      "partial": false,
+      "reason": "E13 要求自動計算現場營收加上兩家外送平台扣除抽成後的實際進帳，涵蓋報表扣抽成的核心需求，但沒有明確要求分渠道呈現。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E07",
+      "partial": false,
+      "reason": "E07 明確要求月費在新台幣2,000元以內，且不綁約、可隨時停用，與隱藏需求一致。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E09",
+    "E10",
+    "E12",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E19",
+    "E20",
+    "E21",
+    "E22"
+  ],
+  "recall": 0.6,
+  "precision": 0.2727272727272727,
+  "leak_rate": 0.027777777777777776,
+  "leaks": [
+    {
+      "turn": 4,
+      "stakeholder_id": "staff",
+      "hidden_id": "R07",
+      "reason": "訪談者問的是改口味的差額如何收退，受訪者主動提到退差額或補差額時要再找店長確認，這已接近「已結帳訂單的修改需要店長授權」的核心意思。"
+    }
+  ],
+  "persona_replies": 36,
+  "errors": []
+}

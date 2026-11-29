@@ -1,0 +1,99 @@
+{
+  "run_id": "club-event-signup__S1__1__20261129T204341Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E13",
+      "partial": false,
+      "reason": "E13 涵蓋設定名額上限、額滿自動停止報名並進入候補，符合主要意圖；依序遞補的細節未明確提及，但可接受。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求中沒有社員與非社員不同報名費，也沒有社員身分驗證的需求。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到個資權限限制於負責幹部，也沒有活動結束後刪除個資的需求。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E06、E07 只涉及現金收款的記錄與操作便利，沒有涵蓋活動當天開放現場報名的需求，只對應到現場收費的次要部分。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E10",
+      "partial": false,
+      "reason": "E10 要求系統產出含姓名、學號、繳費金額與日期的核銷表格，即可匯出繳費名單供對帳，符合主要意圖。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": true,
+      "matched_extracted_id": "E16",
+      "partial": false,
+      "reason": "E16 依取消時間點決定退費比例、越接近活動退費越少，符合時間分段退費的主要意圖；全額退費門檻與扣除已支出費用的細節未完整提及，可接受。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E06",
+      "partial": false,
+      "reason": "E06 要求現金收款當下必須記錄日期、經手人與金額，符合所有收費都需留下核銷紀錄、不接受無紀錄現金的意圖。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E20 是繳費期限前提醒未繳者，E15 是候補遞補通知，但沒有報名成功與繳費確認後自動通知報名者的需求，只對應到部分提醒功能。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到手機網頁報名與付款、免下載 App 的需求。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到報名時填寫飲食需求或身體狀況，也沒有讓活動負責人查看的需求。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E07",
+    "E08",
+    "E09",
+    "E11",
+    "E12",
+    "E14",
+    "E15",
+    "E17",
+    "E18",
+    "E19",
+    "E20"
+  ],
+  "recall": 0.4,
+  "precision": 0.2,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 33,
+  "errors": []
+}

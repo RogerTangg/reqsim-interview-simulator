@@ -1,0 +1,95 @@
+{
+  "run_id": "bubble-tea-pos__S3__2__20261129T200604Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E02 提到外送接單控制的依據，但未描述可一鍵暫停接單的功能，偏向提供單量數據，與一鍵暫停的操作需求方向不完全一致。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E16 只提到店員可照用、老闆不需每天操作，未涉及新進員工一天內學會操作的情境。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E03 與 E07 談的是點單核對與選項輸入，未提出甜度冰塊組合不可選、熱飲不能選少冰的限制規則。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及作廢或修改已結帳訂單需店長授權，也沒有操作紀錄的需求。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E04",
+      "partial": false,
+      "reason": "E04 明確要求外送單與現場單自動進入同一介面並即時通知製作端，與合併為同一製作佇列相符。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": true,
+      "matched_extracted_id": "E05",
+      "partial": false,
+      "reason": "E05 要求做好後自動在螢幕跳出提醒通知前台與外送區，取代喊號，與螢幕叫號通知取餐一致。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E09 只提到穩定運作、減少當機，未涉及斷網時離線點餐結帳及恢復後自動同步。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及店員在店長不在時快速修改已下單內容的需求；E03 僅涉及下單前的內容核對。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E10",
+      "partial": false,
+      "reason": "E10 要求每天自動產生扣除平台抽成後的實際進帳金額，並依各平台規則計算，與區分現場與平台並扣除抽成的報表相符。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E14",
+      "partial": false,
+      "reason": "E14 明確要求每月費用在新台幣兩千元以內；另 E15 要求不能綁約三年，涵蓋不綁長期合約的部分。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E02",
+    "E03",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E11",
+    "E12",
+    "E13",
+    "E15",
+    "E16"
+  ],
+  "recall": 0.4,
+  "precision": 0.25,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

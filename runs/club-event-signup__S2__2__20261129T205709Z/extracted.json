@@ -1,0 +1,135 @@
+[
+  {
+    "id": "E01",
+    "content": "名額有限時，系統依報名先後自動劃分正取與候補名單（例如迎新宿營 40 個名額、60 人報名），不需幹部逐一計算誰上、誰候補。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E02",
+    "content": "有人取消報名時，系統自動依候補順序遞補，並通知下一位候補者是否要補上，不需幹部逐一私訊。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E03",
+    "content": "社員報名後，系統即時顯示「報名成功」或「候補第幾位」，並可寄送至信箱確認，減少社員私訊幹部詢問的次數。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E04",
+    "content": "大量同時報名（如迎新宿營）時，系統不得當機或打不開，確保社員能順利完成報名。",
+    "category": "non_functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E05",
+    "content": "幹部（如財務、場地）可查看報名名單，以協助對帳與活動籌備。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E06",
+    "content": "報名表需收集匯款帳號後五碼，系統依後五碼與金額自動比對轉帳紀錄與報名資料，標示已付款或未配對的社員，取代人工逐筆翻查網銀明細。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E07",
+    "content": "配對失敗或金額不符（如少匯、匯錯金額、後五碼填錯、未填學號）時，系統自動通知社員補正（補匯或更正），總務只需確認處理是否完成，不需在群組反覆追問。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E08",
+    "content": "系統自動整理已報名且已付款的名單，供總務直接取用，不需社長再手動拼整一份給總務。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E09",
+    "content": "系統能一鍵匯出課外組範本格式的核銷表，逐筆列出繳費者、繳費金額與收款日期，並可附上網銀明細或收據影本，免去從表單重新抄寫的時間。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E10",
+    "content": "系統自動產出保險單位所需的參加者名單，以及遊覽車所需的人數，不需從表單另外抄出整理。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E11",
+    "content": "退費須記錄退費帳號與原因，並經社長與指導老師共同確認後才核准扣款，且保留紀錄供之後課外組查詢。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E12",
+    "content": "退費時若保險、遊覽車等費用已先支出，系統需能將這些支出入帳，並可附上差額說明（如因臨時退出而未收回的社費），供學校查核。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E13",
+    "content": "帳務金額必須計算正確，且與收支紀錄一致，金額算錯是總務最不能接受的狀況。",
+    "category": "non_functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E14",
+    "content": "報名表收集身分證字號與生日供保險使用，這些個資須限定可接觸的人員並建立保管規範，防止資料外洩。",
+    "category": "constraint",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E15",
+    "content": "社員可用手機瀏覽器（不需下載 App）完成報名並查詢個人報名狀態（正取或候補第幾位）與集合時間，且不需要頻繁登入。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E16",
+    "content": "活動取消或更改時間時，系統主動推播通知社員手機，讓社員能盡快知道。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E17",
+    "content": "活動頁面提供集合時間、裝備清單與注意事項供社員事前查看，其中集合時間為最優先顯示的資訊。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E18",
+    "content": "報名表欄位說明需清楚，讓大一新生能自行看懂並完成填寫，不必私訊幹部詢問。",
+    "category": "non_functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E19",
+    "content": "系統操作需簡單，社員與幹部都不需要額外學習新的操作流程，以免增加幹部負擔。",
+    "category": "non_functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 7
+  }
+]

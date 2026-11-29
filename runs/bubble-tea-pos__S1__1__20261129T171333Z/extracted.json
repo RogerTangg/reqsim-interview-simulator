@@ -1,0 +1,93 @@
+[
+  {
+    "id": "E01",
+    "content": "尖峰時段（如下午四點至六點）店員可一鍵暫停外送接單，讓店內客人優先處理。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E02",
+    "content": "少冰、微糖等常用客製化選項應能一鍵選取，並清楚標示給吧台，取代手寫或手動逐字打字，減少漏記與做錯。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E03",
+    "content": "點單操作速度不得比手寫慢，手寫大約幾秒即可完成一張單，系統在尖峰時段不應讓排隊客人久等。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E04",
+    "content": "刪單與退款必須經店長同意才能執行，且系統須記錄每筆操作是由誰按下的，以便查核短少與改單責任。",
+    "category": "business_rule",
+    "source_stakeholder": "manager",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E05",
+    "content": "店長需能在每日對帳時，依系統資料核對收銀機數字與抽屜現金是否相符。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E06",
+    "content": "外送平台單與店內紙本單應集中在同一個待做畫面，依順序排列，店員完成後可直接點選標記完成，避免外送單被遺漏、也減少在平板與紙本單之間來回切換。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E07",
+    "content": "收銀時應能一眼看出每張單（包含外送單）是否已送到吧台製作，避免單已收款但外送單仍無人製作。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E08",
+    "content": "外送平台單的備註內容應直接顯示在做飲料的地方，不需由收銀或外場人員再轉述給吧台。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E09",
+    "content": "系統應每日自動計算當日現金營收加上兩家外送平台入帳金額，並扣除各平台抽成，算出當日實際營收，無需老闆每晚手動抄寫與計算。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E10",
+    "content": "老闆晚上打開手機即可直接看到當日賺多少的簡單數字，不需再登入後台或點入多層畫面查找。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E11",
+    "content": "當發生一次退款金額達數百元或同一筆重複刪單的情況時，系統應通知老闆，老闆可用手機以一個按鈕同意或拒絕，不需每筆都進行確認。",
+    "category": "business_rule",
+    "source_stakeholder": "owner",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E12",
+    "content": "系統應依銷售量追蹤茶葉、牛奶、珍珠等原物料用量，並在庫存快不夠時提前通知老闆補貨，特別是週末珍珠臨時爆量時須預留補貨時間。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E13",
+    "content": "老闆日常操作應極簡，只需晚上打開手機查看當日營收，不需每日登入、大量輸入資料或另外學習複雜操作。",
+    "category": "non_functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 12
+  }
+]

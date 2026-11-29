@@ -1,0 +1,121 @@
+[
+  {
+    "id": "E01",
+    "content": "點單與收銀操作要簡單，新進工讀生第一天就能上手，不需要記住太複雜的步驟。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 1
+  },
+  {
+    "id": "E02",
+    "content": "點單時系統要能提醒或防止點錯（例如熱飲被誤點成少冰），避免做錯後重做、浪費材料、客人不滿。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E03",
+    "content": "系統上線時間要避開每天下午4至6點的外送與現場尖峰，且不影響假日營業。",
+    "category": "constraint",
+    "source_stakeholder": "manager",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E04",
+    "content": "刪單與退款必須經店長同意才能執行，並記錄是誰操作的，工讀生不能自行刪單或退款。",
+    "category": "business_rule",
+    "source_stakeholder": "manager",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E05",
+    "content": "現場單與外送單集中在同一畫面，並能一眼分辨來源，不需要來回切換畫面。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E06",
+    "content": "新訂單進入時，畫面要明顯跳出並伴隨聲音提醒，避免工讀生漏單。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E07",
+    "content": "飲料旁要直接標示甜度與冰量，讓尖峰時店員一眼就能確認，不必回頭翻紙本單。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E08",
+    "content": "網路或收銀機斷線時，系統仍要能點單與收款，不能整個無法操作。",
+    "category": "non_functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E09",
+    "content": "結帳後若客人要改單（例如換口味），要能簡單完成，不需要找出已結帳的單、重算金額並繞好幾步。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E10",
+    "content": "店長不在店內時，店員仍能遠端送出退款或改單請求，並由店長遠端核准，不必每次打電話找店長。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E11",
+    "content": "收銀機按鍵與操作回應要快，不能按完還在轉而讓後面的客人等待。",
+    "category": "non_functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E12",
+    "content": "系統每晚自動計算當日淨營收（扣除外送平台抽成），並分開列出現金、刷卡與各外送平台的金額，讓老闆晚上打開就能看到實收與各管道獲利比較。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E13",
+    "content": "每筆交易都要留下紀錄，當現金與刷卡金額有差額時，老闆能一眼找出是哪一筆出問題，不必自己翻單子。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E14",
+    "content": "刪單與改單的紀錄要讓老闆事後查看（包含誰刪、刪了什麼），作為晚上對帳的依據。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E15",
+    "content": "系統要定期（每週或每月）產出簡單易懂的銷售彙總，讓老闆一眼看出哪幾款熱賣、哪幾款滯銷，作為調整菜單或下架的依據。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E16",
+    "content": "系統月費須在2000元以內，且不接受綁約三年的長期合約，以免系統不好用時被套住。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E17",
+    "content": "若新系统需要更換硬體，必須先評估費用，並由老闆決定是否更換。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 12
+  }
+]

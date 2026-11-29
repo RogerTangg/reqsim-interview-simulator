@@ -1,0 +1,142 @@
+[
+  {
+    "id": "E01",
+    "content": "系統需能分流部分電話預約需求，讓院長看診時不被電話打斷，並減少病人反覆撥打才打通的情況。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 1
+  },
+  {
+    "id": "E02",
+    "content": "病人預約時須登記姓名、生日與電話，以區分同名同姓的病人。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E03",
+    "content": "病人需填寫的資料要簡單，不可太複雜，以免長輩填寫時感到麻煩。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E04",
+    "content": "電話與櫃台預約的管道必須保留，系統不可強迫病人改用線上預約。",
+    "category": "business_rule",
+    "source_stakeholder": "patient",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E05",
+    "content": "線上預約介面需字體大、操作簡單，且不需要病人記憶帳號密碼即可使用。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E06",
+    "content": "家屬需能一次為多位家人（例如三人）安排同一天的時段，並以連續時段為佳。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E07",
+    "content": "家屬代為預約或處理時，櫃台需能以認得本人、或來電者為家屬（如兒子）並以其電話或名字登記等方式，確認其有權代辦。",
+    "category": "business_rule",
+    "source_stakeholder": "patient",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E08",
+    "content": "櫃台接到來電時，螢幕角落需跳出來電提示，讓櫃台不需分神盯著電話即可知道有人在等。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E09",
+    "content": "來電時櫃台畫面需直接顯示病人最近一次看診日期、常用藥與陪同家人等資訊，讓櫃台能快速以多項線索確認身分，不必翻查紙本登記簿。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E10",
+    "content": "病人改約或取消時，系統需即時同步電話與櫃台的紀錄並自動釋出時段，不可要求櫃台另外補記，以避免時段空放或誤判，並避免紙本與電腦重複登記。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E11",
+    "content": "當天時段排滿時，病人可加入候補，有空位時依序補入（長輩可在旁等候補位）。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E12",
+    "content": "醫師臨時停診或病人時段調整時，系統需自動通知已預約的病人或其家屬（電話或簡訊），不需櫃台逐一撥打。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E13",
+    "content": "系統需能在病人預約的時段快輪到時通知本人或家屬（電話或簡訊），讓家屬可以晚一點出門、減少長時間等候。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E14",
+    "content": "系統上線的過渡期間，舊的手寫登記簿歷史紀錄需能在電腦中查到，避免找不到病人的紀錄。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E15",
+    "content": "系統需能記錄病人爽約情況，但不需要提供複雜報表或統計畫面給院長。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E16",
+    "content": "網路中斷或系統故障時，櫃台仍需能以電話與紙本登記維持掛號運作，不可讓病人因此等待。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E17",
+    "content": "系統在早診（約七點多開始）前必須可正常使用，且單次停機時間不可過長。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E18",
+    "content": "病人資料只開放給院長與兩位櫃台同仁查看，其他人不得存取。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E19",
+    "content": "系統需能在診所現有環境運作，即櫃台與診間各一台電腦、一般寬頻網路。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E20",
+    "content": "系統需於明年冬天流感季前完成上線，以因應病人增加的高峰。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  }
+]

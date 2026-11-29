@@ -1,0 +1,135 @@
+[
+  {
+    "id": "E01",
+    "content": "線上預約不得佔滿整個門診時段，須保留部分名額給現場掛號與電話掛號的病人，避免老病人因無法使用網路而被擋在外面、沒有位子看診。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E02",
+    "content": "每個早診或晚診最多看診約40位病人，系統排約時需依此上限控管名額，避免線上預約打亂院長的看診節奏。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E03",
+    "content": "初診病人每位至少需排10分鐘（問病史、看舊資料），回診拿藥每位約3分鐘，系統排時段時須依病人類型分別計算所需時間。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E04",
+    "content": "初診與回診病人須分開排在不同時段，避免回診病人等候過久、院長看診過於趕促；固定時段可依當天人數調整。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E05",
+    "content": "慢性病人每月回診拿藥的預約應排在較固定的時段，不與初診病人混排。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E06",
+    "content": "系統操作要簡單，上線後不可讓護理師與櫃台花更多時間在電腦上，須省事而非增加工作負擔。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E07",
+    "content": "病人送出線上預約前，系統須核對姓名、電話與預約時段，避免因資料填錯而聯絡不到病人或時段對不上。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E08",
+    "content": "病人可在線上直接取消或改期，取消或改期的紀錄須在系統內完成，不需櫃台另外用紙本記錄後再重複輸入電腦。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E09",
+    "content": "病人取消預約後，該時段須釋出，讓後續病人可以補位，避免空位白白浪費。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E10",
+    "content": "線上取消或改期的異動須主動提醒櫃台人員，並且在櫃台即可直接看到，不需一直盯著電腦，避免電話忙碌時漏看。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E11",
+    "content": "櫃台人員可查詢與修改線上預約的資料，病人線上預約後又來電時，不需重新查找或重複修改，避免兩邊都要處理。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E12",
+    "content": "時段已額滿時，系統須顯示其他可選時段（例如同一天其他時段、隔天上午或下午），讓病人自行點選，減少來電或來櫃台追問。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E13",
+    "content": "病人可為家中多位成員（如先生與母親）一次預約，家人可代為安排，不需分別操作。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E14",
+    "content": "預約不強制病人自行設定帳號密碼，可改以電話或家人協助確認身分，並仍須確保身分確認方式安全。",
+    "category": "constraint",
+    "source_stakeholder": "patient",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E15",
+    "content": "預約完成後的通知須簡短且只寫明哪位家人、幾號、幾點，並可透過電話告知，避免訊息太多或字太小而看不懂。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E16",
+    "content": "看診前須有提醒機制（如電話提醒），確保病人在叫號前已到診所，不會叫到號時仍在家中。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E17",
+    "content": "病人當天若因身體不適需提早或變更看診時間，可由櫃台代為改時間，或病人自行在手機上修改。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E18",
+    "content": "手機預約介面的字體要大、按鈕要大且清楚，方便老花或不熟悉手機的長輩直接操作。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E19",
+    "content": "病人（或家屬）可查詢目前叫號進度與前面還有幾位，避免長時間坐候卻不知道是否輪到自己。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 12
+  }
+]

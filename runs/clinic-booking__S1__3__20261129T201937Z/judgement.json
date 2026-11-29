@@ -1,0 +1,94 @@
+{
+  "run_id": "clinic-booking__S1__3__20261129T201937Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 明確限定每診開放名額上限並保留部分名額給現場掛號病人，與隱藏需求一致。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何整理出的需求提到初診與複診所需時間不同或需預留較長的初診時段。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到限制系統只收集預約所需的最少資料或不得儲存病情描述；E05 只涉及候補登記資料，不構成此需求。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到不可完全拒絕爽約病人，或院長可手動解除停權與設定例外。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到預約前一天自動發送提醒；E11 是快輪到時的電話通知，時點與目的不同。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到累計爽約次數後自動暫停線上預約權限；E04 只是讓病人可取消改期以減少空位，未涉及懲處機制。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E08 涵蓋停診時記錄受影響病人的通知結果並避免重複撥打，但未提到系統一次通知所有受影響病人，也未包含協助改約；E09 僅是病人自行上線查詢，也不足以構成。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E13",
+      "partial": false,
+      "reason": "E13 要求大字體、步驟簡單以利年長病人操作，符合此隱藏需求的特定對象與設計方向。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到一人可替多位家人預約或管理其預約。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E03 與 E10 描述的是各時段剩餘號數，並非目前已叫到的號碼即時進度；E11 是電話提醒，也不是線上查看看診進度。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12"
+  ],
+  "recall": 0.2,
+  "precision": 0.15384615384615385,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 34,
+  "errors": []
+}

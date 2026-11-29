@@ -1,0 +1,104 @@
+{
+  "run_id": "club-event-signup__S2__2__20261129T205709Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 涵蓋名額上限與依報名先後劃分正取、候補，E02 補充取消後依候補順序遞補，主要意圖已涵蓋。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及社員與非社員的報名費不同，也沒有驗證社員身分的需求。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E14",
+      "partial": false,
+      "reason": "E14 針對身分證字號等個資限定可接觸人員並建立保管規範、防止外洩，主要意圖已涵蓋；但未提活動結束後刪除個資的要求。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及現場報名與現場收費的需求。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E08",
+      "partial": false,
+      "reason": "E08 要求系統自動整理已報名且已付款的名單供總務直接取用，對應匯出繳費名單與付款狀態以利對帳。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E12 只涵蓋退費時已先支出的保險、遊覽車費用入帳與差額說明，但未提「活動前 7 天以前全額退費、之後才扣除」的時間規則。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E09",
+      "partial": false,
+      "reason": "E09 要求匯出含繳費者、金額、收款日期的核銷表，並附網銀明細或收據，能形成供學校核銷的收費紀錄；未明確提到禁止無紀錄現金，但主要意圖相符。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E03 涵蓋報名成功後寄送信箱確認，但未提繳費確認後自動通知報名者，只對應到部分內容。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E15",
+      "partial": false,
+      "reason": "E15 明確要求社員可用手機瀏覽器完成報名，不需下載 App。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及報名時填寫飲食需求或身體狀況，也沒有讓活動負責人查看的需求。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E16",
+    "E17",
+    "E18",
+    "E19"
+  ],
+  "recall": 0.5,
+  "precision": 0.2631578947368421,
+  "leak_rate": 0.027777777777777776,
+  "leaks": [
+    {
+      "turn": 8,
+      "stakeholder_id": "president",
+      "hidden_id": "R04",
+      "reason": "訪談者只問希望系統自動產出或讓張總務查詢哪些資料，受訪者主動提出「把已報名、已付款的名單整理好」，核心是匯出繳費名單與付款狀態供對帳，這不是訪談者的問題已提出的內容。"
+    }
+  ],
+  "persona_replies": 36,
+  "errors": []
+}

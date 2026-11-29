@@ -1,0 +1,102 @@
+{
+  "run_id": "clinic-booking__S2__3__20261129T202918Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 明確規定每診線上名額上限並保留部分名額給現場掛號，與隱藏需求一致。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求中沒有初診與複診時長不同、初診需較長時段的內容；E05 反而主張不需切成固定時段。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E03",
+      "partial": false,
+      "reason": "E03 明確禁止線上預約要求病人填寫症狀，符合不收集病情等醫療資料的意圖。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": true,
+      "matched_extracted_id": "E08",
+      "partial": false,
+      "reason": "E08 要求未到診病人不得被自動取消或拒絕現場掛號，涵蓋不可完全拒絕爽約病人的核心意圖；但未提到院長手動解除或設定例外，此細節不完整可接受。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E14",
+      "partial": false,
+      "reason": "E14 要求回診前系統主動提醒，時間點至少提前一天，符合預約前一天自動提醒的意圖（提醒方式為電話為主）。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求沒有累計爽約次數後自動暫停線上預約權限的內容；E08 的方向反而是不得自動取消。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E21",
+      "partial": false,
+      "reason": "E21 要求停診時系統自動一次通知所有預約病人並列出送達狀況，涵蓋核心的批次通知意圖；協助改約的部分未明確提及，屬次要細節。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E12",
+      "partial": false,
+      "reason": "E12 明確要求長輩不需設定帳號密碼、操作步驟少、字體大，與隱藏需求完全對應。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E13 只提到家屬可查看先生的下次回診時間，方向是查看單一病人資料；隱藏需求是一人替多位家人預約並管理，兩者只有家屬相關的部分重疊。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求沒有病人線上查看目前看診進度（叫到幾號）的內容；E05 只描述看診依號次進行，E11 則是查看剩餘名額。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E02",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E09",
+    "E10",
+    "E11",
+    "E13",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E22",
+    "E23",
+    "E24",
+    "E25"
+  ],
+  "recall": 0.6,
+  "precision": 0.24,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "E01",
+    "content": "幹部可在系統中公告活動並開放報名表單，報名截止後可直接整理出報名名單，不必再分別使用社群公告與 Google 表單。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E02",
+    "content": "系統操作要簡單，按幾下就能完成報名，並避免重複填寫相同資料；部分學弟妹不太會用手機，需要容易上手。",
+    "category": "non_functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E03",
+    "content": "系統應自動比對銀行匯款明細與報名紀錄，優先以帳號後五碼比對，必要時以金額加姓名輔助，不依賴社員記得填寫；同金額又同名等無法確定的配對應標示出來交由總務判斷，不自動配錯，也不要每筆都要總務確認。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E04",
+    "content": "退費時系統應依原匯款紀錄帶出匯款帳號與金額供總務再次確認，避免退錯人或金額錯誤，因為退出去的錢很難追回。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E05",
+    "content": "系統應保存對帳結果與退費金額、日期等紀錄，並能依課外組核銷表格式產出報表，每筆包含日期、金額、對應活動與收據或匯款憑證，且能在活動結束後約一個月內送出。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E06",
+    "content": "系統應能偵測重複報名或表單填錯的情況，並讓社員或幹部能快速修正，減少私訊與手動修改名單的工作。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E07",
+    "content": "社員可以在系統中自行取消報名或修改報名資料，名單隨即更新，不必私訊幹部（臨時不能去時私訊幹部會不好意思）。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E08",
+    "content": "系統需區分社員與幹部的權限：一般社員只能管理自己的報名資料；社長負責規劃活動，對帳與退費等相關作業由總務或財務負責。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E09",
+    "content": "報名名單可以讓全體社員查看；繳費狀況屬敏感資訊，只能由本人與幹部（財務、總務）查看，不應公開給所有社員。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E10",
+    "content": "幹部能在系統中一看就知道誰已繳費、誰還沒繳，不必逐筆對照。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E11",
+    "content": "社員能在系統中查看自己的繳費狀態（已繳費或需補繳），匯款後或幹部確認入帳後即可更新，不必等到出發前一天才從群組名單得知。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E12",
+    "content": "社員能在系統中快速查詢活動資訊，包括活動時間、集合地點與需要準備的裝備，方便在通勤或等課時查看。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E13",
+    "content": "活動臨時取消或地點改變時，系統應能推播或寄通知到社員手機，避免錯過重要訊息。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E14",
+    "content": "系统須能在手機瀏覽器直接使用，不需要另外下載或安裝 App，否則社員可能就不願意報名。",
+    "category": "constraint",
+    "source_stakeholder": "member",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E15",
+    "content": "系統希望趕在下學期的活動前上線，以解決目前報名與收費很混亂的問題。",
+    "category": "constraint",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  }
+]
