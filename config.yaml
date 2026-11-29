@@ -1,0 +1,18 @@
+# ReqSim 實驗設定
+# Model used by AnalystAgent, PersonaAgent, RevealJudge, Extractor and Judge.
+model: anthropic/claude-haiku-5-5
+# Judge model; kept identical to `model` unless audit agreement < 85% (see docs/DECISIONS.md).
+judge_model: anthropic/claude-haiku-5-5
+
+interview:
+  max_turns_per_stakeholder: 12
+  persona_max_chars: 120
+
+budget:
+  per_run_usd: 1.0
+  total_usd: 10.0
+
+paths:
+  cases_dir: cases
+  runs_dir: runs
+  results_dir: results
