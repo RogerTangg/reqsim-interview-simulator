@@ -8,7 +8,8 @@ import pytest
 
 from reqsim.analyst_agent import END_MARKER, AnalystAgent
 from reqsim.case_loader import load_case
-from reqsim.interview import make_run_id, run_interview, run_single
+from reqsim.interview import make_run_id, rejudge, run_interview, run_single
+from reqsim.judge import Judgement
 from reqsim.llm import LLMClient
 from reqsim.models import Case
 from reqsim.persona_agent import PersonaAgent, clean_reply, truncate_reply
@@ -25,41 +26,62 @@ def case() -> Case:
     return load_case(CASE_PATH)
 
 
+EXTRACT_REPLY = (
+    '{"requirements": [{"content": "尖峰時能暫停外送", "category": "functional",'
+    ' "source_stakeholder": "manager", "evidence_turn": 1}]}'
+)
+MATCH_REPLY = '{"matches": [{"hidden_id": "R01", "found": true, "matched_extracted_id": "E01"}]}'
+
+
+def component_of(call: dict[str, Any]) -> str:
+    system = call["messages"][0]["content"]
+    for marker, name in (
+        ("揭露判斷器", "judge"),
+        ("資深系統分析師", "analyst"),
+        ("整理出需求清單", "extractor"),
+        ("需求訪談評分員", "match"),
+        ("品質檢查員", "leak"),
+    ):
+        if marker in system:
+            return name
+    return "persona"
+
+
 class RoutingFake:
     """Fake LiteLLM completion that answers by component (detected from the system prompt)."""
 
-    def __init__(self, judge_replies: list[str], analyst_end_after: int = 2) -> None:
+    def __init__(
+        self,
+        judge_replies: list[str],
+        analyst_end_after: int = 2,
+        leak_reply: str = '{"leaks": []}',
+    ) -> None:
         self.judge_replies = list(judge_replies)
         self.analyst_end_after = analyst_end_after
+        self.leak_reply = leak_reply
         self.calls: list[dict[str, Any]] = []
-        self._analyst_calls = 0
 
     def __call__(self, **kwargs: Any) -> Any:
         self.calls.append(kwargs)
-        system = kwargs["messages"][0]["content"]
-        if "揭露判斷器" in system:
+        kind = component_of(kwargs)
+        if kind == "judge":
             reply = self.judge_replies.pop(0) if self.judge_replies else '{"triggered": []}'
-        elif "資深系統分析師" in system:
-            self._analyst_calls += 1
+        elif kind == "analyst":
             asked = sum(1 for m in kwargs["messages"] if m["role"] == "assistant")
             reply = END_MARKER if asked >= self.analyst_end_after else f"問題 {asked + 1}？"
+        elif kind == "extractor":
+            reply = EXTRACT_REPLY
+        elif kind == "match":
+            reply = MATCH_REPLY
+        elif kind == "leak":
+            reply = self.leak_reply
         else:
             reply = "嗯，我想想。"
         return make_response(reply)
 
 
 def _components(fake: RoutingFake) -> list[str]:
-    out = []
-    for call in fake.calls:
-        system = call["messages"][0]["content"]
-        out.append(
-            "judge"
-            if "揭露判斷器" in system
-            else "analyst"
-            if "資深系統分析師" in system
-            else "persona"
-        )
-    return out
+    return [component_of(c) for c in fake.calls]
 
 
 def _client(fake: RoutingFake) -> LLMClient:
@@ -215,8 +237,21 @@ def test_run_single_writes_run_dir(tmp_path: Path, case: Case) -> None:
         persona_max_chars=120,
         effort={"persona": "low"},
     )
-    for name in ("config.json", "transcript.jsonl", "reveals.jsonl", "usage.json"):
+    for name in (
+        "config.json",
+        "transcript.jsonl",
+        "reveals.jsonl",
+        "extracted.json",
+        "judgement.json",
+        "usage.json",
+    ):
         assert (run_dir / name).exists(), name
+    judgement = Judgement.model_validate_json((run_dir / "judgement.json").read_text("utf-8"))
+    assert judgement.recall == pytest.approx(0.1)  # 1 of 10 hidden requirements
+    assert judgement.precision == 1.0
+    assert judgement.unmatched_extracted == []
+    usage = json.loads((run_dir / "usage.json").read_text(encoding="utf-8"))
+    assert {"analyst", "persona", "extractor", "judge", "leak_check"} <= set(usage["by_component"])
     config = json.loads((run_dir / "config.json").read_text(encoding="utf-8"))
     assert config["strategy"] == "S1" and "git_commit" in config
     assert run_dir.name.startswith("bubble-tea-pos__S1__1__")
@@ -228,3 +263,30 @@ def test_make_run_id_format() -> None:
 
     now = datetime(2026, 12, 2, 8, 30, tzinfo=UTC)
     assert make_run_id("c", "S2", 3, now) == "c__S2__3__20261202T083000Z"
+
+
+def test_rejudge_rewrites_judgement(tmp_path: Path, case: Case) -> None:
+    fake = RoutingFake([], analyst_end_after=1)
+    run_dir = run_single(
+        case,
+        "S1",
+        rep=1,
+        llm=_client(fake),
+        out_dir=tmp_path,
+        max_turns=2,
+        persona_max_chars=120,
+        effort={},
+    )
+    (run_dir / "judgement.json").unlink()
+    judgement = rejudge(run_dir, case, _client(RoutingFake([])))
+    assert judgement.recall == pytest.approx(0.1)
+    assert (run_dir / "judgement.json").exists()
+    usage = json.loads((run_dir / "usage.json").read_text(encoding="utf-8"))
+    assert len(usage["rejudge"]) == 1
+
+
+@pytest.mark.parametrize("strategy", ["S1", "S2", "S3"])
+def test_all_strategies_have_prompts(case: Case, strategy: str) -> None:
+    agent = AnalystAgent(LLMClient("m"), strategy)
+    system = agent.build_messages(case, case.stakeholders[0], [], [])[0]["content"]
+    assert f"（{strategy}）" in system
