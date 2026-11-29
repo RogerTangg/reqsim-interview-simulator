@@ -1,0 +1,114 @@
+[
+  {
+    "id": "E01",
+    "content": "系統應追蹤冰塊、珍珠等配料的剩餘量，在快不夠時主動提醒店長叫貨，取代目前靠經驗和記憶判斷、忙時常漏叫的做法，避免客人點了才發現缺料。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E02",
+    "content": "下午四點到六點外送單湧入時，系統應提供單量管理或外送接單控制的依據，取代店長憑感覺在現場排到門口時才關閉外送的做法。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E03",
+    "content": "點單輸入時系統應有核對機制，讓甜度、冰塊、加料等內容在送到製作端前被確認，避免工讀生照打錯誤的點單，導致做錯飲料後重做、浪費材料、客人不滿。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E04",
+    "content": "外送單與現場紙本單應自動進入同一個介面並即時通知製作端，不再需要工讀生同時查看兩台平板和紙單，避免漏單。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E05",
+    "content": "每張單做好後，系統應自動通知前台與外送區（例如螢幕跳出提醒），取代目前靠喊號或在紙單上畫格子的方式，減少客人反覆詢問「好了沒」。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E06",
+    "content": "製作端應能以一次操作（例如按一下）就將整張單標記為完成，忙碌時不需逐杯點擊。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E07",
+    "content": "甜度、冰塊和加料應以選項方式輸入而非自由打字，並在製作畫面上清楚呈現；品項與數量（如「珍珠奶茶 大杯 x1」）應最顯眼，「半糖少冰」等要求需明顯，加料以標示方式呈現，不與其他文字擠在一起。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E08",
+    "content": "外送單的取餐應能以單號與袋子對應，避免號碼重複叫、外送員取餐時需逐袋翻找的情況。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E09",
+    "content": "收銀時系統應整合現場與外送品項、自動計算金額與找零，並能穩定運作、減少當機和重複點到，避免尖峰時段排隊過長、客人催促。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E10",
+    "content": "系統應每天自動產生扣除平台抽成後的實際進帳金額，且抽成扣除需依各平台實際扣款規則計算，讓老闆晚上打開就能看到當日實際進帳。",
+    "category": "business_rule",
+    "source_stakeholder": "owner",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E11",
+    "content": "系統應將現場收銀與兩家外送平台的金額自動匯入同一處，讓老闆不必分別登入兩家平台後台查看；白天也能隨時查詢當日營收。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E12",
+    "content": "系統應自動比對外送訂單與平台金額，直接標出對不上的訂單及差額，並以老闆看得懂的方式一眼呈現，不需要另外學習新操作。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E13",
+    "content": "實際進帳數字必須正確，與老闆手上的對帳結果一致；若上線一兩個月後仍常對不上、需要老闆自己重算，即視為系統失敗。",
+    "category": "non_functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E14",
+    "content": "系統的每月費用需在新台幣兩千元以內，超過需重新評估。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E15",
+    "content": "系統不能綁約三年，以免不好用時被長期套住。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E16",
+    "content": "系統的日常操作應由店長或店員即可照用，老闆本人白天在其他工作，無法每天操作；維護方式可再評估。",
+    "category": "non_functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 11
+  }
+]

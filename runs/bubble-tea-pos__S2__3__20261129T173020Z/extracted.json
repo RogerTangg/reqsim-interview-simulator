@@ -1,0 +1,100 @@
+[
+  {
+    "id": "E01",
+    "content": "外送平台的訂單應自動進入系統，不需店員手動抄到紙上，並以聲音與明顯畫面提醒，且顯示在做飲料的畫面上，避免因同時看多處而漏單。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E02",
+    "content": "新人第一天就能上手收銀，品項與加料（冰塊、甜度、珍珠、布丁等）的選項要直覺、操作層級淺、步驟少，不能像舊收銀機要按好幾層才找到。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 1
+  },
+  {
+    "id": "E03",
+    "content": "客人改單（包括已結帳後才要求更改）要能直接在系統修改，不需重打或在紙單上劃掉重寫；改單後做飲料的畫面要即時顯示原單與新單的差異，不需靠人工喊話通知。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E04",
+    "content": "現場店員可以直接幫客人修改訂單（如甜度、加料），不需先經過店長同意。",
+    "category": "business_rule",
+    "source_stakeholder": "staff",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E05",
+    "content": "刪單與退款必須經過店長或老闆同意，系統要記錄是誰操作的，以便事後查帳（先前曾少了好幾百元卻查不出原因）。",
+    "category": "business_rule",
+    "source_stakeholder": "owner",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E06",
+    "content": "操作人紀錄的留存方式不能增加店員太多操作步驟，因為現場每天都很忙。",
+    "category": "non_functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E07",
+    "content": "網路斷線或變慢（例如下午尖峰時段）時，系統仍要能收款與接單，不能整台停擺讓客人站在櫃台前等待。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E08",
+    "content": "網路恢復後，斷線期間產生的訂單要自動同步進系統，且不漏單、不重複；若有無法補進去的單，要主動提醒老闆或店長處理，不可悄悄消失。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E09",
+    "content": "尖峰時段一張單從點餐到飲料完成，櫃台前的客人應能在幾分鐘內拿到飲料，系統操作速度需配合此要求（具體時間待實測確認）。",
+    "category": "non_functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E10",
+    "content": "系統需自動計算當日實收（現金加各外送平台入帳，扣除各平台各自的抽成）與總筆數，老闆每晚約十點多到店時，當日數字應已算好可直接查看。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E11",
+    "content": "日結報表要一眼就能看懂，不要密密麻麻的表格；現金與各平台明細可以附上，但主畫面以實收與總筆數為重點。",
+    "category": "non_functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E12",
+    "content": "收銀時需能為有統一編號需求的客人輸入統編，以便後續開立發票。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E13",
+    "content": "系統導入的月費需在新台幣2,000元以內，且不可綁約三年。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E14",
+    "content": "系統切換上線時應挑選較不忙的時段進行，以避免影響營業與停下來太久。",
+    "category": "constraint",
+    "source_stakeholder": "manager",
+    "evidence_turn": 9
+  }
+]

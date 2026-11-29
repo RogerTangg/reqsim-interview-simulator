@@ -1,0 +1,142 @@
+[
+  {
+    "id": "E01",
+    "content": "系統能依匯款資訊（如轉帳帳號後五碼、姓名）自動比對報名者與已匯款紀錄，取代總務一筆一筆人工對帳。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E02",
+    "content": "同一筆匯款代多人繳費時，系統可分別記錄每位報名者各自的繳費金額，不需要逐一私訊確認每人出多少。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E03",
+    "content": "當報名者的姓名對不上任何人，或繳費金額與應繳金額不一致時，系統主動提醒幹部，並標示該筆資料。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E04",
+    "content": "報名後超過一定期間仍未繳費的人，系統主動提醒幹部，不需要幹部自行翻表格找出未繳者。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E05",
+    "content": "每筆款項的修改都要保留紀錄，包含修改者與修改時間，且不得覆蓋先前的修改紀錄；打開資料時能一眼看出哪些項目被改過。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E06",
+    "content": "現金收款須在收款當下記錄日期、經手人與金額，不可等事後再回想補記。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E07",
+    "content": "現金收款的記錄操作要快速簡單：收款時只需少量點選，金額與社員姓名可用選單或搜尋輸入，不需要學習一套複雜的新流程。",
+    "category": "non_functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E08",
+    "content": "現金收款紀錄要能即時與線上報名名單比對，系統自動提醒「已報名但未繳費」與「同一人被重複登記」的情況。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E09",
+    "content": "遇到重複登記或金額不符時，系統只能標記並提醒，由總務判斷處理方式，不可自動刪除資料或直接阻擋存入。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E10",
+    "content": "系統要能依課外組要求產出核銷表格，欄位包含姓名、學號、繳費金額、繳費日期與活動名稱；現金收款另須包含收款日期與經手人；表格格式要能因應課外組換版本而調整，不必重新整理。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E11",
+    "content": "退費須獨立記錄（哪一筆退費、退了多少、何時退），不可直接修改原收款金額，且退費要與收入分開計算，以免之後對不上帳。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E12",
+    "content": "每場活動結束後，系統能顯示總收入、已付出的費用（如保險、遊覽車等無法退回的費用）以及兩者之間的差額。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E13",
+    "content": "活動須可設定名額上限（例如 40 人）；報名人數達到上限時系統自動額滿、停止正式報名，並讓後續報名者進入候補，不需幹部私訊逐一詢問。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E14",
+    "content": "社員可在系統上直接取消自己的報名，不需要私訊幹部。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E15",
+    "content": "有空位釋出時，系統主動通知候補的社員，讓其能及時決定是否報名。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E16",
+    "content": "退費規則依取消時間點決定退費比例，取消時間越接近活動，退費越少（例如活動前一兩天取消與提前一個月取消應有不同的退費結果），不可依情況隨意決定。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E17",
+    "content": "退費規則由幹部共同討論後決定，不由社長一人決定。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E18",
+    "content": "退費規則須事先公開給社員知道，社員能在系統上查看自己的退費時間與退費狀態。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E19",
+    "content": "社員可在系統上查看自己的繳費狀態（例如「已確認收款」），不需要私訊詢問或等到出發前才從群組名單確認。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E20",
+    "content": "繳費期限快到時，系統主動提醒尚未繳費的社員，避免社員忘記繳費。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 5
+  }
+]

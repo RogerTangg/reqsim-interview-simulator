@@ -1,0 +1,135 @@
+[
+  {
+    "id": "E01",
+    "content": "系統需辨識同一人重複報名的情況，避免社員以為沒送出而重填，讓社長不必逐一比對重複名單。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E02",
+    "content": "社員可自行線上報名，不需透過私訊由社長代為填寫表單，減少社長的代填工作。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E03",
+    "content": "報名表需收集姓名、學號、手機，以及出隊保險所需的身分證字號與生日。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E04",
+    "content": "額滿後系統自動排定候補順序（例如 40 名額、60 人報名時，超出者進入候補）；有人退出或名額空出時，系統自動依序通知下一位候補，不需社長逐一私訊詢問。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E05",
+    "content": "候補遞補者需在期限內完成繳費，避免拖到活動前一天才匯款而影響名單。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E06",
+    "content": "活動取消或社員退出時，系統需收集退款帳號，讓退費能快速完成，不需社長私訊逐一追問對方要退到哪個帳號。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E07",
+    "content": "系統自動將銀行入帳與報名者比對（依後五碼、金額、匯款日期、匯款人名稱），比對成功者自動標示已繳費；匯款未寫名字、使用暱稱或家人帳戶時，也能對應到報名者，不必在群組詢問「是哪位匯款」。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E08",
+    "content": "對帳對不上的款項需單獨列出成待處理清單，清單顯示金額、匯款日期與匯款人名稱，讓總務能快速判斷，不必整份重看。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E09",
+    "content": "待處理的未對應款項應在對帳時當場處理完成，不拖到下次活動仍留著。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E10",
+    "content": "現金收款需在現場即時登記社員姓名與金額，取代手寫紙與事後回憶，以避免當場收錢卻未登記而造成短少。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E11",
+    "content": "現金存入銀行時需記錄存入日期，以便追蹤現金是否拖延入帳。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E12",
+    "content": "系統需能匯出符合課外組要求格式的收支報表，免去總務將對帳結果重複整理成 Excel 的工作（格式欄位需再向課外組確認，印象中包含日期、姓名、金額、收款方式）。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E13",
+    "content": "退費時系統需記錄已產生且無法退回的費用（例如已訂的保險與遊覽車費用），以便向退出者說明哪些錢收不回來。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E14",
+    "content": "社員可在系統查看自己的報名與繳費狀態，包括「已報名」與「已繳費」，匯款入帳後能看到「已收到」，不必等到出發前才翻找群組名單確認。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E15",
+    "content": "社員可在系統看到活動日期與集合地點，出發前不必再到群組翻找。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E16",
+    "content": "社員可在系統查看自己的退費狀況，知道退費是否已處理，以減少不安與私下詢問。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E17",
+    "content": "報名表的緊急聯絡人欄位需有清楚說明，註明應填寫家人或朋友的電話，避免社員憑感覺填寫。",
+    "category": "non_functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E18",
+    "content": "報名表需提供飲食需求的填寫欄位（例如素食），讓社團能依此準備餐點。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E19",
+    "content": "繳費時系統需提示轉帳備註應填寫本名，降低因備註錯誤或使用暱稱而無法對應的情況。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 8
+  }
+]

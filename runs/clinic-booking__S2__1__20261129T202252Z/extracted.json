@@ -1,0 +1,156 @@
+[
+  {
+    "id": "E01",
+    "content": "每日線上與電話掛號的看診名額上限為40人，超過上限不得再接受掛號。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E02",
+    "content": "系統需保留部分名額給現場直接來診的病人，線上預約不得佔滿所有名額。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E03",
+    "content": "系統不得提供病人在網路上填寫症狀或健康資料的功能，以避免個資外洩。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E04",
+    "content": "病人的病史與看診紀錄必須受到嚴格保護，避免外洩。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E05",
+    "content": "醫師與護理師可查看病人資料；家屬只能查詢預約時間，不得查看病史等醫療紀錄。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E06",
+    "content": "系統需依看診類型設定不同時長：初診約10分鐘，回診拿藥約3分鐘，不得一律排同樣長度的時段。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E07",
+    "content": "病人取消或臨時加號後，系統應能將空出的時段釋出或補給其他病人，且不得增加護理師的工作負擔。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E08",
+    "content": "線上預約額滿時，引導病人的方式（如電話或候補）不得使護理師需額外接聽大量電話。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E09",
+    "content": "櫃台人員需能即時看到現在剩餘的可掛號名額，不必再翻排班表計算。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E10",
+    "content": "病人取消預約時，系統需即時通知櫃台，並顯示哪個號已空出。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E11",
+    "content": "系統故障無法使用時，櫃台需有紙本或其他備援作業方式，確保電話掛號不中斷、不漏接病人。",
+    "category": "non_functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E12",
+    "content": "櫃台輸入病人資料時，系統需能依打入的文字自動比對既有病人，減少重複拼字的麻煩。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E13",
+    "content": "自動比對結果需能再以生日或電話篩選，以區分同姓的家人。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E14",
+    "content": "病人的聯絡電話需能正確記錄與核對，以便診所在需要改時間或取消時能找到病人。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E15",
+    "content": "送出預約前，系統需顯示確認畫面，列出病人姓名、日期與時段，讓家屬確認不會掛錯人。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E16",
+    "content": "一個帳號需能切換幫本人、先生與母親等多位家人掛號，且切換時須清楚區分目前操作的是哪一位病人，避免搞錯。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E17",
+    "content": "家屬需能在手機上一次為多位家人完成掛號，減少反覆打電話排時間的麻煩。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E18",
+    "content": "系统應於所選時段已滿時，直接列出其他可選的時段供病人選擇。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E19",
+    "content": "介面需使用大字體，並提供一步一步的操作說明，方便長輩與不熟悉網路的家屬使用。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E20",
+    "content": "系統需保留電話與櫃台掛號、取消的管道，病人看不懂或不想用網路時可直接電話辦理。",
+    "category": "constraint",
+    "source_stakeholder": "patient",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E21",
+    "content": "病人需能查看下次回診時間、上次就診日期，以及預約的時間與看診對象。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E22",
+    "content": "系統需在回診前提醒病人，提醒方式可為LINE、簡訊或電話語音，以避免忘記回診。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 11
+  }
+]

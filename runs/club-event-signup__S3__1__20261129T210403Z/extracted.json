@@ -1,0 +1,93 @@
+[
+  {
+    "id": "E01",
+    "content": "系統應自動偵測並阻擋同一社員重複報名，避免名單出現重複或填錯電話等資料混亂，取代社長一筆筆人工比對名單的作法。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E02",
+    "content": "社員應能在系統中自行修改報名資料或取消報名，不必私訊社長手動改名單；重要資料的變更需由幹部確認。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E03",
+    "content": "社員取消報名後，系統應能提醒候補名單中的人有名額可補上，避免社長忘記或延遲私訊候補者。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E04",
+    "content": "系統應能驗證報名者是否為本社社員，防止外系人士以社員身分報名或繳費，導致收錯錢。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E05",
+    "content": "社員與非社員的活動費用不同，系統應依報名者身分套用正確的收費金額。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E06",
+    "content": "社員匯款並回報後，系統應顯示「待確認」或「已登記」等狀態，讓社員不必等到出發前才確定自己是否已被登記。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E07",
+    "content": "活動取消或改期時，系統應能透過 Email 或社團群組通知社員，避免社員等到快出發才得知消息。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E08",
+    "content": "報名後一直未繳費的社員，系統應主動提醒其繳費，因為社員有時會忘記，被提醒後就會去匯款。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E09",
+    "content": "系統應自動比對轉帳款項與報名資料；對不上的款項（如後五碼不符、轉帳人與報名者不同）先標記為待確認，保留收款時間與金額，之後可補上繳費人，避免款項長期無法歸屬。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E10",
+    "content": "現場收取現金時，系統應即時記錄每筆金額、繳費人與收款時間，取代便條紙記錄，避免人多時漏寫、遺失或事後無法對帳。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E11",
+    "content": "系統應能列出尚未繳費的名單，讓總務能追蹤未繳款項，並在系統出錯或有人沒繳時能向課外組交代。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E12",
+    "content": "系統應能產出可直接交給課外組的核銷清單，包含每筆款項的日期、金額、繳費人與活動名稱，且每筆款項都可查到收款時間與繳費人，方便課外組查問時直接查詢。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E13",
+    "content": "收款與記錄的操作步驟要簡單，不能要求總務頻繁登入或在多個頁面反覆點選，否則每收一筆都要多按很多地方，總務可能因此偷懶而沒有記錄。",
+    "category": "non_functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  }
+]

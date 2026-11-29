@@ -1,0 +1,72 @@
+[
+  {
+    "id": "E01",
+    "content": "尖峰時段（下午四到六點）外送積單過多、現場客人等候變長時，系統要提醒店長，由店長決定是否調整外送接單或出餐優先順序，不可自動擋單或排後；提醒頻率要適中，不可一直響。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E02",
+    "content": "尖峰時的外送積單數與現場等候時間，要以店長一眼就能看到的數字和顏色（超標時用紅色）呈現，畫面文字要精簡，不需要店長自己計算。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E03",
+    "content": "兩台平板的外送單要集中顯示在同一個畫面，有新單進來時要有提示音，減少忙碌時漏單的情況。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E04",
+    "content": "每張單的單號、品項、幾分糖、幾分冰，以及外送或現場的標示，都要在畫面上清楚顯示，讓店員一眼就能判斷如何處理。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E05",
+    "content": "訂單超過約十分鐘仍未完成時，系統要以明顯的顏色或提示主動提醒店員，提醒門檻可依假日人多等實際情況調整，不需要等客人來問才發現。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E06",
+    "content": "客人反映沒收到或做錯時，系統要能查到該筆訂單的進單時間與製作人員，方便找出問題原因。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E07",
+    "content": "補送、退費、打折要留下紀錄，包含金額、原因與決定者，取代目前口頭處理或只靠紙本手寫註記的做法，讓晚上對帳時有依據可查。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E08",
+    "content": "系統要自動比對外送平台訂單與店內單，並扣除平台抽成後算出每筆實收金額，省下老闆每晚一筆一筆加總、扣抽成的時間。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E09",
+    "content": "對不上的訂單（金額不同、單號找不到、取消或改單）要保留並列出差異原因（如平台折扣或補貼、取消或改單），晚上對帳時直接標示出來，不可由老闆自行翻找或直接當作沒有這筆。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E10",
+    "content": "每日要顯示扣抽成後的實收總額，老闆平時只看總額；遇到數字異常時，可以查看每一筆明細。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 12
+  }
+]

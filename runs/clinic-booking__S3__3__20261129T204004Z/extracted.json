@@ -1,0 +1,135 @@
+[
+  {
+    "id": "E01",
+    "content": "系統需依早診（09:00–12:00）與午診（14:30–19:00）排定時段，每診最多可安排40位病人。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E02",
+    "content": "線上預約不可將每診名額全部排滿，需保留部分名額給直接到診所掛號的現場病人，保留數量應能依當天人潮調整。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E03",
+    "content": "不可因為系統上線而排除不會使用手機或網路的長輩，電話預約與臨櫃掛號必須維持可用。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E04",
+    "content": "系統上線後要能減少櫃台接聽預約電話的負擔，讓電話數量下降。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E05",
+    "content": "系統應簡單易用，不要把流程弄得太複雜。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E06",
+    "content": "預約資料（病人姓名、電話、想看時段）只需輸入一次並直接存入系統，取代紙本預約簿與便利貼，不可增加櫃台需要重複輸入的工作。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E07",
+    "content": "同一時段不可重複排入病人，系統需自動阻擋同一時段被排入兩位病人的情況，避免病人到場才發現排錯而需要道歉改時間。",
+    "category": "business_rule",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E08",
+    "content": "候診時系統需顯示目前叫到的號碼以及候診區前面還有幾位，讓櫃台與護理師不必靠猜測回答病人或頻繁跑去問醫師。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E09",
+    "content": "叫號無人應而跳過的病人，系統需記錄其跳過狀態，之後能快速將其重新排回候診順序，不需重新核對簿子與號碼單。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E10",
+    "content": "急診病人插入時，系統需保留其他病人的候診順序並記錄插入情況，且櫃台能依系統資料告知受影響的病人預估等待時間。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E11",
+    "content": "病人可在家或附近等候，等接近輪到時再到診所，不必一直坐在候診區久候；系統需提供讓病人得知候診進度的方式。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E12",
+    "content": "系統需在看診前一天提醒預約病人確認是否會到診，並記錄回覆結果，取代櫃台每天下午逐一打電話確認的做法。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E13",
+    "content": "病人取消或改期後，系統需立即釋出該時段，並能通知候補或等待中的病人補上空位，不必等到隔天有人臨櫃詢問才補位。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E14",
+    "content": "醫師開立的醫囑與藥單需以可讀、結構化的方式記錄，使批價金額與醫囑一致，減少辨識潦草字跡與反覆核對醫師的時間。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E15",
+    "content": "慢性病回診間隔由醫師設定（例如血壓、血糖穩定者為三個月，調藥期為一至兩週或一個月），櫃台依此排定下次回診時間，並允許病人因故彈性挪動。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E16",
+    "content": "醫師指示的下次回診時間（例如「兩週後再來」或「下次再看」）需被系統記錄並排定，系統要通知病人回診時間，病人也能查詢自己的下次回診日期，避免未寫入紀錄或忘記通知。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E17",
+    "content": "病人不需自行操作手機，可由櫃台代為查詢還有空的時段並排定，之後以電話告知病人即可。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E18",
+    "content": "病人可打電話請櫃台改期，櫃台需能在系統中查詢該時段剩餘名額並直接調整預約。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E19",
+    "content": "預約時段被挪動或取消時，系統需能通知病人，且通知方式需可由櫃台以電話告知。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 7
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "run_id": "clinic-booking__S3__2__20261129T203641Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E02",
+      "partial": false,
+      "reason": "E02 明確保留5至10個名額給現場病人且不開放線上預約，涵蓋線上名額與現場保留的核心意圖。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到初診與複診所需時間不同，或初診需預留較長時段。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到不得收集或儲存病情等醫療資料、只收最少必要資料。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E05 說明爽約者不應被自動擋掉後續掛號，但未提及院長可手動解除停權或設定例外。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E07",
+      "partial": false,
+      "reason": "E07 要求系統自動簡訊提醒次日就診病人，與預約前一天自動提醒的意圖一致。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到累計爽約次數後自動暫停線上預約權限，E05 的方向反而是不自動擋掉。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E21 只涵蓋看診時間變動時主動通知，未提及醫師臨時停診、一次通知所有受影響病人，也沒有協助改約。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E20",
+      "partial": false,
+      "reason": "E20 要求大字體與簡單操作以方便年長者使用，符合介面對長輩友善的意圖。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E08",
+      "partial": false,
+      "reason": "E08 允許家屬代病人線上預約與取消，符合一人替家人預約並管理的意圖。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": true,
+      "matched_extracted_id": "E22",
+      "partial": false,
+      "reason": "E22 要求病人或家屬能查詢目前叫號進度，與線上查看看診進度的需求相符。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E21"
+  ],
+  "recall": 0.5,
+  "precision": 0.22727272727272727,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

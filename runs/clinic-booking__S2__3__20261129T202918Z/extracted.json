@@ -1,0 +1,177 @@
+[
+  {
+    "id": "E01",
+    "content": "每診線上預約名額上限約 40 人，系統不得排滿，須保留部分名額給現場掛號的病人。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E02",
+    "content": "線上預約需記錄病人的姓名、電話與想看的時段，方便櫃台電話確認。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E03",
+    "content": "線上預約不得要求病人先填寫症狀，院長反對在網路上收集病人症狀資料。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E04",
+    "content": "病人的預約與個人資料不得外洩，須妥善保護，此為院長最在意的事項。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E05",
+    "content": "看診依號次順序進行，前面的病人看完才叫下一位，系統不需切成固定時段。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E06",
+    "content": "病人可以取消預約，取消後該名額須釋出，供其他病人使用。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E07",
+    "content": "看診時遇到人多，院長可臨時加號，加號需能直接記錄在當日名單中。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E08",
+    "content": "病人超過預約時間未到診時，系統不得自動取消或拒絕其現場掛號，仍需允許現場排號，不可擋住老人家。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E09",
+    "content": "預約名額已滿時，系統須告知病人今日已滿，請其改天或提供現場等候的方式。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E10",
+    "content": "提醒與通知以電話為主（長輩較習慣），簡訊作為年輕病人的選擇，但發送次數不可過多以免打擾病人與診所。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E11",
+    "content": "系統需要讓不熟悉手機的病人與長輩能快速看到各時段剩餘名額，畫面簡單直覺、不需點進去才發現已滿，避免病人又打電話詢問。",
+    "category": "non_functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E12",
+    "content": "長輩病人的預約與查詢不需設定帳號密碼，可透過電話或櫃台代為處理，且操作步驟少、字體大。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E13",
+    "content": "病人家屬可查看先生下次回診的日期與時間，不需另外打電話詢問。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E14",
+    "content": "回診前系統需提醒病人，提醒時間點約提前三到四天（至少前一天），以電話提醒為主。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E15",
+    "content": "提醒電話未接通時，系統可過一段時間再撥一次，或改撥家屬（如兒子）的電話。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E16",
+    "content": "回診時間如有變動，須以電話通知病人或家屬，避免病人白跑一趟。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E17",
+    "content": "櫃台可代長輩病人登記預約，但功能設計須避免增加王小姐過多的工作量。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E18",
+    "content": "櫃台人員需能以姓名或電話快速搜尋病人與其掛號資料，取代手寫掛號簿翻找，並能清楚辨識潦草字跡。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E19",
+    "content": "系統需自動偵測重複掛號與改期未更新的情況，並在病人預約時先攔下或在櫃台作業畫面直接提示，不需多點幾層畫面。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E20",
+    "content": "批價時須與掛號資料一致；看診後新增的項目需同步記錄，避免櫃台需回頭翻病歷或詢問醫師。",
+    "category": "business_rule",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E21",
+    "content": "停診或臨時加號時，系統需自動一次通知所有預約病人，並列出已送達與未送達的名單，名單以姓名與時間呈現、不使用代碼或英文，方便櫃台只需致電未送達者。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E22",
+    "content": "系統需確認能在櫃台現有的舊電腦上執行，若不相容則需評估更換。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E23",
+    "content": "系統上線時程不宜過於趕促，須待王小姐學會操作後再逐步上線，且安排在不影響門診的時段進行。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E24",
+    "content": "院長與王小姐的管理端操作需容易學習，王小姐為主要操作者，院長較不熟悉手機操作。",
+    "category": "non_functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E25",
+    "content": "系統上線後仍需保留電話或櫃台等人工管道，讓不熟悉操作的病人能求助，避免操作錯誤後找不到人。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 12
+  }
+]

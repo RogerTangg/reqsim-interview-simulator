@@ -1,0 +1,95 @@
+{
+  "run_id": "club-event-signup__S2__3__20261129T210032Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E06",
+      "partial": false,
+      "reason": "E06 涵蓋名額上限、超額自動候補，以及有空位時依序自動遞補並通知，與隱藏需求一致。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E07 只提到防止非社員報名，沒有社員與非社員收費不同、社員價需驗證身分的內容，只對應到次要部分。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E08",
+      "partial": false,
+      "reason": "E08 明確要求身分證字號等個資僅限幹部檢視並減少可見範圍，核心意圖相符；活動結束後刪除的要求未提及，屬細節不完整。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E11 只要求現金收款時逐筆登記，沒有提到允許活動當天現場報名，只對應到現場收費的次要部分。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E09",
+      "partial": false,
+      "reason": "E09 要求系統自動產出含日期、金額、付款人等欄位的帳本與對帳結果，並標示付款對應狀態，可支援對帳。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": true,
+      "matched_extracted_id": "E13",
+      "partial": false,
+      "reason": "E13 要求退費時區分可退與不可退費用，例如已訂購的保險、遊覽車費，對應扣除已支出費用的核心意圖；取消期限等細節未提及。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E14",
+      "partial": false,
+      "reason": "E14 要求保留每筆款項的來源與對應紀錄，讓總務在學校查帳時能直接提出證明，符合所有收費都需可核銷紀錄的意圖。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E16",
+      "partial": false,
+      "reason": "E16 要求款項確認入帳後透過手機推播通知社員，符合繳費確認後自動通知的意圖；報名成功通知未明確提及。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E17",
+      "partial": false,
+      "reason": "E17 明確要求透過手機瀏覽器完成報名與繳費，不強制下載 App，與隱藏需求一致。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": true,
+      "matched_extracted_id": "E20",
+      "partial": false,
+      "reason": "E20 要求報名表單提供飲食選項（如吃素）讓社團準備便當，符合飲食需求的核心意圖；身體狀況與過敏、負責人可見等細節未提及。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E07",
+    "E10",
+    "E11",
+    "E12",
+    "E15",
+    "E18",
+    "E19"
+  ],
+  "recall": 0.8,
+  "precision": 0.4,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

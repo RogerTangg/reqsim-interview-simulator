@@ -1,0 +1,19 @@
+{
+  "run_id": "clinic-booking__S2__1__20261129T202252Z",
+  "case_id": "clinic-booking",
+  "strategy": "S2",
+  "rep": 1,
+  "model": "anthropic/claude-haiku-5-5",
+  "judge_model": "anthropic/claude-haiku-5-5",
+  "temperature": "provider default (not sent; DECISIONS D2)",
+  "effort": {
+    "reveal_judge": "low",
+    "persona": "low"
+  },
+  "max_turns_per_stakeholder": 12,
+  "persona_max_chars": 120,
+  "reqsim_version": "0.1.0",
+  "started_at": "2026-11-29T20:22:52+00:00",
+  "git_commit": "02f62f1802c266e7d96de07cef938291cfc316c3",
+  "git_dirty": false
+}

@@ -1,0 +1,96 @@
+{
+  "run_id": "clinic-booking__S1__2__20261129T201609Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 要求保留部分名額給現場與電話掛號病人，涵蓋保留現場名額的主要意圖；名額上限的具體數字未明確提及，但不影響主要意圖。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": true,
+      "matched_extracted_id": "E03",
+      "partial": false,
+      "reason": "E03 明確區分初診（約10分鐘）與回診（約3分鐘）所需時間，並依類型分別計算排程。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及不收集或儲存病情等醫療資料、只收最少必要資料；E07 的姓名電話核對屬於資料正確性，不是隱私與資料最小化。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及不可完全拒絕爽約病人，也未提及院長手動解除停權或設定例外。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E16",
+      "partial": false,
+      "reason": "E16 要求看診前提供提醒機制（如電話提醒），涵蓋提醒病人的主要意圖；未明確提到「前一天自動發送」的時機與自動化方式，但核心目的一致。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及累計爽約次數後自動暫停線上預約權限的機制。E09 只涉及取消後釋出時段，與爽約懲處無關。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及醫師臨時停診時一次通知受影響病人並協助改約。E12 是額滿時顯示其他時段，與停診通知不同。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E18",
+      "partial": false,
+      "reason": "E18 涵蓋大字體、大按鈕方便長輩操作；不要求帳號密碼的部分可對應 E14，但依一對一規則以 E18 作為主要配對，操作步驟少的部分未明確提及。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E13",
+      "partial": false,
+      "reason": "E13 明確提到可為家中多位成員一次預約，家人可代為安排，符合一人替多位家人預約。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": true,
+      "matched_extracted_id": "E19",
+      "partial": false,
+      "reason": "E19 要求病人或家屬可查詢目前叫號進度與前面還有幾位，符合線上查看看診進度。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E02",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E14",
+    "E15",
+    "E17"
+  ],
+  "recall": 0.6,
+  "precision": 0.3157894736842105,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

@@ -1,0 +1,97 @@
+{
+  "run_id": "clinic-booking__S3__1__20261129T203259Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E02",
+      "partial": false,
+      "reason": "E02 明確要求保留一定比例名額給現場病人，涵蓋了保留現場名額的主要意圖；名額上限則見 E01，但 E01 未用於此條配對。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及初診與複診所需看診時間不同或需預留較長時段，E11 僅提到填寫初診或回診資料。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及不得收集病情等醫療資料或只收最少資料；E11 反而要求填寫更多資料欄位，方向不同。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": true,
+      "matched_extracted_id": "E05",
+      "partial": false,
+      "reason": "E05 要求爽約病人不被系統自動擋下、仍可到現場候診，涵蓋不可完全拒絕爽約病人看診的核心意圖；院長手動解除或設定例外的部分未提及，但主要意圖已對應。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E15",
+      "partial": false,
+      "reason": "E15 明確要求系統在預約前一天傍晚自動發送簡訊提醒，符合需求。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "未提及累計爽約次數後自動暫停線上預約權限；E05 的意圖是不自動擋下爽約病人，方向相反。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E07",
+      "partial": false,
+      "reason": "E07 要求臨時停診時通知受影響病人改期，可自動發送或電話逐一通知，涵蓋一次通知與協助改約的意圖。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E21",
+      "partial": false,
+      "reason": "E21 以大字逐步說明操作步驟、提供求助管道，涵蓋字體要大、步驟要少的長者友善介面意圖；未提及免帳號密碼的部分，但主要意圖已對應。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E18",
+      "partial": false,
+      "reason": "E18 明確要求同一人可一次為多位家人掛號，符合一人替多位家人預約的需求。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": true,
+      "matched_extracted_id": "E19",
+      "partial": false,
+      "reason": "E19 要求病人在手機上看到目前叫號進度及前面還有幾位病人，符合線上查看看診進度的需求。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E03",
+    "E04",
+    "E06",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E16",
+    "E17",
+    "E20"
+  ],
+  "recall": 0.7,
+  "precision": 0.3333333333333333,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}
