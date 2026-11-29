@@ -10,12 +10,14 @@ import typer
 
 from reqsim import __version__
 from reqsim.analyst_agent import available_strategies
+from reqsim.audit import agreement_stats, collect_items, run_audit, sample_items
 from reqsim.case_loader import load_cases, validate_file
 from reqsim.config import Settings, load_settings
 from reqsim.experiment import RunFn, completed_cells, estimate_cost_per_run, plan, run_experiment
 from reqsim.interview import rejudge, run_single
 from reqsim.llm import LLMClient
 from reqsim.models import Case
+from reqsim.report import generate_report
 
 app = typer.Typer(help="ReqSim 需求訪談模擬器", no_args_is_help=True)
 
@@ -180,6 +182,50 @@ def experiment(
         typer.echo(f"  ✗ {cell.case_id}/{cell.strategy}/{cell.rep}：{reason}")
     if result.failed or result.stopped_for_budget:
         raise typer.Exit(code=1)
+
+
+@app.command()
+def report(
+    runs_dir: Path | None = typer.Option(None, "--runs-dir", help="預設為 config 的 runs/"),  # noqa: B008
+    config: Path = typer.Option(Path("config.yaml"), "--config"),  # noqa: B008
+) -> None:
+    """彙總 runs/，產生 results/ 下的 CSV、4 張圖與 summary.md。"""
+    settings = load_settings(config, load_env=False)
+    cases = load_cases(settings.paths.cases_dir)
+    try:
+        paths = generate_report(
+            runs_dir or settings.paths.runs_dir, settings.paths.results_dir, cases
+        )
+    except ValueError as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(code=2) from exc
+    for p in paths:
+        typer.echo(f"  {p}")
+
+
+@app.command()
+def audit(
+    sample: float = typer.Option(0.2, "--sample", min=0.01, max=1.0, help="抽查比例"),
+    seed: int = typer.Option(42, "--seed", help="抽樣亂數種子（固定才能續做）"),
+    runs_dir: Path | None = typer.Option(None, "--runs-dir"),  # noqa: B008
+    config: Path = typer.Option(Path("config.yaml"), "--config"),  # noqa: B008
+) -> None:
+    """人工抽查 Judge 的配對判斷，結果存到 results/audit.csv。"""
+    settings = load_settings(config, load_env=False)
+    cases = load_cases(settings.paths.cases_dir)
+    items = collect_items(runs_dir or settings.paths.runs_dir, cases)
+    if not items:
+        typer.echo("沒有可抽查的評分結果。", err=True)
+        raise typer.Exit(code=2)
+    chosen = sample_items(items, sample, seed)
+    typer.echo(f"共 {len(items)} 筆配對判斷，抽查 {len(chosen)} 筆（seed={seed}）。")
+    out = settings.paths.results_dir / "audit.csv"
+    rows = run_audit(chosen, out, ask=input, echo=typer.echo)
+    st = agreement_stats(rows)
+    typer.echo(
+        f"\n已抽查 {int(st['n'])} 筆：一致率 {st['agreement']:.1%}，Cohen's κ = {st['kappa']:.2f}"
+        f"（結果：{out}）"
+    )
 
 
 if __name__ == "__main__":
