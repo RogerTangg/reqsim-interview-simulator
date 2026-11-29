@@ -127,6 +127,7 @@ def test_generate_report_outputs(runs: Path, tmp_path: Path) -> None:
     assert "| S2 | 100% |" in summary
     assert "尚未進行人工抽查" in summary
     assert "10.0%" in summary  # leak rate 4/40
+    assert "未揭露卻被判定找到：** 0/9 筆" in summary  # synthetic runs reveal what they find
 
 
 def test_generate_report_without_runs(tmp_path: Path) -> None:

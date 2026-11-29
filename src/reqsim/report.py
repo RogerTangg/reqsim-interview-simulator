@@ -431,6 +431,19 @@ def build_summary(
         f"- **洩漏率：** {overall_leak:.1%}（{total_leaky}/{total_replies} 則人設回覆），"
         f"目標 ≤ {LEAK_TARGET:.0%}：{'✅ 達成' if overall_leak <= LEAK_TARGET else '❌ 未達成'}",
     ]
+    found_rows = [r for r in rows if r["found"]]
+    revealed_rows = [r for r in rows if r["revealed"]]
+    unrevealed_found = [r for r in found_rows if not r["revealed"]]
+    revealed_found = [r for r in revealed_rows if r["found"]]
+    lines += [
+        f"- **未揭露卻被判定找到：** {len(unrevealed_found)}/{len(found_rows)} 筆"
+        f"（{len(unrevealed_found) / max(1, len(found_rows)):.0%}）。"
+        "這些需求沒有被 RevealJudge 觸發，可能來自分析師自己提出常見解法、受訪者附和，"
+        "或 Judge 誤判；需要人工檢視。",
+        f"- **揭露後被找到：** {len(revealed_found)}/{len(revealed_rows)} 筆"
+        f"（{len(revealed_found) / max(1, len(revealed_rows)):.0%}）。"
+        "其餘是需求說出口了，卻在整理或評分階段遺失。",
+    ]
     audit = read_audit(audit_path)
     if audit:
         st = agreement_stats(audit)
