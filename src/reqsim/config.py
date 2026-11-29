@@ -30,6 +30,8 @@ class PathsConfig(BaseModel):
 class Settings(BaseModel):
     model: str
     judge_model: str
+    # Per-component reasoning effort (low/medium/high); missing = provider default.
+    effort: dict[str, str] = Field(default_factory=dict)
     interview: InterviewConfig = Field(default_factory=InterviewConfig)
     budget: BudgetConfig = Field(default_factory=BudgetConfig)
     paths: PathsConfig = Field(default_factory=PathsConfig)
