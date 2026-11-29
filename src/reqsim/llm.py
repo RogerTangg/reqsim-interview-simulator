@@ -95,12 +95,27 @@ class LLMClient:
                 f"Budget exhausted: ${self.total_cost:.4f} >= ${self.budget_usd:.4f}"
             )
 
-    def chat(self, messages: Messages, *, component: str, model: str | None = None) -> str:
-        """Send a chat request and return the assistant text."""
+    def chat(
+        self,
+        messages: Messages,
+        *,
+        component: str,
+        model: str | None = None,
+        effort: str | None = None,
+    ) -> str:
+        """Send a chat request and return the assistant text.
+
+        Sampling parameters (temperature etc.) are never sent: current Claude
+        models reject non-default values (DECISIONS D2). `effort` maps to
+        LiteLLM's `reasoning_effort`.
+        """
         self._check_budget()
         use_model = model or self.model
+        kwargs: dict[str, Any] = {"model": use_model, "messages": messages}
+        if effort:
+            kwargs["reasoning_effort"] = effort
         start = time.perf_counter()
-        response = self._completion(model=use_model, messages=messages)
+        response = self._completion(**kwargs)
         latency = time.perf_counter() - start
         usage = getattr(response, "usage", None)
         self.usage.append(
@@ -123,13 +138,14 @@ class LLMClient:
         *,
         component: str,
         model: str | None = None,
+        effort: str | None = None,
         retries: int = 1,
     ) -> T:
         """Request JSON output and validate it with `schema`, retrying on failure."""
         attempt_messages = list(messages)
         last_error: Exception | None = None
         for _ in range(retries + 1):
-            text = self.chat(attempt_messages, component=component, model=model)
+            text = self.chat(attempt_messages, component=component, model=model, effort=effort)
             try:
                 return schema.model_validate(extract_json(text))
             except (json.JSONDecodeError, ValidationError) as exc:
