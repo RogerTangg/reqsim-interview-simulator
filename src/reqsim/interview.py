@@ -11,11 +11,13 @@ from typing import Any
 
 from reqsim import __version__
 from reqsim.analyst_agent import AnalystAgent
+from reqsim.extractor import ExtractedRequirement, Extractor
+from reqsim.judge import Judge, Judgement
 from reqsim.llm import LLMClient
 from reqsim.models import Case
 from reqsim.persona_agent import PersonaAgent
 from reqsim.reveal_judge import RevealJudge
-from reqsim.session import InterviewSession
+from reqsim.session import InterviewSession, Turn
 
 Progress = Callable[[str], None]
 
@@ -89,10 +91,11 @@ def run_single(
     max_turns: int,
     persona_max_chars: int,
     effort: dict[str, str],
+    judge_model: str | None = None,
     extra_config: dict[str, Any] | None = None,
     progress: Progress | None = None,
 ) -> Path:
-    """Run one interview and write config.json, transcript/reveals JSONL and usage.json."""
+    """Run interview -> extract -> judge, writing every file listed in spec §7.1."""
     run_id = make_run_id(case.case_id, strategy, rep)
     run_dir = out_dir / run_id
     session = InterviewSession(case, run_dir)
@@ -102,6 +105,7 @@ def run_single(
         "strategy": strategy,
         "rep": rep,
         "model": llm.model,
+        "judge_model": judge_model or llm.model,
         "temperature": "provider default (not sent; DECISIONS D2)",
         "effort": effort,
         "max_turns_per_stakeholder": max_turns,
@@ -122,6 +126,48 @@ def run_single(
             max_turns=max_turns,
             progress=progress,
         )
+        say = progress or (lambda _msg: None)
+        say("  整理需求清單（Extractor）")
+        extracted = Extractor(llm, effort=effort.get("extractor")).extract(case, session.transcript)
+        write_json(run_dir / "extracted.json", [e.model_dump() for e in extracted])
+        say(f"  評分（Judge），整理出 {len(extracted)} 條")
+        judge = Judge(llm, model=judge_model, effort=effort.get("judge"))
+        judgement = judge.evaluate(run_id, case, extracted, session.transcript, session.reveal_log)
+        write_json(run_dir / "judgement.json", judgement.model_dump())
     finally:
         write_json(run_dir / "usage.json", llm.usage_summary())
     return run_dir
+
+
+def read_jsonl(path: Path) -> list[dict[str, Any]]:
+    with path.open(encoding="utf-8") as f:
+        return [json.loads(line) for line in f if line.strip()]
+
+
+def load_run(run_dir: Path) -> tuple[dict[str, Any], list[Turn], list[dict[str, Any]]]:
+    config = json.loads((run_dir / "config.json").read_text(encoding="utf-8"))
+    transcript = [Turn.model_validate(t) for t in read_jsonl(run_dir / "transcript.jsonl")]
+    return config, transcript, read_jsonl(run_dir / "reveals.jsonl")
+
+
+def rejudge(
+    run_dir: Path,
+    case: Case,
+    llm: LLMClient,
+    *,
+    judge_model: str | None = None,
+    effort: str | None = None,
+) -> Judgement:
+    """Re-score an existing run from its extracted.json (`reqsim judge`)."""
+    config, transcript, reveals = load_run(run_dir)
+    raw = json.loads((run_dir / "extracted.json").read_text(encoding="utf-8"))
+    extracted = [ExtractedRequirement.model_validate(e) for e in raw]
+    judgement = Judge(llm, model=judge_model, effort=effort).evaluate(
+        config["run_id"], case, extracted, transcript, reveals
+    )
+    write_json(run_dir / "judgement.json", judgement.model_dump())
+    usage_path = run_dir / "usage.json"
+    usage = json.loads(usage_path.read_text(encoding="utf-8")) if usage_path.exists() else {}
+    usage.setdefault("rejudge", []).append(llm.usage_summary())
+    write_json(usage_path, usage)
+    return judgement
