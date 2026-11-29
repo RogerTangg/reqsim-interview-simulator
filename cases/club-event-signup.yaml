@@ -1,0 +1,107 @@
+case_id: club-event-signup
+title: 登山社活動報名與繳費系統
+background: >
+  「山岳社」是一所大學的登山社，社員約 80 人，每學期辦 4 到 6 場活動。
+  目前報名用 Google 表單、收錢用銀行轉帳。幹部想做一個社團專用的報名系統。
+  你是系統分析師，今天約了幹部和社員訪談。
+interview_goal: 釐清活動報名系統的功能、規則與限制
+stakeholders:
+  - id: president
+    name: 林社長
+    role: 社長，負責規劃活動與對外聯絡
+    persona:
+      personality: 熱情、想法很多，講話跳來跳去
+      tech_literacy: medium
+      attitude: 非常期待，希望系統越方便越好
+    public_info: 大三，當社長半年，負責規劃活動和對外聯絡。
+    hidden_requirements:
+      - id: R01
+        content: 活動要能設定人數上限，額滿後自動進入候補並依序遞補
+        category: functional
+        reveal_when: 被問到報名人數、名額限制、額滿或候補怎麼處理
+        reveal_keywords: [名額, 額滿, 候補, 上限]
+        difficulty: easy
+        reveal_text: 上次迎新宿營只有 40 個位子，結果 60 個人填表單，額滿後還要我一個一個私訊候補的人，超累。
+      - id: R02
+        content: 社員與非社員報名費不同，社員價需驗證社員身分
+        category: business_rule
+        reveal_when: 被問到活動怎麼收費、價格怎麼訂，或誰可以參加活動
+        reveal_keywords: [社員價, 非社員, 身分, 價格]
+        difficulty: medium
+        reveal_text: 社員跟外系朋友收的錢不一樣，可是表單上大家都說自己是社員，我們也查不了。
+      - id: R03
+        content: 保險所需的身分證字號等個資只限負責幹部檢視，活動結束後要刪除
+        category: constraint
+        reveal_when: 被問到活動保險、報名時要填哪些資料，或資料由誰保管
+        reveal_keywords: [保險, 身分證, 個資, 緊急聯絡人]
+        difficulty: hard
+        reveal_text: 出隊要幫大家保險，所以要收身分證字號跟生日。去年表單連結被轉到別的群組，大家都看得到，學校還來關切。
+      - id: R07
+        content: 要能開放活動當天現場報名與現場收費
+        category: functional
+        reveal_when: 被問到報名截止後還想參加的人怎麼辦，或活動當天的報到流程
+        reveal_keywords: [現場報名, 當天, 臨時參加]
+        difficulty: medium
+        cross_stakeholder: true
+        reveal_text: 常常有人當天才說要來，我覺得人多熱鬧嘛，就讓他現場報名、現場給錢就好。
+  - id: treasurer
+    name: 張總務
+    role: 總務，負責社費收支與向學校核銷
+    persona:
+      personality: 細心、謹慎，講話有條理
+      tech_literacy: medium
+      attitude: 支持，但很在意帳目正確
+    public_info: 大二，負責管社團的錢和帳本。
+    hidden_requirements:
+      - id: R04
+        content: 能匯出繳費名單與付款狀態，方便對帳
+        category: functional
+        reveal_when: 被問到怎麼確認誰付了錢、對帳流程，或要交給學校的資料
+        reveal_keywords: [對帳, 誰付了, Excel, 後五碼]
+        difficulty: easy
+        reveal_text: 我每次都要拿網銀明細，跟表單一筆一筆對帳號後五碼，對完還要做一份 Excel 交給課外組。
+      - id: R05
+        content: 退費規則：活動前 7 天以前取消可全額退費，之後扣除保險與交通等已支出費用
+        category: business_rule
+        reveal_when: 被問到有人臨時不能參加、取消報名或退錢怎麼處理
+        reveal_keywords: [退費, 取消, 不能去, 退錢]
+        difficulty: medium
+        reveal_text: 最麻煩是有人前一天說不去了要退錢，可是保險跟遊覽車都訂了，那些錢我們只能自己吸收。
+      - id: R06
+        content: 所有收費都必須留下可供學校核銷的紀錄，不接受沒有紀錄的現場現金
+        category: constraint
+        reveal_when: 被問到學校經費核銷、收據，或現金怎麼管理
+        reveal_keywords: [核銷, 收據, 現金]
+        difficulty: hard
+        cross_stakeholder: true
+        reveal_text: 學校核銷每一筆都要有紀錄，現場收的現金最容易對不起來，上學期就少了一千多塊，我被課外組叫去問。
+  - id: member
+    name: 小陳
+    role: 大一新生社員
+    persona:
+      personality: 害羞、客氣，不太會主動抱怨
+      tech_literacy: high
+      attitude: 無所謂，好用就好
+    public_info: 大一新生，參加過兩次社團活動。
+    hidden_requirements:
+      - id: R08
+        content: 報名成功與繳費確認後要自動通知報名者
+        category: functional
+        reveal_when: 被問到報名或付款之後，怎麼知道自己有沒有報上、錢有沒有收到
+        reveal_keywords: [通知, 確認信, 有沒有收到]
+        difficulty: easy
+        reveal_text: 我匯完錢都不知道學長有沒有收到，又不好意思一直問，只能等出發前一天看群組名單。
+      - id: R09
+        content: 要能直接用手機網頁完成報名與付款，不需下載 App
+        category: non_functional
+        reveal_when: 被問到平常用什麼裝置、在什麼地方報名，或對下載 App 的看法
+        reveal_keywords: [手機, App, 下載]
+        difficulty: medium
+        reveal_text: 我都是通勤的時候用手機報名，如果還要下載一個 App，我應該就懶得報了。
+      - id: R10
+        content: 報名時要能填寫飲食需求與身體狀況（如素食、過敏），並讓活動負責人看到
+        category: functional
+        reveal_when: 被問到參加活動時遇過什麼不方便，或飲食、身體狀況方面的需求
+        reveal_keywords: [素食, 過敏, 便當]
+        difficulty: hard
+        reveal_text: 我吃素，上次宿營的便當都是葷的，報名表根本沒地方寫，最後只能吃白飯。

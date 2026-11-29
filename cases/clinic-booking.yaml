@@ -1,0 +1,106 @@
+case_id: clinic-booking
+title: 小型診所線上預約系統
+background: >
+  「安心家醫科診所」位於新北市住宅區，只有一位醫師，病人多為附近的長輩與上班族。
+  目前只接受電話與臨櫃掛號，院長想導入線上預約系統。你是系統分析師，今天到診所訪談。
+interview_goal: 釐清線上預約系統的功能、規則與限制
+stakeholders:
+  - id: doctor
+    name: 李院長
+    role: 院長兼唯一醫師
+    persona:
+      personality: 溫和但很忙，講話精簡，重視病人
+      tech_literacy: medium
+      attitude: 想減輕櫃台負擔，但不想讓老病人不方便
+    public_info: 開業十二年，每天看早診和晚診。
+    hidden_requirements:
+      - id: R01
+        content: 每個門診時段的線上預約名額要有上限，並保留部分名額給現場病人
+        category: business_rule
+        reveal_when: 被問到一個門診看多少病人、線上與現場病人的比例
+        reveal_keywords: [名額, 留位子, 看幾個]
+        difficulty: easy
+        reveal_text: 一個診我最多看 40 個，可是很多老病人不會用網路，總要留一些位子給直接來的人。
+      - id: R02
+        content: 初診與複診所需時間不同，初診要預留較長的看診時段
+        category: business_rule
+        reveal_when: 被問到不同病人看診時間長短、初診與複診的差別
+        reveal_keywords: [初診, 複診, 看診時間]
+        difficulty: medium
+        reveal_text: 第一次來的病人要問病史、看舊資料，至少十分鐘；回來拿藥的三分鐘就好，不能都排一樣。
+      - id: R03
+        content: 預約系統不得收集或儲存病情描述等醫療資料，只收預約所需的最少資料
+        category: constraint
+        reveal_when: 被問到預約時要病人填哪些資料、資料存在哪裡，或資安與法規
+        reveal_keywords: [病情, 個資, 法規, 資安]
+        difficulty: hard
+        reveal_text: 之前有廠商說可以讓病人先在網路上寫症狀，我覺得不行，萬一外洩，診所就完了，衛生局也會找上門。
+      - id: R07
+        content: 不可完全拒絕爽約病人看診，院長要能手動解除停權或設定例外
+        category: business_rule
+        reveal_when: 被問到如何處理常常預約卻沒來的病人，或對限制病人預約的看法
+        reveal_keywords: [停權, 例外, 擋掉]
+        difficulty: hard
+        cross_stakeholder: true
+        reveal_text: 有些阿公阿嬤是真的忘記，不是故意的。你把他擋掉，他就不來看病了，這種我寧可讓他來現場等。
+  - id: receptionist
+    name: 王小姐
+    role: 櫃台行政人員，負責掛號、批價與接電話
+    persona:
+      personality: 俐落、有點疲憊，講到工作量會激動
+      tech_literacy: medium
+      attitude: 非常希望有系統幫忙分擔工作
+    public_info: 在診所做了五年，負責掛號、批價和接電話。
+    hidden_requirements:
+      - id: R04
+        content: 預約前一天自動發送提醒訊息給病人
+        category: functional
+        reveal_when: 被問到病人預約了卻沒來的狀況，或怎麼提醒病人回診
+        reveal_keywords: [沒來, 提醒, 簡訊]
+        difficulty: easy
+        reveal_text: 預約的人大概一成不會來，我下午都要一個一個打電話提醒明天的病人，打到手酸。
+      - id: R05
+        content: 累計爽約 3 次的病人自動暫停線上預約權限
+        category: business_rule
+        reveal_when: 被問到對常常不來的病人有什麼處理方式，或希望系統怎麼管理預約
+        reveal_keywords: [爽約, 三次, 不能再約]
+        difficulty: medium
+        cross_stakeholder: true
+        reveal_text: 有幾個人每次約了都不來，位子就浪費掉，別人又約不到。我覺得放鳥三次就不要讓他在網路上約了。
+      - id: R06
+        content: 醫師臨時停診時，要能一次通知所有受影響的預約病人並協助改約
+        category: functional
+        reveal_when: 被問到醫師請假、臨時停診或門診時間異動時怎麼處理
+        reveal_keywords: [停診, 請假, 改約, 臨時]
+        difficulty: hard
+        reveal_text: 上個月醫師臨時要去開會，我花了一整個早上打給四十幾個人，還是有人沒接到，隔天跑來才知道沒開。
+  - id: patient
+    name: 張阿姨
+    role: 六十歲的長期病人家屬，常陪先生回診
+    persona:
+      personality: 親切、愛聊天，常把話題扯到家裡
+      tech_literacy: low
+      attitude: 有點擔心自己不會用
+    public_info: 六十歲，退休，住在診所附近。
+    hidden_requirements:
+      - id: R08
+        content: 介面字體要大、步驟要少，不要求設定帳號密碼
+        category: non_functional
+        reveal_when: 被問到用手機上網的習慣、看不清楚或操作困難的地方
+        reveal_keywords: [字太小, 看不清楚, 密碼, 註冊]
+        difficulty: easy
+        reveal_text: 那種要設帳號密碼的我都記不起來，字又小小的，每次都要叫我兒子幫我弄。
+      - id: R09
+        content: 一個人要能替多位家人預約並管理他們的預約
+        category: functional
+        reveal_when: 被問到平常幫誰掛號、家人看病的情況
+        reveal_keywords: [家人, 先生, 幫忙掛]
+        difficulty: hard
+        reveal_text: 我自己還好啦，主要是幫我先生掛，他高血壓每個月要回診，有時候連我媽也要一起掛。
+      - id: R10
+        content: 病人要能在線上查看目前看診進度（叫到幾號）
+        category: functional
+        reveal_when: 被問到在診所等待的經驗、什麼時候出門，或候診時間
+        reveal_keywords: [等很久, 幾號, 看診進度, 候診]
+        difficulty: medium
+        reveal_text: 預約了還是要等，常常坐一個小時。我先生腳不好，坐在那邊很累，要是知道叫到幾號就好了。
