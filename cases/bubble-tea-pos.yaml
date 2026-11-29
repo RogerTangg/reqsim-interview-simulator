@@ -1,0 +1,106 @@
+case_id: bubble-tea-pos
+title: 手搖飲店點餐系統改版
+background: >
+  「茶日子」是一家位於台北公館的手搖飲店，目前用紙本點單加一台舊收銀機。
+  老闆想導入新的點餐系統。你是系統分析師，今天來店裡訪談。
+interview_goal: 釐清新點餐系統的功能與限制
+stakeholders:
+  - id: manager
+    name: 陳店長
+    role: 店長，負責排班、叫貨、處理客訴
+    persona:
+      personality: 忙碌、回答簡短，常說「這個你們看著辦」
+      tech_literacy: low
+      attitude: 支持改版，但擔心員工學不會
+    public_info: 店裡平日 4 位員工，假日 6 位；目前有接兩家外送平台。
+    hidden_requirements:
+      - id: R01
+        content: 尖峰時段要能一鍵暫停接受外送訂單
+        category: functional
+        reveal_when: 被問到尖峰時段的狀況、外送訂單太多怎麼辦，或外送平台的操作
+        reveal_keywords: [尖峰, 忙, 外送, 爆單]
+        difficulty: medium
+        reveal_text: 下午四點到六點最可怕，外送單一直進來，現場客人都排到門口了，那時候我只想把外送關掉。
+      - id: R02
+        content: 新進員工要在一天內學會操作
+        category: non_functional
+        reveal_when: 被問到員工訓練、人員流動或誰會操作系統
+        reveal_keywords: [訓練, 新人, 工讀生, 學]
+        difficulty: easy
+        reveal_text: 我們工讀生流動很快，新人通常第一天就要上收銀，太複雜的不行。
+      - id: R03
+        content: 甜度冰塊的組合要能設定「不可選」，例如熱飲不能選少冰
+        category: business_rule
+        reveal_when: 被問到客製化選項、點錯單的原因或客訴
+        reveal_keywords: [甜度, 冰塊, 客製, 點錯]
+        difficulty: hard
+        reveal_text: 最常被客訴的是點錯，像有人熱飲點少冰，工讀生也照打，做出來才發現不對。
+      - id: R07
+        content: 作廢或修改已結帳的訂單需要店長授權，並留下操作紀錄
+        category: business_rule
+        reveal_when: 被問到收銀對帳、錢對不上的狀況，或誰可以作廢、退款
+        reveal_keywords: [作廢, 退款, 授權, 短少]
+        difficulty: hard
+        cross_stakeholder: true
+        reveal_text: 之前有收銀短少，查不出是誰改的單。以後要刪單、退錢，一定要我同意才行，而且要看得到是誰按的。
+  - id: staff
+    name: 小林
+    role: 資深工讀生，負責收銀與做飲料
+    persona:
+      personality: 話多、愛抱怨，會講細節
+      tech_literacy: high
+      attitude: 覺得舊系統很難用，期待改版
+    public_info: 在這裡做一年多了，收銀和做飲料都會。
+    hidden_requirements:
+      - id: R04
+        content: 外送平台的訂單要和現場訂單合併成同一個製作佇列
+        category: functional
+        reveal_when: 被問到製作流程、怎麼決定先做哪一杯，或外送單怎麼處理
+        reveal_keywords: [製作, 順序, 先做, 平板]
+        difficulty: medium
+        reveal_text: 現在外送單在兩台平板上，現場單在紙上，我們要三邊看，常常漏做。
+      - id: R05
+        content: 飲料完成時要能在螢幕上叫號通知客人取餐
+        category: functional
+        reveal_when: 被問到客人怎麼取餐、怎麼通知客人飲料做好了
+        reveal_keywords: [取餐, 叫號, 喊]
+        difficulty: easy
+        reveal_text: 現在做好都用喊的，假日人多根本聽不到，客人一直跑來問好了沒。
+      - id: R06
+        content: 網路斷線時仍要能繼續點餐與結帳，恢復連線後自動同步
+        category: non_functional
+        reveal_when: 被問到網路不穩、系統當機、停電等異常狀況時怎麼辦
+        reveal_keywords: [網路, 斷線, 當機, 停電]
+        difficulty: hard
+        reveal_text: 我們這邊網路很爛，之前試用過一個雲端系統，斷線就整個不能點，客人在前面等，超尷尬。
+      - id: R10
+        content: 客人臨時改單時，店員要能在店長不在的情況下快速修改訂單
+        category: functional
+        reveal_when: 被問到客人臨時改單、打錯單時怎麼處理，或店長不在時的處理方式
+        reveal_keywords: [改單, 重打, 店長不在]
+        difficulty: medium
+        cross_stakeholder: true
+        reveal_text: 客人常常結完帳才說要換口味，店長又常常去叫貨不在店裡，總不能每次都打電話問他吧。
+  - id: owner
+    name: 王老闆
+    role: 老闆兼出資者，平日在另一份工作，晚上才到店
+    persona:
+      personality: 精打細算、說話直接，常把話題拉回錢
+      tech_literacy: medium
+      attitude: 想改版，但怕花太多錢
+    public_info: 開店三年，白天有另一份工作，晚上才會來店裡看看。
+    hidden_requirements:
+      - id: R08
+        content: 每日營收報表要能區分現場與各外送平台，並扣除平台抽成
+        category: functional
+        reveal_when: 被問到如何掌握營業狀況、看哪些數字，或外送平台的收入
+        reveal_keywords: [報表, 營收, 抽成]
+        difficulty: medium
+        reveal_text: 我每天晚上都要自己把兩家外送的錢跟店裡的加起來，還要扣掉抽成，才知道今天到底賺多少。
+      - id: R09
+        content: 系統月費不超過新台幣 2,000 元，且不能綁長期合約
+        category: constraint
+        reveal_when: 被問到預算、系統費用或付費方式
+        reveal_keywords: [預算, 費用, 月費, 合約]
+        difficulty: easy
+        reveal_text: 一個月兩千塊以內還可以接受，綁約綁三年那種我不要，萬一不好用就被套住了。
