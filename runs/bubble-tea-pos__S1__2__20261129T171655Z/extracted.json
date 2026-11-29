@@ -1,0 +1,114 @@
+[
+  {
+    "id": "E01",
+    "content": "點單單據上的甜度、冰量、加料要放在最前面，字要夠大，讓尖峰時段工讀生一眼就看得清楚、不用一直想。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E02",
+    "content": "點單內容應以清楚完整的文字呈現，不依賴手寫縮寫與潦草字跡，避免工讀生在忙碌時只能猜而做錯（如冰塊少給、糖放錯）。",
+    "category": "non_functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E03",
+    "content": "點單時需協助確認甜度、冰量與加料是否正確，減少「熱的點成少冰」等點錯情況，但不能因此增加點單的操作負擔。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E04",
+    "content": "系統不能增加店裡的操作負擔，尖峰時段的工作不能因為新系統變得更亂。",
+    "category": "constraint",
+    "source_stakeholder": "manager",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E05",
+    "content": "工讀生看一下就能學會操作，新人第一天就能上手收銀，教學內容要簡單。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E06",
+    "content": "新系統上線前先在平日試用，避免在人手較多的假日出包。",
+    "category": "constraint",
+    "source_stakeholder": "manager",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E07",
+    "content": "若試用期間客訴增加，或工讀生常搞不清楚要按哪裡，即判定系統不可行而需停止使用。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E08",
+    "content": "現場客人排隊時，單子要能很快做出來，不能讓客人等太久。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E09",
+    "content": "「熱的少冰、冰的正常冰」等客人冰量與溫度要求必須正確執行，不能亂掉。",
+    "category": "business_rule",
+    "source_stakeholder": "manager",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E10",
+    "content": "現場單與外送單要能在同一畫面看到，不需要在平板、紙單與櫃台之間來回切換。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E11",
+    "content": "外送單接近超時時要有明顯提示（如紅色、黃色），讓工讀生能先處理，避免超時被平台扣分。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E12",
+    "content": "每張單的完成狀態要清楚顯示，不能靠手動按完成，避免忘記或按錯後單子一直卡著，造成漏做、客人等久才被發現。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E13",
+    "content": "晚上對帳時，系統要自動比對現場單與收銀機的金額，並標出少單或金額不符的項目，讓老闆打開就知道哪裡對不上，不用翻紙本單。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E14",
+    "content": "系統要自動計算兩家外送平台的訂單金額並扣除各自抽成，讓老闆晚上打開就能看到今天實際賺多少。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E15",
+    "content": "晚上查看的數字要包含今天的總銷售額，以及外送與店內各自的金額，不需要看太多其他資訊。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E16",
+    "content": "老闆每天需要的人工操作只限於看一眼、按確認，幾分鐘內完成，不能要學太多按鈕或每天手動登打。",
+    "category": "non_functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 11
+  }
+]

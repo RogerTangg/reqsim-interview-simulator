@@ -1,0 +1,92 @@
+{
+  "run_id": "club-event-signup__S3__2__20261129T231755Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E03",
+      "partial": false,
+      "reason": "E03 涵蓋額滿後自動管理候補、依序遞補並通知候補者，與隱藏需求的主要意圖相符。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E01 只涵蓋比對名冊辨識社員身分，未提到社員與非社員報名費不同，也沒有社員價的收費差異。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E10 只談個資不可被轉傳而讓無關人員看到，未提到個資限負責幹部檢視，也沒有活動結束後刪除的要求。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E07 只涵蓋活動現場登記現金收款，未提到開放活動當天現場報名，只對應到需求的一半。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E06",
+      "partial": false,
+      "reason": "E06 要求列出尚未繳費的社員與尚未對上的轉帳款項，能讓總務對帳並掌握付款狀態，符合匯出繳費名單與付款狀態以利對帳的意圖。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": true,
+      "matched_extracted_id": "E04",
+      "partial": false,
+      "reason": "E04 涵蓋取消後記錄取消者與時間，並將已繳費用正確退回，符合退費處理的主要意圖；未明確寫出 7 天全額退費與扣除已支出費用的規則，但細節不完整可接受。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E05",
+      "partial": false,
+      "reason": "E05 要求每筆收入都記錄繳費人、金額、收款時間與憑證，並能產出符合課外組格式的核銷資料，符合所有收費都需留下可核銷紀錄的意圖。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E12 涵蓋匯款後的已收款確認通知，但未提到報名成功時自動通知報名者，只對應到一半。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何整理出的需求提到報名與付款可直接用手機網頁完成、不需下載 App；E08 只談幹部在現場用手機登記現金，不是報名者的操作方式。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何整理出的需求提到報名時填寫飲食需求或身體狀況，也沒有讓活動負責人看到這些資料。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E02",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13"
+  ],
+  "recall": 0.4,
+  "precision": 0.3076923076923077,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

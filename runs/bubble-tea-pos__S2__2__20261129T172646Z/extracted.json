@@ -1,0 +1,156 @@
+[
+  {
+    "id": "E01",
+    "content": "操作介面要簡單、步驟要少，讓第一天上班的新工讀生不需學太久就能上手點單與收銀。",
+    "category": "non_functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 1
+  },
+  {
+    "id": "E02",
+    "content": "常點的品項要能用快速按鍵直接點選，不必每次都在收銀機上找。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E03",
+    "content": "下午4點到6點尖峰時段，兩家外送平台的訂單要自動進入系統，不需要工讀生手動抄寫再按收銀機。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E04",
+    "content": "外送單取消或重複時，系統要明確標示或通知，避免店員做了餐點又丟掉造成浪費。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E05",
+    "content": "店內能沿用現有收銀機與平板的，優先沿用，不強制全部更換。",
+    "category": "constraint",
+    "source_stakeholder": "manager",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E06",
+    "content": "客人點的品項必須照單製作，店內不允許隨意更改價格。",
+    "category": "business_rule",
+    "source_stakeholder": "manager",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E07",
+    "content": "系統每月費用需在新台幣2,000元以內，且不可綁約三年，需能隨時停用。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E08",
+    "content": "點單與外送單要放在同一個畫面，不需要同時在兩台平板和一張紙之間來回確認。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E09",
+    "content": "有新單或改口味時，畫面要立即跳出，並伴隨聲音或震動提醒，讓正在做飲料的工讀生能察覺。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E10",
+    "content": "改口味時，原品項與修改後內容要並排顯示（例如「珍珠奶茶 → 椰果」「少冰 → 去冰」），並直接標在同一張單上。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E11",
+    "content": "改口味產生差價時，系統要自動算出差額，讓收銀人員能直接補收或退款，不需每次打電話問店長。",
+    "category": "business_rule",
+    "source_stakeholder": "staff",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E12",
+    "content": "改口味產生的差價若金額較大，要留下紀錄（包含金額與改動品項；若系統有記錄，操作人與時間也一併保留），供老闆晚上對帳。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E13",
+    "content": "系統要自動計算每日實際進帳：現場營業額加上兩家外送平台扣除抽成後的金額，不需老闆每晚手動計算。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E14",
+    "content": "老闆白天人在店外時，也能遠端查看營業數字。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E15",
+    "content": "店長可依老闆設定查看當天數字，但不得修改金額相關的紀錄；遠端查看的權限由老闆決定。",
+    "category": "business_rule",
+    "source_stakeholder": "owner",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E16",
+    "content": "系統需保留訂單與收退款紀錄，讓老闆月底對帳時不必一張張人工核對。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 1
+  },
+  {
+    "id": "E17",
+    "content": "下班結帳時，系統要提供當班收銀結帳金額，方便工讀生與現金抽屜核對。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E18",
+    "content": "網路斷線或系統無法使用時，店內仍要能繼續點單與收銀，不能像之前雲端系統一斷線就完全不能點單。",
+    "category": "non_functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E19",
+    "content": "系統斷線或當機時，畫面或機器要立即發出聲音提醒，讓店員知道目前無法正常使用。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E20",
+    "content": "系統故障時，要能電話通知店長，且工讀生能在牆上或收銀機旁快速看到該找誰。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E21",
+    "content": "系統當機時，店內需能先改用紙本或收銀機繼續營業，不能因系統停擺而停止營業。",
+    "category": "constraint",
+    "source_stakeholder": "owner",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E22",
+    "content": "系統恢復後，要自動列出當機期間的訂單，並標示哪些已收款、哪些尚未入帳。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 10
+  }
+]

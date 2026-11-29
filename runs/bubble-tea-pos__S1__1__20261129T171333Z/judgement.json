@@ -1,0 +1,93 @@
+{
+  "run_id": "bubble-tea-pos__S1__1__20261129T171333Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 同樣是在尖峰時段一鍵暫停外送接單，意圖與做法一致。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到新進員工一天內上手；E13 談的是店主的操作簡單度，對象不同。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E02 只談常用客製化選項的一鍵選取與標示，沒有提到設定組合限制或禁止不合理組合（如熱飲不能選少冰）。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": true,
+      "matched_extracted_id": "E04",
+      "partial": false,
+      "reason": "E04 明確要求刪單與退款須店長同意，並記錄操作人員，與隱藏需求一致。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E06",
+      "partial": false,
+      "reason": "E06 要求外送單與店內單集中在同一待做畫面並依順序排列，即合併為同一製作佇列。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到飲料完成後在螢幕叫號通知客人取餐。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到網路斷線時離線點餐結帳及恢復後自動同步。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E04 要求改單需店長同意，與隱藏需求「店長不在時店員可快速改單」方向相反；其他需求也沒有提到臨時改單。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E09 有自動計算現金加外送入帳並扣除抽成，但只產出合計營收，沒有要求依現場與各外送平台分開呈現。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到月費上限或不綁長期合約等成本條件。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E02",
+    "E03",
+    "E05",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13"
+  ],
+  "recall": 0.3,
+  "precision": 0.23076923076923078,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 35,
+  "errors": []
+}

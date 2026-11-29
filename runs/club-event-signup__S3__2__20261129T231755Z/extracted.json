@@ -1,0 +1,93 @@
+[
+  {
+    "id": "E01",
+    "content": "報名資料要能與社員名冊比對，同一人若用不同名字或學號填錯一碼，系統能辨識出是同一位社員，不必在群組中一個個詢問確認身分。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E02",
+    "content": "系統要能將每筆轉帳正確對應到報名的社員，包括家人代為轉帳、使用暱稱、戶名與名冊不符的情況，並避免因金額相同而誤認付款人、造成代墊錯誤或重複匯款漏看。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E03",
+    "content": "額滿後系統要能自動管理候補名單，有名額時依序遞補，並主動通知候補者是否遞補成功，遞補後通知其匯款繳費，不需幹部一一私訊詢問。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E04",
+    "content": "社員報名後取消時，系統要能記錄取消者與取消時間，並將已繳費用退回正確帳號，避免退錯人、漏退，且能查到是誰取消。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E05",
+    "content": "每筆收入都要記錄繳費人、金額、收款時間與對應憑證，並能直接產出符合課外組格式要求的核銷資料，不需事後以截圖與手動整理拼湊。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E06",
+    "content": "結案核銷前，系統要能列出尚未繳費的社員與尚未對上的轉帳款項，讓總務一眼看出哪些款項需要再追。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E07",
+    "content": "現金收款要能在活動現場直接登記繳費人與金額，不需事後回憶補名字，避免帳款對不平（上學期曾因此少了一千多元）。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E08",
+    "content": "現金收款登記與操作要簡單好上手，最好能用手機在現場幾個步驟完成，總務不需要學習大量功能。",
+    "category": "non_functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E09",
+    "content": "現金收款紀錄若有收錯或誤記，可以更正，但每次更正都必須留下修改者與修改時間，供課外組查核。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E10",
+    "content": "身分證字號、生日等個人資料必須受到保護，不可因表單連結被轉傳而讓無關人員看到。",
+    "category": "constraint",
+    "source_stakeholder": "president",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E11",
+    "content": "社員名冊要能建立與維護新生資料，新生加入時能完整建立資料，避免手動加入名冊時漏掉。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E12",
+    "content": "社員匯款後能收到「已收到款項」的確認通知，並能自行查詢自己的報名與繳費狀態，不必一直等群組名單或私訊詢問。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E13",
+    "content": "報名表單填寫時若學號或名字有誤，系統要能當場提醒，且社員能自行修改自己填寫的資料。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 11
+  }
+]

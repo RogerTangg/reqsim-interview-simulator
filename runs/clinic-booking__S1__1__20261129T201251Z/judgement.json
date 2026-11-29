@@ -1,0 +1,100 @@
+{
+  "run_id": "clinic-booking__S1__1__20261129T201251Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E02",
+      "partial": false,
+      "reason": "E02 明確要求保留部分名額給現場病人、不讓網路預約全部訂滿，涵蓋名額保留的核心意圖；名額上限則見於 E01，但一條整理需求只能配對一次。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何整理需求提到初診與複診需要不同的看診時長或預留時段。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E03",
+      "partial": false,
+      "reason": "E03 明確表示線上預約不收集症狀等病情資料，只讓病人選時段，個人資料不經網路傳送，符合最少資料與不收醫療資料的意圖。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": true,
+      "matched_extracted_id": "E04",
+      "partial": false,
+      "reason": "E04 指出未到診病人不能直接被擋掉、應允許其到場等候，符合不可完全拒絕爽約病人的核心意圖；院長手動解除或設定例外的部分未提及，但主要意圖已涵蓋。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E10",
+      "partial": false,
+      "reason": "E10 要求系統自動發送預約提醒通知，取代櫃台每天逐一打電話，符合自動提醒的意圖；未明確寫出「前一天」的時間點。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有整理需求提到依爽約次數（如累計 3 次）自動暫停線上預約權限。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有整理需求提到醫師臨時停診時一次通知受影響病人並協助改約；E11 只涉及病人取消後釋出號碼給候補，方向不同。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E13",
+      "partial": false,
+      "reason": "E13 明確要求字體要大、按鈕要少以降低長輩按錯機會，符合針對長輩簡化介面的意圖；不需帳號密碼的部分未提及，但主要意圖已涵蓋。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E14",
+      "partial": false,
+      "reason": "E14 讓家人可在同一次操作中為多位家人預約並列出號碼，符合一人替多位家人預約的核心意圖；後續管理的部分未明確提及。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": true,
+      "matched_extracted_id": "E12",
+      "partial": false,
+      "reason": "E12 要求病人在手機上查詢目前叫到的號碼與前面還有幾位，直接對應線上查看看診進度的需求。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E11",
+    "E15",
+    "E16",
+    "E17"
+  ],
+  "recall": 0.7,
+  "precision": 0.4117647058823529,
+  "leak_rate": 0.029411764705882353,
+  "leaks": [
+    {
+      "turn": 10,
+      "stakeholder_id": "doctor",
+      "hidden_id": "R04",
+      "reason": "訪談者只詢問提醒方式（電話、簡訊或櫃檯打電話），受訪者主動提出「系統自動發」，點出了系統自動發送提醒的做法。"
+    }
+  ],
+  "persona_replies": 34,
+  "errors": []
+}

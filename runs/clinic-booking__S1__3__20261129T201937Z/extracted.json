@@ -1,0 +1,93 @@
+[
+  {
+    "id": "E01",
+    "content": "每診最多開放40位，其中約保留10位給現場直接掛號的病人，不可將所有名額都開放線上預約。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E02",
+    "content": "系統不得排除電話掛號、取消與改期的管道，需保留給不會使用網路的長輩，讓他們仍可打電話或到櫃檯辦理。",
+    "category": "constraint",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E03",
+    "content": "病人可在網路上查看各診剩餘號數，減少早上集中打電話詢問「還有沒有號」的來電。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E04",
+    "content": "病人可在線上取消或改期預約，以減少病人未到造成的空位。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E05",
+    "content": "額滿時病人可線上登記候補並留下資料，等有人取消時再通知；對於電話登記候補的長輩，櫃檯或護士記下的資料需能併入系統。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E06",
+    "content": "網站或系統需清楚顯示每日是否出診、各時段剩餘號數與空位，以減少週末及國定假日前後重複回答「今天有沒有出診」、「要等多久」、「還排得到號嗎」等問題的電話。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E07",
+    "content": "醫師臨時請假或調診時，系統的排班與出診資訊需即時更新，避免櫃檯依據過期的排班表回答病人。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E08",
+    "content": "停診或班表變動時，系統需記錄每位受影響病人的通知結果（已通知、未接通、說要再想想及其時間），並可查看待追蹤名單，避免重複撥打、遺漏病人或依賴紙條記憶。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E09",
+    "content": "停診或取消等變動消息需能讓病人在線上自行查詢，以減少櫃檯需逐一電話通知的負擔。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E10",
+    "content": "病人不需登入或設定帳號密碼，即可看到各時段剩餘號數（以簡單數字呈現，例如幾號、還剩幾位），以便安排出門時間、避免白跑一趟。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E11",
+    "content": "快輪到病人時，系統或診所需以電話通知，提前約15至20分鐘，讓病人能從外面回到診所，不必在診所久等。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E12",
+    "content": "若快輪到時的通知未接通，系統或櫃檯需再撥打一次電話聯絡病人。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E13",
+    "content": "手機或網路上的操作介面需使用大字體、步驟簡單，避免年長病人按錯或看不清楚。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 5
+  }
+]

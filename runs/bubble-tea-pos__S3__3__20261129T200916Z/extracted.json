@@ -1,0 +1,79 @@
+[
+  {
+    "id": "E01",
+    "content": "外送接單可由店長或同事一鍵全部暫停、一鍵全部恢復，按鈕少且操作簡單；若外送已暫停而忘記恢復，系統要能提醒，避免客人點不到而少賣。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E02",
+    "content": "現場單與外送單要在同一畫面顯示，做完的單可直接點一下標記完成，不需要翻紙或另外按平板，避免漏做、重複做或客人打電話來問。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E03",
+    "content": "點餐時要能記錄客人的特殊要求（如少冰、微糖），並同步顯示在做飲料的同事畫面上，甜度與冰塊備註要醒目，杯數與品項也要清楚，減少看錯、做錯並避免店長被叫出來處理客訴。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E04",
+    "content": "系統要能掌握珍珠、奶蓋等材料的剩餘量，在快不夠時及早提醒店長，讓假日中午前能先叫貨，避免料已見底才臨時打電話叫人送。操作要簡單、不能太複雜。",
+    "category": "functional",
+    "source_stakeholder": "manager",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E05",
+    "content": "併單分開付時，每杯要能各自拆開並分別顯示金額，不需要收銀員在腦中換算或反覆改金額，以減少拆帳時算錯或搞混。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E06",
+    "content": "結帳時客人加珍珠、換奶蓋，系統要自動依加料與奶蓋價格計算金額，不需要收銀員反覆手動改金額。",
+    "category": "functional",
+    "source_stakeholder": "staff",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E07",
+    "content": "每天收店後，系統要自動加總外送平台與現場的收入，並扣除平台抽成，直接顯示當日淨額，老闆不需要再逐筆自行計算。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E08",
+    "content": "員工帳號只能查看訂單內容，不能看到營業金額；營業金額與獲利資訊僅老闆可查看。",
+    "category": "business_rule",
+    "source_stakeholder": "owner",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E09",
+    "content": "改金額、退款或取消訂單時，系統必須記錄操作人與操作時間，以便事後追溯是誰做的；這些動作不需要老闆同意才能執行。",
+    "category": "business_rule",
+    "source_stakeholder": "owner",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E10",
+    "content": "改金額或退款等金額異動發生時，系統要即時推送通知到老闆手機；其他一般事項不通知，避免打擾。",
+    "category": "functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E11",
+    "content": "網路斷線或系統中斷時，店內仍能先記錄訂單，恢復後須補同步到老闆手機與對帳資料，確保晚上對帳時金額不會少算。",
+    "category": "non_functional",
+    "source_stakeholder": "owner",
+    "evidence_turn": 12
+  }
+]

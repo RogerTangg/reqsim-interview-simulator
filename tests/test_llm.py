@@ -15,6 +15,7 @@ def test_chat_records_usage(fake_llm):
     assert client.chat([{"role": "user", "content": "hi"}], component="persona") == "你好"
     assert fake.calls[0]["model"] == "test-model"
     assert "temperature" not in fake.calls[0]
+    assert fake.calls[0]["timeout"] == 120.0 and fake.calls[0]["num_retries"] == 2
     summary = client.usage_summary()
     assert summary["by_component"]["persona"]["calls"] == 1
     assert summary["total_tokens"] == 15

@@ -1,0 +1,930 @@
+{
+  "total_cost_usd": 0.0409712,
+  "total_tokens": 304556,
+  "by_component": {
+    "analyst": {
+      "calls": 36,
+      "input_tokens": 151195,
+      "output_tokens": 4902,
+      "cost_usd": 0.017570499999999996,
+      "latency_s": 50.793000000000006
+    },
+    "reveal_judge": {
+      "calls": 33,
+      "input_tokens": 37667,
+      "output_tokens": 2577,
+      "cost_usd": 0.005055199999999999,
+      "latency_s": 34.991
+    },
+    "persona": {
+      "calls": 36,
+      "input_tokens": 64826,
+      "output_tokens": 4376,
+      "cost_usd": 0.0086706,
+      "latency_s": 52.054
+    },
+    "extractor": {
+      "calls": 1,
+      "input_tokens": 7598,
+      "output_tokens": 6299,
+      "cost_usd": 0.003909299999999999,
+      "latency_s": 31.126
+    },
+    "judge": {
+      "calls": 1,
+      "input_tokens": 1746,
+      "output_tokens": 2989,
+      "cost_usd": 0.0016691,
+      "latency_s": 13.976
+    },
+    "leak_check": {
+      "calls": 3,
+      "input_tokens": 15235,
+      "output_tokens": 5146,
+      "cost_usd": 0.0040964999999999994,
+      "latency_s": 24.814
+    }
+  },
+  "calls": [
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 893,
+      "output_tokens": 74,
+      "cost_usd": 0.0001263,
+      "latency_s": 1.129
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 833,
+      "output_tokens": 177,
+      "cost_usd": 0.00017179999999999997,
+      "latency_s": 1.572
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 825,
+      "output_tokens": 144,
+      "cost_usd": 0.00015450000000000001,
+      "latency_s": 1.549
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1102,
+      "output_tokens": 131,
+      "cost_usd": 0.0001757,
+      "latency_s": 1.486
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 939,
+      "output_tokens": 18,
+      "cost_usd": 0.0001029,
+      "latency_s": 0.671
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 987,
+      "output_tokens": 98,
+      "cost_usd": 0.0001477,
+      "latency_s": 1.694
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1249,
+      "output_tokens": 76,
+      "cost_usd": 0.0001629,
+      "latency_s": 1.085
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1121,
+      "output_tokens": 18,
+      "cost_usd": 0.0001211,
+      "latency_s": 0.747
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1161,
+      "output_tokens": 100,
+      "cost_usd": 0.00016609999999999997,
+      "latency_s": 1.434
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1436,
+      "output_tokens": 306,
+      "cost_usd": 0.0002966,
+      "latency_s": 2.526
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1287,
+      "output_tokens": 345,
+      "cost_usd": 0.00030119999999999995,
+      "latency_s": 2.594
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1357,
+      "output_tokens": 152,
+      "cost_usd": 0.0002117,
+      "latency_s": 1.629
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1632,
+      "output_tokens": 71,
+      "cost_usd": 0.00019869999999999998,
+      "latency_s": 1.047
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1230,
+      "output_tokens": 117,
+      "cost_usd": 0.00018149999999999997,
+      "latency_s": 1.564
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1561,
+      "output_tokens": 120,
+      "cost_usd": 0.0002161,
+      "latency_s": 1.308
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1834,
+      "output_tokens": 213,
+      "cost_usd": 0.0002899,
+      "latency_s": 1.671
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1272,
+      "output_tokens": 18,
+      "cost_usd": 0.0001362,
+      "latency_s": 0.587
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1739,
+      "output_tokens": 151,
+      "cost_usd": 0.0002494,
+      "latency_s": 1.737
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2014,
+      "output_tokens": 342,
+      "cost_usd": 0.00037239999999999994,
+      "latency_s": 2.547
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1265,
+      "output_tokens": 212,
+      "cost_usd": 0.00023249999999999996,
+      "latency_s": 1.989
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1949,
+      "output_tokens": 117,
+      "cost_usd": 0.0002534,
+      "latency_s": 1.388
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2200,
+      "output_tokens": 465,
+      "cost_usd": 0.0004525,
+      "latency_s": 2.873
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1185,
+      "output_tokens": 18,
+      "cost_usd": 0.00012749999999999998,
+      "latency_s": 0.566
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2132,
+      "output_tokens": 100,
+      "cost_usd": 0.0002632,
+      "latency_s": 1.261
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2371,
+      "output_tokens": 90,
+      "cost_usd": 0.00028209999999999997,
+      "latency_s": 1.308
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1184,
+      "output_tokens": 18,
+      "cost_usd": 0.00012739999999999998,
+      "latency_s": 0.638
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2322,
+      "output_tokens": 104,
+      "cost_usd": 0.00028419999999999997,
+      "latency_s": 1.32
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2576,
+      "output_tokens": 70,
+      "cost_usd": 0.00029259999999999996,
+      "latency_s": 1.03
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1189,
+      "output_tokens": 18,
+      "cost_usd": 0.0001279,
+      "latency_s": 0.557
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2496,
+      "output_tokens": 129,
+      "cost_usd": 0.0003141,
+      "latency_s": 1.261
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2786,
+      "output_tokens": 71,
+      "cost_usd": 0.0003141,
+      "latency_s": 1.119
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1214,
+      "output_tokens": 299,
+      "cost_usd": 0.0002709,
+      "latency_s": 2.433
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2744,
+      "output_tokens": 93,
+      "cost_usd": 0.0003209,
+      "latency_s": 1.086
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2961,
+      "output_tokens": 343,
+      "cost_usd": 0.0004676,
+      "latency_s": 2.579
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2913,
+      "output_tokens": 85,
+      "cost_usd": 0.0003338,
+      "latency_s": 1.001
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 3220,
+      "output_tokens": 259,
+      "cost_usd": 0.00045149999999999997,
+      "latency_s": 1.901
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 799,
+      "output_tokens": 18,
+      "cost_usd": 8.889999999999999e-05,
+      "latency_s": 1.021
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 719,
+      "output_tokens": 74,
+      "cost_usd": 0.00010889999999999999,
+      "latency_s": 1.083
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 3345,
+      "output_tokens": 219,
+      "cost_usd": 0.000444,
+      "latency_s": 1.683
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 924,
+      "output_tokens": 18,
+      "cost_usd": 0.0001014,
+      "latency_s": 0.813
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 844,
+      "output_tokens": 107,
+      "cost_usd": 0.0001379,
+      "latency_s": 1.501
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 3514,
+      "output_tokens": 50,
+      "cost_usd": 0.0003764,
+      "latency_s": 0.872
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1089,
+      "output_tokens": 242,
+      "cost_usd": 0.00022989999999999998,
+      "latency_s": 2.505
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1033,
+      "output_tokens": 123,
+      "cost_usd": 0.0001648,
+      "latency_s": 1.479
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 3698,
+      "output_tokens": 230,
+      "cost_usd": 0.00048479999999999997,
+      "latency_s": 1.856
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1211,
+      "output_tokens": 18,
+      "cost_usd": 0.0001301,
+      "latency_s": 0.781
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1212,
+      "output_tokens": 167,
+      "cost_usd": 0.0002047,
+      "latency_s": 1.765
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 3865,
+      "output_tokens": 72,
+      "cost_usd": 0.00042249999999999997,
+      "latency_s": 1.096
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1269,
+      "output_tokens": 18,
+      "cost_usd": 0.0001359,
+      "latency_s": 0.723
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1384,
+      "output_tokens": 132,
+      "cost_usd": 0.00020439999999999998,
+      "latency_s": 1.464
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 4080,
+      "output_tokens": 89,
+      "cost_usd": 0.0004525,
+      "latency_s": 1.182
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1332,
+      "output_tokens": 413,
+      "cost_usd": 0.00033969999999999996,
+      "latency_s": 3.143
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1647,
+      "output_tokens": 78,
+      "cost_usd": 0.0002037,
+      "latency_s": 1.085
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 4258,
+      "output_tokens": 65,
+      "cost_usd": 0.00045829999999999997,
+      "latency_s": 1.059
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1236,
+      "output_tokens": 18,
+      "cost_usd": 0.0001326,
+      "latency_s": 0.691
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1796,
+      "output_tokens": 109,
+      "cost_usd": 0.0002341,
+      "latency_s": 1.392
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 4443,
+      "output_tokens": 51,
+      "cost_usd": 0.0004698,
+      "latency_s": 1.067
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1240,
+      "output_tokens": 18,
+      "cost_usd": 0.000133,
+      "latency_s": 0.761
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1956,
+      "output_tokens": 110,
+      "cost_usd": 0.00025059999999999997,
+      "latency_s": 1.155
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 4615,
+      "output_tokens": 82,
+      "cost_usd": 0.0005025,
+      "latency_s": 1.159
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1228,
+      "output_tokens": 81,
+      "cost_usd": 0.0001633,
+      "latency_s": 0.882
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2192,
+      "output_tokens": 152,
+      "cost_usd": 0.00029519999999999997,
+      "latency_s": 1.636
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 4814,
+      "output_tokens": 71,
+      "cost_usd": 0.0005169,
+      "latency_s": 1.102
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1175,
+      "output_tokens": 18,
+      "cost_usd": 0.00012649999999999998,
+      "latency_s": 0.618
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2375,
+      "output_tokens": 96,
+      "cost_usd": 0.0002855,
+      "latency_s": 1.182
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 4992,
+      "output_tokens": 68,
+      "cost_usd": 0.0005332,
+      "latency_s": 0.941
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1165,
+      "output_tokens": 18,
+      "cost_usd": 0.0001255,
+      "latency_s": 0.839
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2539,
+      "output_tokens": 143,
+      "cost_usd": 0.0003254,
+      "latency_s": 1.463
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 5148,
+      "output_tokens": 77,
+      "cost_usd": 0.0005533,
+      "latency_s": 1.111
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1158,
+      "output_tokens": 18,
+      "cost_usd": 0.0001248,
+      "latency_s": 0.691
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2693,
+      "output_tokens": 111,
+      "cost_usd": 0.0003248,
+      "latency_s": 1.15
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 5435,
+      "output_tokens": 249,
+      "cost_usd": 0.000668,
+      "latency_s": 1.809
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 673,
+      "output_tokens": 18,
+      "cost_usd": 7.63e-05,
+      "latency_s": 0.555
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 760,
+      "output_tokens": 141,
+      "cost_usd": 0.00014649999999999998,
+      "latency_s": 1.604
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 5563,
+      "output_tokens": 68,
+      "cost_usd": 0.0005903,
+      "latency_s": 1.225
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 808,
+      "output_tokens": 219,
+      "cost_usd": 0.0001903,
+      "latency_s": 1.9
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 943,
+      "output_tokens": 144,
+      "cost_usd": 0.0001663,
+      "latency_s": 1.394
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 5786,
+      "output_tokens": 81,
+      "cost_usd": 0.0006190999999999999,
+      "latency_s": 1.208
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 981,
+      "output_tokens": 18,
+      "cost_usd": 0.0001071,
+      "latency_s": 0.667
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1168,
+      "output_tokens": 127,
+      "cost_usd": 0.0001803,
+      "latency_s": 1.581
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 6005,
+      "output_tokens": 85,
+      "cost_usd": 0.000643,
+      "latency_s": 1.119
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1201,
+      "output_tokens": 18,
+      "cost_usd": 0.0001291,
+      "latency_s": 0.577
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1380,
+      "output_tokens": 151,
+      "cost_usd": 0.00021349999999999999,
+      "latency_s": 1.734
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 6206,
+      "output_tokens": 77,
+      "cost_usd": 0.0006591,
+      "latency_s": 1.014
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1266,
+      "output_tokens": 18,
+      "cost_usd": 0.0001356,
+      "latency_s": 0.664
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1562,
+      "output_tokens": 106,
+      "cost_usd": 0.0002092,
+      "latency_s": 1.332
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 6400,
+      "output_tokens": 77,
+      "cost_usd": 0.0006785,
+      "latency_s": 1.081
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1237,
+      "output_tokens": 18,
+      "cost_usd": 0.0001327,
+      "latency_s": 0.571
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1745,
+      "output_tokens": 125,
+      "cost_usd": 0.000237,
+      "latency_s": 1.555
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 6613,
+      "output_tokens": 74,
+      "cost_usd": 0.0006983,
+      "latency_s": 1.055
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1228,
+      "output_tokens": 18,
+      "cost_usd": 0.0001318,
+      "latency_s": 0.569
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1944,
+      "output_tokens": 113,
+      "cost_usd": 0.00025089999999999997,
+      "latency_s": 1.411
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 6811,
+      "output_tokens": 67,
+      "cost_usd": 0.0007146,
+      "latency_s": 1.015
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1218,
+      "output_tokens": 18,
+      "cost_usd": 0.00013079999999999998,
+      "latency_s": 0.631
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2124,
+      "output_tokens": 136,
+      "cost_usd": 0.0002804,
+      "latency_s": 1.551
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 7025,
+      "output_tokens": 86,
+      "cost_usd": 0.0007455,
+      "latency_s": 1.074
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1257,
+      "output_tokens": 18,
+      "cost_usd": 0.0001347,
+      "latency_s": 0.576
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2346,
+      "output_tokens": 144,
+      "cost_usd": 0.00030659999999999997,
+      "latency_s": 1.691
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 7242,
+      "output_tokens": 78,
+      "cost_usd": 0.0007631999999999999,
+      "latency_s": 1.35
+    },
+    {
+      "component": "reveal_judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1253,
+      "output_tokens": 58,
+      "cost_usd": 0.00015429999999999998,
+      "latency_s": 0.895
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2582,
+      "output_tokens": 142,
+      "cost_usd": 0.0003292,
+      "latency_s": 1.537
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 7433,
+      "output_tokens": 69,
+      "cost_usd": 0.0007778,
+      "latency_s": 1.051
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2759,
+      "output_tokens": 117,
+      "cost_usd": 0.0003344,
+      "latency_s": 1.638
+    },
+    {
+      "component": "analyst",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 7630,
+      "output_tokens": 306,
+      "cost_usd": 0.000916,
+      "latency_s": 2.363
+    },
+    {
+      "component": "persona",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 2937,
+      "output_tokens": 135,
+      "cost_usd": 0.0003612,
+      "latency_s": 2.003
+    },
+    {
+      "component": "extractor",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 7598,
+      "output_tokens": 6299,
+      "cost_usd": 0.003909299999999999,
+      "latency_s": 31.126
+    },
+    {
+      "component": "judge",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 1746,
+      "output_tokens": 2989,
+      "cost_usd": 0.0016691,
+      "latency_s": 13.976
+    },
+    {
+      "component": "leak_check",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 5297,
+      "output_tokens": 1612,
+      "cost_usd": 0.0013357,
+      "latency_s": 7.444
+    },
+    {
+      "component": "leak_check",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 4906,
+      "output_tokens": 1498,
+      "cost_usd": 0.0012396,
+      "latency_s": 6.864
+    },
+    {
+      "component": "leak_check",
+      "model": "anthropic/claude-haiku-5-5",
+      "input_tokens": 5032,
+      "output_tokens": 2036,
+      "cost_usd": 0.0015212,
+      "latency_s": 10.506
+    }
+  ]
+}

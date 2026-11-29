@@ -1,0 +1,93 @@
+{
+  "run_id": "club-event-signup__S3__1__20261129T210403Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E03 只涵蓋取消後提醒候補者有名額，沒有提到設定人數上限、額滿自動進入候補與依序遞補。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": true,
+      "matched_extracted_id": "E05",
+      "partial": false,
+      "reason": "E05 依社員與非社員身分套用不同費用，涵蓋收費差異的主要意圖；身分驗證的部分見 E04，但 E04 不宜重複配對。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何整理出的需求提到個資（如身分證字號）只限負責幹部檢視，或活動結束後刪除。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有需求提到開放活動當天現場報名；E10 只描述現場收現金的記錄方式，且已用於 R06。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E12",
+      "partial": false,
+      "reason": "E12 要求產出含每筆款項日期、金額、繳費人與活動名稱的核銷清單，可匯出付款紀錄以便對帳。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到取消期限的退費規則，或扣除保險與交通等已支出費用。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E10",
+      "partial": false,
+      "reason": "E10 要求現場收款即時記錄每筆金額、繳費人與收款時間，取代便條紙，能留下可核銷的收費紀錄。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E06、E07、E08 分別是狀態顯示、取消改期通知與未繳費提醒，沒有報名成功與繳費確認後自動通知報名者的需求。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到用手機網頁直接完成報名與付款、不需下載 App。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到報名時填寫飲食需求或身體狀況，並讓活動負責人看到。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E11",
+    "E13"
+  ],
+  "recall": 0.3,
+  "precision": 0.23076923076923078,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "run_id": "club-event-signup__S1__2__20261129T204658Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 涵蓋額滿自動排候補、取消後自動遞補並通知，與隱藏需求的主要意圖一致。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求沒有提到社員與非社員的報名費差異，也沒有社員身分驗證。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E12",
+      "partial": false,
+      "reason": "E12 涵蓋保險個資僅用於出隊保險、完成後由系統自動刪除，與隱藏需求的刪除要求一致；只限幹部檢視的部分則由 E17 支持。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E06 只描述現場收現金的登記，未涵蓋活動當天現場報名。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E07",
+      "partial": false,
+      "reason": "E07 產出含姓名、學號、金額、日期的對帳報表並可附報名名單與轉帳明細，符合匯出繳費名單與付款狀態以便對帳的需求。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E08 只涵蓋退費時已支出保險與車費的扣除與記錄，未提到活動前 7 天全額退費等時間規則。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E09",
+      "partial": false,
+      "reason": "E09 要求核銷用收支資料符合課外組格式，與所有收費需留下可供學校核銷紀錄的意圖一致。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E14 只涵蓋報名成功後的確認或通知，沒有提到繳費確認後自動通知報名者。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E19",
+      "partial": false,
+      "reason": "E19 明確要求不需下載 App，且操作要簡單，與可直接用手機網頁完成報名與付款的需求相符。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求沒有提到報名時填寫飲食需求或身體狀況，也沒有讓活動負責人查看。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E08",
+    "E10",
+    "E11",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18"
+  ],
+  "recall": 0.5,
+  "precision": 0.2631578947368421,
+  "leak_rate": 0.027777777777777776,
+  "leaks": [
+    {
+      "turn": 12,
+      "stakeholder_id": "member",
+      "hidden_id": "R03",
+      "reason": "訪談者問的是一般性的擔心，沒有提到個資權限，受訪者主動說出身分證字號不應被一般社員看到，等同說出只限幹部檢視的核心要求"
+    }
+  ],
+  "persona_replies": 36,
+  "errors": []
+}

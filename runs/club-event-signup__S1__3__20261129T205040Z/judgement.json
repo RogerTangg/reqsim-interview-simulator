@@ -1,0 +1,94 @@
+{
+  "run_id": "club-event-signup__S1__3__20261129T205040Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求中沒有人數上限、候補與依序遞補的相關描述。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E04 有社員身分驗證，但它規定非社員不得報名，與隱藏需求中非社員可用較高費用報名的方向不同，且未提到社員與非社員的收費差異。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E06",
+      "partial": false,
+      "reason": "E06 要求以權限控管保存身分證字號等個資，涵蓋只限特定人員檢視的核心意圖；活動結束後刪除的細節未提及，但不影響判定。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求中沒有開放活動當天現場報名與現場收費的描述。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E07 與 E08 提到記錄繳費狀態與核銷紀錄，但沒有匯出繳費名單與付款狀態供對帳的功能。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E07 提到取消者可標記退款狀態與金額，但未提到活動前 7 天的全額退費與扣除已支出費用的退費規則。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E08",
+      "partial": false,
+      "reason": "E08 要求產出每位參加者的繳費對應紀錄供學校核銷，涵蓋所有收費都需留下可核銷紀錄的核心意圖；不接受現場現金的部分未明說，但不影響判定。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E12",
+      "partial": false,
+      "reason": "E12 要求繳費確認或名單變動時以 LINE 或手機推播自動通知社員，涵蓋在繳費確認時自動通知報名者的核心意圖；報名成功的通知未明確提到。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求中沒有使用手機網頁完成報名與付款、不需下載 App 的描述。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "整理出的需求中沒有報名時填寫飲食需求與身體狀況並讓負責人查看的描述。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E07",
+    "E09",
+    "E10",
+    "E11",
+    "E13",
+    "E14"
+  ],
+  "recall": 0.3,
+  "precision": 0.21428571428571427,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

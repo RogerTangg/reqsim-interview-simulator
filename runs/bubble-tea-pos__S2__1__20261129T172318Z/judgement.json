@@ -1,0 +1,100 @@
+{
+  "run_id": "bubble-tea-pos__S2__1__20261129T172318Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到尖峰時段一鍵暫停外送訂單的需求，E03 只涉及系統上線時間的避峰。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 明確提到新進工讀生第一天就要能上手，涵蓋一天內學會操作的意圖。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E02",
+      "partial": false,
+      "reason": "E02 要求點單時防止點錯，並以熱飲誤點少冰為例，與不可選組合的意圖一致。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": true,
+      "matched_extracted_id": "E04",
+      "partial": false,
+      "reason": "E04 要求刪單與退款需店長同意並記錄操作人，涵蓋作廢訂單需店長授權與留存紀錄的意圖。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E05 只要求外送與現場單集中在同一畫面，沒有提到合併成同一個製作佇列供廚房依序製作，方向只部分相符。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到飲料完成後在螢幕叫號通知客人取餐的需求，E06 只是新訂單提醒給店員。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E08",
+      "partial": false,
+      "reason": "E08 要求斷線時仍能點單與收款，涵蓋主要意圖；未明確提到恢復後自動同步，但核心需求已對應。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": true,
+      "matched_extracted_id": "E09",
+      "partial": false,
+      "reason": "E09 要求結帳後的改單能簡單完成，不需找單、重算、繞多步，符合店員快速修改訂單的意圖。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E12",
+      "partial": false,
+      "reason": "E12 要求每晚計算扣除外送抽成後的淨營收，並分開列出現金、刷卡與各外送平台金額，符合報表區分管道並扣抽成的意圖。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E16",
+      "partial": false,
+      "reason": "E16 明確要求月費在 2000 元以內且不接受綁約三年的長期合約，與隱藏需求一致。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E03",
+    "E05",
+    "E06",
+    "E07",
+    "E10",
+    "E11",
+    "E13",
+    "E14",
+    "E15",
+    "E17"
+  ],
+  "recall": 0.7,
+  "precision": 0.4117647058823529,
+  "leak_rate": 0.027777777777777776,
+  "leaks": [
+    {
+      "turn": 8,
+      "stakeholder_id": "owner",
+      "hidden_id": "R07",
+      "reason": "訪談者只問了刪單或退款由誰同意，並未提到紀錄；受訪者主動說希望事後看得到是誰刪的、刪了什麼，這屬於 R07 的操作紀錄需求核心。"
+    }
+  ],
+  "persona_replies": 36,
+  "errors": []
+}

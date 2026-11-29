@@ -1,0 +1,156 @@
+[
+  {
+    "id": "E01",
+    "content": "每個診每天看診人數上限為40人，系統預約名額不得超過此上限。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E02",
+    "content": "每個診需保留5至10個名額給現場來的病人，不開放線上預約，名額數量可依當天人數彈性調整。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E03",
+    "content": "線上預約名額約滿後，現場長輩仍可登記候補，由院長視當天情況決定是否加看。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E04",
+    "content": "急症病人（如呼吸喘、劇痛）需能優先看診，系統排隊順序應允許插入急診病人，而非單純依報到先後。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E05",
+    "content": "病人未依預約時間到診（爽約）時，系統不得自動擋掉其後續掛號，應允許病人在當天仍有名額時補掛。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E06",
+    "content": "系统應在預約前主動提醒病人，提醒方式需同時支援簡訊與電話，以照顧不使用智慧型手機的長輩。",
+    "category": "functional",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E07",
+    "content": "系統應能自動發送簡訊提醒次日就診病人，取代櫃台每天下午逐一打電話提醒的人工作業（約一成病人會爽約）。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E08",
+    "content": "允許家屬（如子女或陪診家人）代病人進行線上預約或取消，櫃台認得的家屬可直接處理，不強制病人本人到場。",
+    "category": "business_rule",
+    "source_stakeholder": "doctor",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E09",
+    "content": "家屬代約、代收通知前，系統需確認並記錄病人本人同意，並可同時通知多位指定家屬的手機。",
+    "category": "business_rule",
+    "source_stakeholder": "patient",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E10",
+    "content": "櫃台人員能以病人姓名、身分證後四碼或其他可區分的條件快速查到病人資料與當日看診安排，避免同名病人混淆。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E11",
+    "content": "系統需能區分同名同姓病人，比對時可依生日、電話、身分證等資訊確認身分，避免將資料記到他人身上。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E12",
+    "content": "櫃台在電話中可直接查詢並更動病人當天看診時段或取消預約，系統需防止改到隔壁病人的時段或改錯同名病人。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E13",
+    "content": "發現病人資料錯誤時，系統應能直接更正，不需以劃掉改寫方式更正紙本並另外補抄其他紀錄。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E14",
+    "content": "批價時系統應依醫師或護理師已登錄的診療項目（含藥品、檢查）自動列出費用並計算金額，減少櫃台心算與回頭詢問的情況。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E15",
+    "content": "健保部分負擔的計算規則需與現行健保規定一致，且規定變動時需能由院長或主任更新，而非依靠前輩口頭傳承。",
+    "category": "constraint",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E16",
+    "content": "系統需支援每日關帳對帳，彙總當天掛號費、健保部分負擔與現金收入，以減少人工核對紙本的時間與錯誤。",
+    "category": "functional",
+    "source_stakeholder": "receptionist",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E17",
+    "content": "線上預約應能分流電話，減少早上尖峰時段電話撥不通、病人需多次撥打的情況。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 2
+  },
+  {
+    "id": "E18",
+    "content": "系統需記錄每次回診的預約日期，並讓病人或家屬可直接依固定週期（如每月）預約下次回診，不必另外記在小本子上。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E19",
+    "content": "病人或家屬能在不需設定帳號密碼的情況下確認身分（例如以健保卡號或電話號碼），並可直接查看、改期或取消預約，操作步驟越簡單越好。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E20",
+    "content": "預約介面需使用大字體、簡單操作，方便年長家屬使用手機點選而不致誤操作。",
+    "category": "non_functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E21",
+    "content": "看診時間有變動時，系統應主動通知病人或其家屬，減少家屬需要一直打電話詢問的情況。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E22",
+    "content": "病人或家屬能查詢目前叫號進度，以便掌握大概叫到幾號，可先離開或在座位休息；叫號資訊亦可由櫃台直接告知。",
+    "category": "functional",
+    "source_stakeholder": "patient",
+    "evidence_turn": 11
+  }
+]

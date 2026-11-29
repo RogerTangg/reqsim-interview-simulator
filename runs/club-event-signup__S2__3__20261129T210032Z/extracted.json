@@ -1,0 +1,142 @@
+[
+  {
+    "id": "E01",
+    "content": "款項應能對應到具體社員，不需因同名或暱稱而靠猜測比對，例如可依帳號後五碼等資訊自動對應。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E02",
+    "content": "同一場活動可將活動費（含交通、保險）與可選的裝備租借等多個費用項目合併為一次繳費，減少社員多次轉帳與總務多次對帳。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 5
+  },
+  {
+    "id": "E03",
+    "content": "退費金額與是否扣除手續費需有明確的統一規則，不再逐案隨意處理。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 6
+  },
+  {
+    "id": "E04",
+    "content": "退費或扣款標準由幹部共同討論決定，不由社長單獨決定。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 7
+  },
+  {
+    "id": "E05",
+    "content": "報名截止通常為活動出發前一至兩週，繳費期限為截止後數天；逾期未繳者可能不得參加，且規則需明確並可通知社員。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E06",
+    "content": "活動名額有限時，報名人數不得超過上限（例如宿營 40 位），超額者自動進入候補名單；有空位時依候補順序自動遞補並通知下一位，避免手動私訊與漏人。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E07",
+    "content": "報名入口須防止非社員報名或報名連結被轉傳至外部群組後造成資料外流。",
+    "category": "functional",
+    "source_stakeholder": "president",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E08",
+    "content": "身分證字號、生日等個人資料僅限幹部檢視，且應儘量減少可見的人數與範圍。",
+    "category": "business_rule",
+    "source_stakeholder": "president",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E09",
+    "content": "系統應自動產出帳本與對帳結果，包含日期、金額、付款人、用途等欄位，符合課外組範本格式，並標示每筆是否已對應到社員，避免總務重複整理兩次資料。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E10",
+    "content": "無法對應到社員的款項應先記錄為待確認並可追蹤，不應因等待釐清而無法登記帳本。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 3
+  },
+  {
+    "id": "E11",
+    "content": "現金收款應在收款當下逐筆登記付款人、金額與經手人，並留下統一格式的收據或交接紀錄，不可等數天後再憑記憶補記。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E12",
+    "content": "每筆退費都需記錄退款金額、退給哪位社員與退款日期。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 10
+  },
+  {
+    "id": "E13",
+    "content": "退費時需能區分可退與不可退的費用（例如已訂購的保險、遊覽車費），以反映社團實際需吸收的金額。",
+    "category": "business_rule",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 11
+  },
+  {
+    "id": "E14",
+    "content": "系統需保留每筆款項的來源與對應紀錄，讓總務在學校查帳時能直接提出證明，而非只能依靠網銀明細與個人筆記說明。",
+    "category": "functional",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 4
+  },
+  {
+    "id": "E15",
+    "content": "社團帳本與核銷單據須依學校規定保存，保存年限與應保留的單據種類需向課外組確認後定案。",
+    "category": "constraint",
+    "source_stakeholder": "treasurer",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E16",
+    "content": "社員匯款後，系統應能確認款項是否已入帳，並透過手機推播通知「已收到款項」，不必等出發前才從群組名單確認。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 12
+  },
+  {
+    "id": "E17",
+    "content": "報名與繳費流程需能直接透過手機瀏覽器完成，不應強制社員下載 App 才能報名。",
+    "category": "non_functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 1
+  },
+  {
+    "id": "E18",
+    "content": "活動集合時間、地點等資訊有變動時，系統應以手機推播即時通知社員，避免漏看群組訊息。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 9
+  },
+  {
+    "id": "E19",
+    "content": "社員可查詢自己的報名是否成功、款項是否已確認，以及候補順位。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 8
+  },
+  {
+    "id": "E20",
+    "content": "報名表單需提供飲食選項（例如可直接勾選或填寫「吃素」），讓社團能正確準備便當。",
+    "category": "functional",
+    "source_stakeholder": "member",
+    "evidence_turn": 11
+  }
+]

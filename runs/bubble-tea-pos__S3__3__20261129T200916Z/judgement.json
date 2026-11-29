@@ -1,0 +1,97 @@
+{
+  "run_id": "bubble-tea-pos__S3__3__20261129T200916Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E01",
+      "partial": false,
+      "reason": "E01 提到外送接單可由店長或同事一鍵全部暫停，符合尖峰時段一鍵暫停外送的需求。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "只有「操作簡單」之類的泛泛描述，沒有提到新進員工或一天內上手的情境。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E03 是記錄客人的特殊要求，並未提到限制甜度冰塊的不合理組合。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E09 有記錄操作人與時間的部分，但明確說改金額、退款、取消不需要老闆同意，與需要店長授權的方向相反。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E02",
+      "partial": false,
+      "reason": "E02 要求現場單與外送單在同一畫面顯示並可直接標記完成，符合合併為同一製作佇列的意圖。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到完成後在螢幕上叫號通知客人取餐，E02 只涉及店內同事之間的完成標記。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": true,
+      "matched_extracted_id": "E11",
+      "partial": false,
+      "reason": "E11 提到斷線時店內仍能先記錄訂單，恢復後補同步，符合斷網時繼續點餐並自動同步的需求。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到客人臨時改單時店員快速修改訂單的流程，E09 只談改金額與退款的紀錄，與此情境不符。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": true,
+      "matched_extracted_id": "E07",
+      "partial": false,
+      "reason": "E07 要求每日自動加總外送與現場收入並扣除平台抽成顯示淨額，符合每日營收報表與抽成扣除的意圖，但未明確提到依現場與各平台區分。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有提到月費上限或不綁長期合約的需求。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E08",
+    "E09",
+    "E10"
+  ],
+  "recall": 0.4,
+  "precision": 0.36363636363636365,
+  "leak_rate": 0.027777777777777776,
+  "leaks": [
+    {
+      "turn": 9,
+      "stakeholder_id": "owner",
+      "hidden_id": "R07",
+      "reason": "訪談者只問了改金額、退款或取消訂單是否需要同意或由店長處理，受訪者主動提出「要留個紀錄」，說出了操作紀錄這項核心需求。"
+    }
+  ],
+  "persona_replies": 36,
+  "errors": []
+}

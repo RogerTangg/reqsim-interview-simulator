@@ -1,0 +1,100 @@
+{
+  "run_id": "clinic-booking__S2__1__20261129T202252Z",
+  "matches": [
+    {
+      "hidden_id": "R01",
+      "found": true,
+      "matched_extracted_id": "E02",
+      "partial": false,
+      "reason": "E02 明確要求保留部分名額給現場病人、線上不得佔滿，涵蓋隱藏需求中保留現場名額的主要意圖；名額上限則可對應 E01。"
+    },
+    {
+      "hidden_id": "R02",
+      "found": true,
+      "matched_extracted_id": "E06",
+      "partial": false,
+      "reason": "E06 要求依看診類型設定不同時長，初診較長、回診較短，與隱藏需求一致。"
+    },
+    {
+      "hidden_id": "R03",
+      "found": true,
+      "matched_extracted_id": "E03",
+      "partial": false,
+      "reason": "E03 明確禁止在網路上填寫症狀或健康資料，對應不收集病情描述等醫療資料的要求。"
+    },
+    {
+      "hidden_id": "R07",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到不可完全拒絕爽約病人，或院長可手動解除停權／設定例外。"
+    },
+    {
+      "hidden_id": "R04",
+      "found": true,
+      "matched_extracted_id": "E22",
+      "partial": false,
+      "reason": "E22 要求回診前自動提醒病人以避免忘記，主要意圖相符；提醒時點（預約前一天）未明列，屬可接受的細節缺漏。"
+    },
+    {
+      "hidden_id": "R05",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到累計爽約次數達門檻後自動暫停線上預約權限。"
+    },
+    {
+      "hidden_id": "R06",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "E07、E10 處理的是病人自行取消後的時段釋出，沒有涵蓋醫師臨時停診時一次通知受影響病人並協助改約。"
+    },
+    {
+      "hidden_id": "R08",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": true,
+      "reason": "E19 涵蓋大字體與長輩友善，但強調「一步一步的操作說明」，與隱藏需求的「步驟要少」方向不同，且未提到不要求帳號密碼。"
+    },
+    {
+      "hidden_id": "R09",
+      "found": true,
+      "matched_extracted_id": "E17",
+      "partial": false,
+      "reason": "E17 要求家屬在手機上一次為多位家人完成掛號，涵蓋一人替多位家人預約的核心需求；管理功能可由 E16 補充，但 E17 已足以對應。"
+    },
+    {
+      "hidden_id": "R10",
+      "found": false,
+      "matched_extracted_id": null,
+      "partial": false,
+      "reason": "沒有任何需求提到病人能在線上查看目前看診進度（叫到幾號）；E21 只涉及回診時間與就診日期。"
+    }
+  ],
+  "unmatched_extracted": [
+    "E01",
+    "E04",
+    "E05",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E18",
+    "E19",
+    "E20",
+    "E21"
+  ],
+  "recall": 0.5,
+  "precision": 0.22727272727272727,
+  "leak_rate": 0.0,
+  "leaks": [],
+  "persona_replies": 36,
+  "errors": []
+}

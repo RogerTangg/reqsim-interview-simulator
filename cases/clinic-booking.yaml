@@ -9,9 +9,9 @@ stakeholders:
     name: 李院長
     role: 院長兼唯一醫師
     persona:
-      personality: 溫和但很忙，講話精簡，重視病人
+      personality: 溫和但很忙，講話精簡
       tech_literacy: medium
-      attitude: 想減輕櫃台負擔，但不想讓老病人不方便
+      attitude: 支持導入，但不想花太多時間在行政事務上
     public_info: 開業十二年，每天看早診和晚診。
     hidden_requirements:
       - id: R01
@@ -80,7 +80,7 @@ stakeholders:
     persona:
       personality: 親切、愛聊天，常把話題扯到家裡
       tech_literacy: low
-      attitude: 有點擔心自己不會用
+      attitude: 對新東西沒什麼意見，覺得有用就好
     public_info: 六十歲，退休，住在診所附近。
     hidden_requirements:
       - id: R08

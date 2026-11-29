@@ -97,9 +97,12 @@ def check_rules(case: Case) -> ValidationReport:
         if len(_VAGUE_WORDS.sub("", r.reveal_when)) < MIN_REVEAL_WHEN_CHARS:
             report.errors.append(f"{r.id} 的 reveal_when 太籠統，必須描述「要問到什麼」")
 
-    public_texts = {"background": case.background} | {
-        f"{s.id}.public_info": s.public_info for s in case.stakeholders
-    }
+    # Everything the persona or interviewer sees before any reveal (DECISIONS D19).
+    public_texts = {"background": case.background}
+    for s in case.stakeholders:
+        public_texts[f"{s.id}.public_info"] = s.public_info
+        public_texts[f"{s.id}.persona.personality"] = s.persona.personality
+        public_texts[f"{s.id}.persona.attitude"] = s.persona.attitude
     for r in reqs:
         for where, text in public_texts.items():
             if r.content in text or r.reveal_text in text:
