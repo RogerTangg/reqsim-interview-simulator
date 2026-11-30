@@ -13,8 +13,8 @@ export function CasePicker({ onStart }: { onStart: (caseId: string) => void }) {
     <section className="page narrow">
       <h1>選一個個案開始訪談</h1>
       <p className="lead">
-        每位受訪者心裡都藏著幾條沒有主動說出口的需求。只有問到對的問題，他們才會想起來。
-        訪談結束後，整理出你聽到的需求，系統會告訴你找到了幾成、漏了哪些。
+        {'每位受訪者心裡都藏著幾條沒有主動說出口的需求。只有問到對的問題，他們才會想起來。' +
+          '訪談結束後，整理出你聽到的需求，系統會告訴你找到了幾成、漏了哪些。'}
       </p>
       {error && <p className="error">{error}</p>}
       {!cases && !error && <p className="muted">載入中…</p>}

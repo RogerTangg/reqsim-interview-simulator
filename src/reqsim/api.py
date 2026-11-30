@@ -120,6 +120,14 @@ class ResultResponse(BaseModel):
 
 # --- helpers ----------------------------------------------------------------
 _HINT_PREFIX = re.compile(r"^(被問到|問到|被問)")
+_CJK = r"\u3000-\u303f\u4e00-\u9fff\uff00-\uffef"
+# YAML folded blocks join lines with a space, which looks wrong between Chinese characters.
+_CJK_GAP = re.compile(rf"(?<=[{_CJK}])\s+(?=[{_CJK}])")
+
+
+def tidy(text: str) -> str:
+    """Remove whitespace between CJK characters for display (case files stay unchanged)."""
+    return _CJK_GAP.sub("", text.strip())
 
 
 def reveal_hint(stakeholder: Stakeholder, reveal_when: str) -> str:
@@ -132,10 +140,10 @@ def public_case(case: Case) -> CaseDetail:
     return CaseDetail(
         case_id=case.case_id,
         title=case.title,
-        background=case.background.strip(),
+        background=tidy(case.background),
         interview_goal=case.interview_goal,
         stakeholders=[
-            StakeholderPublic(id=s.id, name=s.name, role=s.role, public_info=s.public_info)
+            StakeholderPublic(id=s.id, name=s.name, role=s.role, public_info=tidy(s.public_info))
             for s in case.stakeholders
         ],
     )
@@ -187,7 +195,7 @@ def create_app(
             CaseSummary(
                 case_id=c.case_id,
                 title=c.title,
-                background=c.background.strip(),
+                background=tidy(c.background),
                 interview_goal=c.interview_goal,
                 stakeholder_count=len(c.stakeholders),
             )
