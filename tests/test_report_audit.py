@@ -170,3 +170,15 @@ def test_summary_includes_audit(runs: Path, tmp_path: Path) -> None:
     generate_report(runs, results, CASES)
     summary = (results / "summary.md").read_text(encoding="utf-8")
     assert "評分一致率（人工抽查）：** 80.0%（n=5）" in summary
+
+
+def test_report_keeps_handwritten_interpretation(runs: Path, tmp_path: Path) -> None:
+    results = tmp_path / "results"
+    generate_report(runs, results, CASES)
+    summary = results / "summary.md"
+    text = summary.read_text(encoding="utf-8")
+    summary.write_text(
+        text.replace("<!-- 請在此撰寫", "我的解讀：S2 最好。\n<!-- 請在此撰寫"), "utf-8"
+    )
+    generate_report(runs, results, CASES)
+    assert "我的解讀：S2 最好。" in summary.read_text(encoding="utf-8")
