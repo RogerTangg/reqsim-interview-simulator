@@ -16,6 +16,8 @@ from reqsim.metrics import efficiency, recall_at_k, recall_pass_k
 from reqsim.models import Case
 
 LEAK_TARGET = 0.05
+INTERPRETATION_HEADER = "## 解讀（人工撰寫；`reqsim report` 重新產生時會保留這一段）"
+INTERPRETATION_PLACEHOLDER = "<!-- 請在此撰寫主要發現與限制。上方數字由程式產生。 -->"
 AGREEMENT_TARGET = 0.85
 CJK_FONTS = [
     "PingFang TC",
@@ -455,14 +457,16 @@ def build_summary(
         )
     else:
         lines.append("- **評分一致率：** 尚未進行人工抽查（`reqsim audit --sample 0.2`）")
-    lines += [
-        "",
-        "## 解讀（由 Roger 撰寫）",
-        "",
-        "<!-- 請在此撰寫 3 個主要發現與限制。上方數字由程式產生。 -->",
-        "",
-    ]
+    lines += ["", INTERPRETATION_HEADER, "", INTERPRETATION_PLACEHOLDER, ""]
     return "\n".join(lines)
+
+
+def keep_interpretation(new_summary: str, old_summary: str | None) -> str:
+    """Carry the hand-written interpretation section over when regenerating."""
+    if not old_summary or INTERPRETATION_HEADER not in old_summary:
+        return new_summary
+    head = new_summary.split(INTERPRETATION_HEADER)[0]
+    return head + INTERPRETATION_HEADER + old_summary.split(INTERPRETATION_HEADER, 1)[1]
 
 
 def generate_report(runs_dir: Path, results_dir: Path, cases: dict[str, Case]) -> list[Path]:
@@ -477,7 +481,9 @@ def generate_report(runs_dir: Path, results_dir: Path, cases: dict[str, Case]) -
     write_requirements_csv(rows, results_dir / "requirements.csv")
     figures = make_figures(stats, records, rows, results_dir)
     summary = results_dir / "summary.md"
-    summary.write_text(
-        build_summary(records, stats, rows, cases, results_dir / "audit.csv"), encoding="utf-8"
-    )
+    old = summary.read_text(encoding="utf-8") if summary.exists() else None
+    if old is not None and "## 解讀（由 Roger 撰寫）" in old:  # header used by earlier versions
+        old = old.replace("## 解讀（由 Roger 撰寫）", INTERPRETATION_HEADER)
+    new = build_summary(records, stats, rows, cases, results_dir / "audit.csv")
+    summary.write_text(keep_interpretation(new, old), encoding="utf-8")
     return [results_dir / "runs.csv", results_dir / "requirements.csv", *figures, summary]
