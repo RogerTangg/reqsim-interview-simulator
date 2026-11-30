@@ -11,6 +11,8 @@ __pycache__/
 
 # Trial runs (only the 27 official runs are committed)
 runs/scratch/
+# Teaching-mode sessions (student data stays local)
+runs/web/
 
 # Frontend
 node_modules/

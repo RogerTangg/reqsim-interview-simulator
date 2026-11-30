@@ -14,7 +14,7 @@ from reqsim.analyst_agent import AnalystAgent
 from reqsim.extractor import ExtractedRequirement, Extractor
 from reqsim.judge import Judge, Judgement
 from reqsim.llm import LLMClient
-from reqsim.models import Case
+from reqsim.models import Case, Stakeholder
 from reqsim.persona_agent import PersonaAgent
 from reqsim.reveal_judge import RevealJudge
 from reqsim.session import InterviewSession, Turn
@@ -46,6 +46,29 @@ def write_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def interview_round(
+    case: Case,
+    session: InterviewSession,
+    stakeholder: Stakeholder,
+    question: str,
+    persona: PersonaAgent,
+    judge: RevealJudge,
+) -> tuple[str, list[str]]:
+    """One question/answer round; shared by experiment mode and the web API.
+
+    Order is fixed: record question -> RevealJudge -> code updates revealed set
+    -> persona answers with only the revealed requirements in its prompt.
+    """
+    sid = stakeholder.id
+    history = session.turns_for(sid)
+    session.add_turn("analyst", sid, question)
+    result, error = judge.judge(stakeholder, question, history, session.unrevealed(sid))
+    new = session.apply_reveal(sid, question, result, error)
+    answer = persona.reply(case, stakeholder, session.revealed(sid), set(new), history, question)
+    session.add_turn("persona", sid, answer)
+    return answer, new
+
+
 def run_interview(
     case: Case,
     session: InterviewSession,
@@ -67,13 +90,7 @@ def run_interview(
             if question is None:
                 say(f"  {stakeholder.name}：分析師結束訪談")
                 break
-            session.add_turn("analyst", sid, question)
-            result, error = judge.judge(stakeholder, question, history, session.unrevealed(sid))
-            new = session.apply_reveal(sid, question, result, error)
-            answer = persona.reply(
-                case, stakeholder, session.revealed(sid), set(new), history, question
-            )
-            session.add_turn("persona", sid, answer)
+            _, new = interview_round(case, session, stakeholder, question, persona, judge)
             say(
                 f"  {stakeholder.name} 第 {session.question_count(sid)} 題"
                 + (f"，揭露 {new}" if new else "")
