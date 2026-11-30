@@ -276,6 +276,7 @@ def make_figures(
     ax.set_xticks(x, strategies)
     ax.set_ylim(0, 1)
     ax.set_ylabel("平均值")
+    ax.set_xlabel("誤差線：3 次重複之間的標準差（每次重複先對 3 個個案取平均）", fontsize=8)
     ax.set_title("三種訪談策略的 Recall 與 Precision")
     ax.legend()
     paths.append(_save(fig, out_dir / "fig1_recall_precision.png", plt))
@@ -286,6 +287,7 @@ def make_figures(
     ax.set_xticks(x, strategies)
     ax.set_ylim(0, 1)
     ax.set_ylabel("隱藏需求比例")
+    ax.set_xlabel("先在每個個案內計算（10 條隱藏需求 × 3 次），再對 3 個個案取平均", fontsize=8)
     ax.set_title("穩定度：Recall@3 與 Recall^3")
     ax.legend()
     paths.append(_save(fig, out_dir / "fig2_stability.png", plt))
@@ -299,27 +301,35 @@ def make_figures(
         lx = np.arange(len(levels))
         bw = 0.8 / max(1, len(strategies))
         for i, s in enumerate(strategies):
-            ax.bar(lx + (i - (len(strategies) - 1) / 2) * bw,
-                   [rates.get((s, lv), 0.0) for lv in levels], bw, label=s)  # fmt: skip
-        ax.set_xticks(lx, [LABELS[lv] for lv in levels])
+            vals = [rates.get((s, lv), 0.0) for lv in levels]
+            bars = ax.bar(lx + (i - (len(strategies) - 1) / 2) * bw, vals, bw, label=s)
+            ax.bar_label(bars, labels=[f"{v:.0%}" for v in vals], fontsize=7, padding=1)
+        ax.set_xticks(lx, [_level_label(rows, key, lv, strategies[0]) for lv in levels])
         ax.set_ylim(0, 1)
         ax.set_title("依難度" if key == "difficulty" else "依類別")
     axes[0].set_ylabel("找到率")
     axes[1].legend()
-    fig.suptitle("哪些需求最常被漏掉")
+    fig.suptitle("哪些需求最常被漏掉（每組樣本數不同，n 小的組別請保守解讀）")
     paths.append(_save(fig, out_dir / "fig3_difficulty_category.png", plt))
 
     fig, ax = plt.subplots(figsize=(6, 4))
     for s in strategies:
         rs = [r for r in records if r.strategy == s]
         ax.scatter([r.cost_usd for r in rs], [r.recall for r in rs], label=s, alpha=0.75)
-    ax.set_xlabel("每次執行成本（US$）")
+    ax.set_xlabel("每次執行成本（US$；橫軸未從 0 開始，各次成本差距約 15%）")
     ax.set_ylabel("Recall")
-    ax.set_ylim(0, 1)
+    ax.set_ylim(-0.05, 1.0)
     ax.set_title("成本與 Recall")
     ax.legend()
     paths.append(_save(fig, out_dir / "fig4_cost_vs_recall.png", plt))
     return paths
+
+
+def _level_label(rows: list[dict[str, Any]], key: str, level: str, strategy: str) -> str:
+    """Axis label with the number of distinct requirements and observations per strategy."""
+    n_req = len({(r["case_id"], r["hidden_id"]) for r in rows if r[key] == level})
+    n_obs = sum(1 for r in rows if r[key] == level and r["strategy"] == strategy)
+    return f"{LABELS[level]}\n{n_req} 條需求（n={n_obs}）"
 
 
 def _save(fig: Any, path: Path, plt: Any) -> Path:
@@ -408,12 +418,17 @@ def build_summary(
             "|---|" + "---|" * len(stats),
         ]
         for lv in levels:
+            n_req = len({(r["case_id"], r["hidden_id"]) for r in rows if r[key] == lv})
             lines.append(
-                f"| {LABELS[lv]} | "
+                f"| {LABELS[lv]}（{n_req} 條） | "
                 + " | ".join(_pct(rates.get((s.strategy, lv), 0.0)) for s in stats)
                 + " |"
             )
-        lines.append("")
+        lines += [
+            "",
+            "- 括號內為 3 個個案中屬於該組的隱藏需求數；每種策略的觀察值為「需求數 × 3 次」。",
+            "",
+        ]
     pair = conflict_pair_rate(records, cases)
     lines += [
         "### 跨利害關係人的衝突需求",

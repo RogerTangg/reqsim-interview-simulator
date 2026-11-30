@@ -14,7 +14,7 @@ from typing import Any
 import pytest
 from fastapi.testclient import TestClient
 
-from reqsim.api import create_app, reveal_hint
+from reqsim.api import create_app, reveal_hint, tidy
 from reqsim.case_loader import load_cases
 from reqsim.config import load_settings
 from reqsim.llm import LLMClient
@@ -197,3 +197,8 @@ def test_submit_requires_content(setup: tuple[TestClient, EchoingFake, Path]) ->
 def test_reveal_hint() -> None:
     manager = CASE.stakeholders[0]
     assert reveal_hint(manager, "被問到尖峰時段的狀況") == "可以問問陳店長：尖峰時段的狀況"
+
+
+def test_tidy_removes_spaces_between_chinese_only() -> None:
+    assert tidy("舊收銀機。 老闆想導入\n新系統") == "舊收銀機。老闆想導入新系統"
+    assert tidy("目前報名用 Google 表單") == "目前報名用 Google 表單"

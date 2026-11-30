@@ -195,8 +195,9 @@ function RequirementForm({
       <div>
         <h1>整理需求清單</h1>
         <p className="lead">
-          {caseTitle}：把你在訪談中聽到的需求寫下來，一行一條。寫具體一點，說明系統應該做到什麼，
-          或必須遵守什麼規則或限制。
+          {caseTitle}
+          {'：把你在訪談中聽到的需求寫下來，一行一條。寫具體一點，說明系統應該做到什麼，' +
+            '或必須遵守什麼規則或限制。'}
         </p>
         <textarea
           value={text}
