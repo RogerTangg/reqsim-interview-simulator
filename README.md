@@ -2,16 +2,10 @@
 
 **用 LLM agent 扮演「藏著隱藏需求的利害關係人」，讓學生或「系統分析師 agent」進行需求訪談，並自動評估找到了幾成真正的需求。**
 
-```mermaid
-flowchart LR
-    A["訪談者<br/>學生 或 分析師 agent<br/>（S1 開放式／S2 檢核表／S3 流程優先）"] -- 提問 --> J["RevealJudge<br/>判斷這題觸發哪些需求"]
-    J -- 觸發的 id --> S[("InterviewSession<br/>已揭露清單<br/>（只由程式碼更新）")]
-    S -- 只給已揭露的口語說法 --> P["PersonaAgent<br/>利害關係人"]
-    P -- 回答 --> A
-    A -- 訪談結束 --> E["Extractor／學生<br/>整理需求清單"]
-    E --> G["Judge<br/>比對隱藏需求"]
-    G --> M["Recall、Precision<br/>洩漏率、Recall@k、Recall^k"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/reveal-control-dark.png">
+  <img src="docs/diagrams/reveal-control.png" alt="ReqSim 架構：每一題由揭露判斷器決定觸發哪些需求，只有程式碼能更新已揭露清單，人設只看得到清單中的內容；訪談結束後整理需求、比對隱藏需求並計算指標" width="760">
+</picture>
 
 ### 主要結果（3 個個案 × 3 種策略 × 3 次 = 27 次，Claude Haiku 5.5）
 

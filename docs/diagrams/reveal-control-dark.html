@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReqSim · 揭露控制寫在程式碼裡</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #1f2328;
+      --color-ink:     #f6f4ef;
+      --color-muted:   #b4b8bf;
+      --color-accent:  #5fb8b2;
+      --font-sans:     'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif TC', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1200px; width: 100%; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Architecture · ReqSim</p>
+    <h1>揭露控制寫在程式碼裡</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="reveal-control-dark-title reveal-control-dark-desc">
+        <title id="reveal-control-dark-title">ReqSim：揭露控制寫在程式碼裡</title>
+        <desc id="reveal-control-dark-desc">ReqSim 的架構：每一題由揭露判斷器決定觸發哪些需求，只有程式碼能更新已揭露清單，人設只看得到清單中的內容；訪談結束後整理需求、比對隱藏需求並計算指標。</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#b4b8bf"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5fb8b2"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#1f2328"/>
+
+        <!-- Zones (before arrows and nodes) -->
+        <rect x="40" y="52" width="880" height="268" rx="8" fill="rgba(246,244,239,0.03)" stroke="rgba(246,244,239,0.10)" stroke-width="0.8"/>
+        <rect x="800" y="56" width="104" height="16" rx="2" fill="#25292e"/>
+        <text x="852" y="68" fill="#a0a6ae" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">每一題：問答迴圈</text>
+        <rect x="40" y="364" width="880" height="128" rx="8" fill="rgba(246,244,239,0.03)" stroke="rgba(246,244,239,0.10)" stroke-width="0.8"/>
+        <rect x="800" y="368" width="104" height="16" rx="2" fill="#25292e"/>
+        <text x="852" y="380" fill="#a0a6ae" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">訪談結束後：評分</text>
+
+        <!-- Arrows (behind nodes) -->
+        <line x1="280" y1="124" x2="372" y2="124" stroke="#b4b8bf" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="588" y1="124" x2="680" y2="124" stroke="#b4b8bf" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="788" y1="156" x2="788" y2="224" stroke="#5fb8b2" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+        <path d="M 680,256 H 216 Q 208,256 208,248 V 156" fill="none" stroke="#b4b8bf" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="136" y1="156" x2="136" y2="400" stroke="#b4b8bf" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="280" y1="432" x2="372" y2="432" stroke="#b4b8bf" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="588" y1="432" x2="680" y2="432" stroke="#b4b8bf" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- Arrow labels (masks drawn after arrows, before nodes) -->
+        <rect x="310" y="100" width="32" height="16" rx="2" fill="#25292e"/>
+        <text x="326" y="112" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">提問</text>
+        <rect x="600" y="100" width="68" height="16" rx="2" fill="#25292e"/>
+        <text x="634" y="112" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">觸發的需求</text>
+        <rect x="676" y="182" width="104" height="16" rx="2" fill="#25292e"/>
+        <text x="728" y="194" fill="#5fb8b2" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">只給已揭露的內容</text>
+        <rect x="428" y="232" width="32" height="16" rx="2" fill="#25292e"/>
+        <text x="444" y="244" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">回答</text>
+        <rect x="144" y="328" width="56" height="16" rx="2" fill="#1f2328"/>
+        <text x="172" y="340" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">訪談結束</text>
+
+        <!-- Node A: 訪談者 -->
+        <rect x="64" y="92" width="216" height="64" rx="6" fill="#1f2328"/>
+        <rect x="64" y="92" width="216" height="64" rx="6" fill="rgba(180,184,191,0.10)" stroke="#a0a6ae" stroke-width="1"/>
+        <rect x="72" y="100" width="36" height="12" rx="2" fill="transparent" stroke="rgba(160,166,174,0.40)" stroke-width="0.8"/>
+        <text x="90" y="109" fill="#a0a6ae" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">INPUT</text>
+        <text x="172" y="126" fill="#f6f4ef" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">訪談者</text>
+        <text x="172" y="142" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">student · agent S1–S3</text>
+
+        <!-- Node J: 揭露判斷器 -->
+        <rect x="372" y="92" width="216" height="64" rx="6" fill="#1f2328"/>
+        <rect x="372" y="92" width="216" height="64" rx="6" fill="#2a2f36" stroke="#f6f4ef" stroke-width="1"/>
+        <rect x="380" y="100" width="28" height="12" rx="2" fill="transparent" stroke="rgba(246,244,239,0.40)" stroke-width="0.8"/>
+        <text x="394" y="109" fill="#f6f4ef" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">LLM</text>
+        <text x="480" y="126" fill="#f6f4ef" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">揭露判斷器</text>
+        <text x="480" y="142" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">RevealJudge</text>
+
+        <!-- Node S: 已揭露清單（只由程式碼更新） -->
+        <rect x="680" y="92" width="216" height="64" rx="6" fill="#1f2328"/>
+        <rect x="680" y="92" width="216" height="64" rx="6" fill="rgba(95,184,178,0.12)" stroke="#5fb8b2" stroke-width="1"/>
+        <rect x="688" y="100" width="32" height="12" rx="2" fill="transparent" stroke="rgba(95,184,178,0.50)" stroke-width="0.8"/>
+        <text x="704" y="109" fill="#5fb8b2" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">CODE</text>
+        <text x="788" y="126" fill="#f6f4ef" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">已揭露清單（只由程式碼更新）</text>
+        <text x="788" y="142" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">InterviewSession</text>
+
+        <!-- Node P: 人設（利害關係人） -->
+        <rect x="680" y="224" width="216" height="64" rx="6" fill="#1f2328"/>
+        <rect x="680" y="224" width="216" height="64" rx="6" fill="#2a2f36" stroke="#f6f4ef" stroke-width="1"/>
+        <rect x="688" y="232" width="28" height="12" rx="2" fill="transparent" stroke="rgba(246,244,239,0.40)" stroke-width="0.8"/>
+        <text x="702" y="241" fill="#f6f4ef" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">LLM</text>
+        <text x="788" y="258" fill="#f6f4ef" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">人設（利害關係人）</text>
+        <text x="788" y="274" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">PersonaAgent</text>
+
+        <!-- Node E: 整理需求清單 -->
+        <rect x="64" y="400" width="216" height="64" rx="6" fill="#1f2328"/>
+        <rect x="64" y="400" width="216" height="64" rx="6" fill="#2a2f36" stroke="#f6f4ef" stroke-width="1"/>
+        <rect x="72" y="408" width="28" height="12" rx="2" fill="transparent" stroke="rgba(246,244,239,0.40)" stroke-width="0.8"/>
+        <text x="86" y="417" fill="#f6f4ef" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">LLM</text>
+        <text x="172" y="434" fill="#f6f4ef" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">整理需求清單</text>
+        <text x="172" y="450" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Extractor · or student</text>
+
+        <!-- Node G: 比對隱藏需求 -->
+        <rect x="372" y="400" width="216" height="64" rx="6" fill="#1f2328"/>
+        <rect x="372" y="400" width="216" height="64" rx="6" fill="#2a2f36" stroke="#f6f4ef" stroke-width="1"/>
+        <rect x="380" y="408" width="28" height="12" rx="2" fill="transparent" stroke="rgba(246,244,239,0.40)" stroke-width="0.8"/>
+        <text x="394" y="417" fill="#f6f4ef" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">LLM</text>
+        <text x="480" y="434" fill="#f6f4ef" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">比對隱藏需求</text>
+        <text x="480" y="450" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Judge</text>
+
+        <!-- Node M: 評估指標 -->
+        <rect x="680" y="400" width="216" height="72" rx="6" fill="#1f2328"/>
+        <rect x="680" y="400" width="216" height="72" rx="6" fill="rgba(246,244,239,0.05)" stroke="#b4b8bf" stroke-width="1"/>
+        <rect x="688" y="408" width="28" height="12" rx="2" fill="transparent" stroke="rgba(160,166,174,0.40)" stroke-width="0.8"/>
+        <text x="702" y="417" fill="#b4b8bf" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">OUT</text>
+        <text x="788" y="432" fill="#f6f4ef" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" text-anchor="middle">評估指標</text>
+        <text x="788" y="448" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">recall · precision</text>
+        <text x="788" y="460" fill="#b4b8bf" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">recall@k · recall^k · leak</text>
+
+        <!-- Legend strip -->
+        <line x1="40" y1="508" x2="920" y2="508" stroke="rgba(246,244,239,0.12)" stroke-width="0.8"/>
+        <rect x="40" y="520" width="14" height="10" rx="2" fill="rgba(95,184,178,0.12)" stroke="#5fb8b2" stroke-width="1"/>
+        <text x="60" y="530" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">程式碼控制</text>
+        <rect x="160" y="520" width="14" height="10" rx="2" fill="#2a2f36" stroke="#f6f4ef" stroke-width="1"/>
+        <text x="180" y="530" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">LLM 元件</text>
+        <rect x="276" y="520" width="14" height="10" rx="2" fill="rgba(180,184,191,0.10)" stroke="#a0a6ae" stroke-width="1"/>
+        <text x="296" y="530" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">訪談者</text>
+        <rect x="368" y="520" width="14" height="10" rx="2" fill="rgba(246,244,239,0.05)" stroke="#b4b8bf" stroke-width="1"/>
+        <text x="388" y="530" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">輸出</text>
+        <line x1="456" y1="525" x2="484" y2="525" stroke="#5fb8b2" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+        <text x="492" y="530" fill="#b4b8bf" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">人設唯一的需求來源</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
