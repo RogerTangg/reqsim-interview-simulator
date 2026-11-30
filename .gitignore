@@ -24,3 +24,8 @@ web/dist/
 * [0-9]
 * [0-9].*
 .* [0-9]
+
+# Product spec stays local (not published)
+ReqSim 產品規格書.md
+# Personal application drafts (not published)
+private/
