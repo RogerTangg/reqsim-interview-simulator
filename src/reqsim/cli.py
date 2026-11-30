@@ -228,5 +228,19 @@ def audit(
     )
 
 
+@app.command()
+def serve(
+    host: str = typer.Option("127.0.0.1", "--host"),
+    port: int = typer.Option(8000, "--port"),
+) -> None:
+    """啟動教學模式的網頁伺服器（API＋已 build 的前端 web/dist）。"""
+    import uvicorn
+
+    from reqsim.api import create_app
+
+    typer.echo(f"ReqSim 教學模式：http://{host}:{port}")
+    uvicorn.run(create_app(), host=host, port=port)
+
+
 if __name__ == "__main__":
     app()
