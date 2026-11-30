@@ -13,7 +13,7 @@ flowchart LR
     G --> M["Recall、Precision<br/>洩漏率、Recall@k、Recall^k"]
 ```
 
-### 主要結果（3 個個案 × 3 種策略 × 3 次 = 27 次，Claude Haiku 5.5，總成本 US$1.08）
+### 主要結果（3 個個案 × 3 種策略 × 3 次 = 27 次，Claude Haiku 5.5）
 
 | 訪談策略 | Recall | Precision | Recall@3<br/>（至少一次找到） | Recall^3<br/>（三次都找到） | 洩漏率 |
 |---|---|---|---|---|---|
